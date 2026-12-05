@@ -1,0 +1,1466 @@
+{
+ "updated": "2026-12-05",
+ "checked": "Tier 1 run: none of the 32 main group buy shops could be reached (the session's network blocked them), so items are carried over unchanged.",
+ "items": [
+  {
+   "id": "gmk-mtnu-1976",
+   "name": "GMK MTNU 1976",
+   "type": "keycaps",
+   "kind": "preorder",
+   "start": "2026-12-04",
+   "end": "2027-01-01",
+   "price": "From $45",
+   "note": "Also coming to Deskhero, Oblotzky, Geon Works and iLumkb.",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/gmk-mtnu-1976",
+     "end": "2027-01-01"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-mtnu-1976-keycap-set-group-buy"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/MTNU_1976_Encore_Gallery.png?v=1796360714&width=700"
+  },
+  {
+   "id": "cat-60",
+   "name": "CAT 60",
+   "type": "keyboard",
+   "kind": "gb",
+   "end": "2026-12-17",
+   "price": "From $110",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/cat-60",
+     "end": "2026-12-17"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/cat-60"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-cat60-keyboard-kit",
+     "p": "C$155"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/cat60-case"
+    },
+    {
+     "n": "Keycapsule",
+     "r": "EU",
+     "u": "https://keycapsule.shop/products/clavier-cat60"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Cat__G_01.jpg?v=1795287117&width=700"
+  },
+  {
+   "id": "gmk-neon-vice",
+   "name": "GMK CYL Neon Vice",
+   "type": "keycaps",
+   "kind": "preorder",
+   "start": "2026-11-18",
+   "end": "2026-12-15",
+   "price": "$169 grand base",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/gmk-neon-vice-cyl",
+     "end": "2026-12-15"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/collections/frontpage/products/gmk-cyl-neon-vice-keycaps"
+    },
+    {
+     "n": "zFrontier",
+     "r": "CN",
+     "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-neon-vice"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/60_CloseUp_NeonVice-withNovelties_Edited_a6cf790e-812f-441b-a02d-a6f260e06d24.png?v=1794849334&width=700"
+  },
+  {
+   "id": "gmk-gorp-r2",
+   "name": "GMK CYL Gorp R2",
+   "type": "keycaps",
+   "kind": "preorder",
+   "start": "2026-12-07",
+   "price": "$144.99",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/gmk-gorp"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-gorp"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/"
+    }
+   ],
+   "img": "https://omnitype.com/cdn/shop/files/GMK_CYL_Gorp_Product_Photo-11.jpg?v=1778700510&width=700"
+  },
+  {
+   "id": "gmk-pilot",
+   "name": "GMK CYL Pilot",
+   "type": "keycaps",
+   "kind": "gb",
+   "end": "2026-12-19",
+   "price": "$78 base",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/collections/frontpage/products/gmk-cyl-pilot"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-pilot-keycap-set-group-buy"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/gmk-cyl-pilot",
+     "end": "2026-12-19",
+     "p": "€83.50"
+    },
+    {
+     "n": "Minokeys",
+     "r": "CA",
+     "u": "https://minokeys.com/products/gmk-cyl-pilot"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/GMK_CYL_Pilot_1.png?v=1795802147&width=700"
+  },
+  {
+   "id": "gmk-liminal",
+   "name": "GMK CYL Liminal",
+   "type": "keycaps",
+   "kind": "gb",
+   "end": "2026-12-15",
+   "price": "€89 base",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/gmk-cyl-liminal-group-buy",
+     "end": "2026-12-15"
+    },
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-gmk-cyl-liminal"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-gmk-cyl-liminal"
+    },
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/gb-gmk-liminal"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-gmk-cyl-liminal-abs-keycap-set"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/render-6-large.webp?v=1792676883&width=700"
+  },
+  {
+   "id": "gmk-mtnu-dasher",
+   "name": "GMK MTNU Dasher",
+   "type": "keycaps",
+   "kind": "preorder",
+   "end": "2026-12-06",
+   "price": "$160 base",
+   "designer": "nilslorand",
+   "ships": "Q1 2027",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/collections/frontpage/products/gmk-mtnu-dasher-keycaps",
+     "end": "2026-12-06"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-mtnu-dasher"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/03-j01-plain.jpg?v=1793796316&width=700"
+  },
+  {
+   "id": "gmk-draco",
+   "name": "GMK CYL Draco",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "$129 TKL base",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/collections/frontpage/products/gmk-cyl-draco"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-draco"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-draco",
+     "end": "2026-12-27",
+     "p": "€139"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-gmk-cyl-draco"
+    },
+    {
+     "n": "Switchkeys",
+     "r": "AU",
+     "u": "https://www.switchkeys.com.au/products/gmk-cyl-draco-group-buy"
+    }
+   ],
+   "end": "2026-12-27",
+   "designer": "Mountain",
+   "ships": "Q2 2027",
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/GMK_CYL_Draco_1.jpg?v=1795803370&width=700"
+  },
+  {
+   "id": "dcs-nights",
+   "name": "DCS Nights",
+   "type": "keycaps",
+   "kind": "preorder",
+   "end": "2026-12-18",
+   "price": "€120",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/dcs-nights",
+     "end": "2026-12-18"
+    },
+    {
+     "n": "Sneakbox",
+     "r": "UK",
+     "u": "https://sneakbox.com/products/dcs-nights-by-kaptain-mike"
+    }
+   ],
+   "designer": "Kaptain Mike",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/download_ac0c8b1d-8da4-4279-8663-039fe7901067.png?v=1794532268&width=700"
+  },
+  {
+   "id": "pbtfans-ctrlfrek",
+   "name": "PBTfans CtrlFrek",
+   "type": "keycaps",
+   "kind": "preorder",
+   "end": "2026-12-17",
+   "price": "$69",
+   "note": "Matching deskpad for $20.",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/pbtfans-ctrlfrek",
+     "end": "2026-12-17"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/pbtfans-ctrl-frek"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/pbtfans-ctrl-frek-d02-2eba1bce9d474c26.webp?v=1795290961&width=700"
+  },
+  {
+   "id": "swg-koyo",
+   "name": "SWG Koyo",
+   "type": "keycaps",
+   "kind": "gb",
+   "end": "2027-01-01",
+   "price": "From $13",
+   "note": "Delta and Bowl also have a Koyo Pangea Mini IM case.",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/swg-koyo",
+     "end": "2027-01-01",
+     "p": "€71.50"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/swg-koyo-keycap-set-group-buy"
+    },
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-swg-koyo"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-swg-koyo-abs-keycaps"
+    },
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/gb-swg-koyo"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-swg-koyo-abs-keycap-set"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_98db1bb4-e996-436d-93e4-e8f80df1772b.jpg?v=1791987381&width=700"
+  },
+  {
+   "id": "swg-9o-o9",
+   "name": "SWG 9o_o9",
+   "type": "keycaps",
+   "kind": "preorder",
+   "start": "2026-12-07",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/swg-9o-o9"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_c62a9850-4d2d-4c8d-9e33-f1959e2991b7.png?v=1791987381&width=700"
+  },
+  {
+   "id": "pandora-60",
+   "name": "Pandora 60",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "£230.83",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pandora-60-keyboard-kit-group-buy"
+    },
+    {
+     "n": "Toronto Keyboard Man",
+     "r": "CA",
+     "u": "https://torontokeyboardman.ca/products/group-buy-xvx-pandora-60-keyboard-kit"
+    }
+   ],
+   "img": "https://prototypist.net/cdn/shop/files/DSC03051.jpg?v=1795435530&width=700"
+  },
+  {
+   "id": "smurve80-r2",
+   "name": "Smurve80 R2",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "From C$139",
+   "note": "ISO editions at Prototypist, Eloquent Clicks and MonacoKeys; Lume edition at Keybay and Qwertypop.",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/smurve80-r2-iso-edition-keyboard-group-buy"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-smurve80-r2-lume-edition",
+     "p": "C$139"
+    },
+    {
+     "n": "Eloquent Clicks",
+     "r": "EU",
+     "u": "https://www.eloquentclicks.com/products/play-keyboard-smurve80-iso-mechanical-keyboard"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/smurve80-iso"
+    },
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/smurve80-r2-lume-edition-barebones-kit"
+    }
+   ],
+   "img": "https://prototypist.net/cdn/shop/files/Smurve80_ISO-DE_LeftFront.png?v=1796120182&width=700"
+  },
+  {
+   "id": "gmk-denim-r2",
+   "name": "GMK CYL Denim R2",
+   "type": "keycaps",
+   "kind": "gb",
+   "price": "£100",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-denim-r2-keycap-set-group-buy"
+    },
+    {
+     "n": "Type Machina",
+     "r": "US",
+     "u": "https://typemachina.com/products/denim-r2",
+     "p": "$130"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-denim-r2"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/group-buy-gmk-cyl-denim-r2"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gmk-denim-r2",
+     "end": "2026-12-20"
+    }
+   ],
+   "end": "2026-12-20",
+   "ships": "Q2 2027",
+   "designer": "t0mb3ry",
+   "img": "https://prototypist.net/cdn/shop/files/Denim_910.jpg?v=1796140468&width=700"
+  },
+  {
+   "id": "gmk-skidolcha",
+   "name": "GMK CYL Skidolcha R2",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "$125 base",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-skidolcha-keycap-set-group-buy"
+    },
+    {
+     "n": "Type Machina",
+     "r": "US",
+     "u": "https://typemachina.com/products/gmk-cyl-skidolcha-r2",
+     "end": "2026-12-12"
+    }
+   ],
+   "end": "2026-12-12",
+   "designer": "Originative Co.",
+   "note": "Also at Geon Works, Oblotzky, Ktechs and KeebzNCables.",
+   "img": "https://prototypist.net/cdn/shop/files/Skidolcha-Keyset-Base.jpg?v=1795775937&width=700"
+  },
+  {
+   "id": "swg-classic-blue",
+   "name": "SWG Classic Blue",
+   "type": "keycaps",
+   "kind": "gb",
+   "price": "From $15",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-swg-classic-blue-%EC%82%AC%EB%B3%B8"
+    }
+   ],
+   "img": "https://swagkeys.com/cdn/shop/files/5841.webp?v=1777852574&width=700"
+  },
+  {
+   "id": "plus84-wrist",
+   "name": "Nuxros +84 Wrist Rest",
+   "type": "accessory",
+   "kind": "gb",
+   "price": "$60",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/84-wrist-rest"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/84-wrist-rests-group-buy",
+     "p": "£45.83"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-nuxros-84-wrist-rest"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/nuxros-84-tkl-wrist-rest",
+     "end": "2026-12-10"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/nuxros-84-wrist-rest"
+    },
+    {
+     "n": "Mech Land",
+     "r": "CA",
+     "u": "https://mech.land/products/nuxros-84-tkl-wrist-rest"
+    }
+   ],
+   "end": "2026-12-10",
+   "img": "https://kbdfans.com/cdn/shop/files/84-Wrist-Rest-Raw-Copper.webp?v=1796008728&width=700"
+  },
+  {
+   "id": "gmk-ghostship",
+   "name": "GMK CYL Ghostship",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "$125 big base",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/collections/frontpage/products/gmk-cyl-ghostship"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-ghostship"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Ghostship_Akuma.jpg?v=1795183953&width=700"
+  },
+  {
+   "id": "kch-spellbook",
+   "name": "KCH Spellbook",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "$70",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/collections/top-dogs/products/kch-spellbook-keycaps"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Spellbook_Keyreative-TILE.jpg?v=1794850129&width=700"
+  },
+  {
+   "id": "gmk-varenye",
+   "name": "GMK CYL Varenye",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "€170",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/gmk-cyl-varenye"
+    }
+   ],
+   "img": "https://deltakeyco.com/cdn/shop/files/frog-wide.webp?v=1788488048&width=700"
+  },
+  {
+   "id": "kkb-cobalt",
+   "name": "KKB Cobalt",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "€115",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/kkb-cobalt"
+    }
+   ],
+   "img": "https://deltakeyco.com/cdn/shop/files/hZaiGJv.jpg?v=1787390288&width=700"
+  },
+  {
+   "id": "swg-nightshift",
+   "name": "SWG Nightshift",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "€80",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/swg-nightshift"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/swg-nightshift-keycap-set-pre-order"
+    }
+   ],
+   "img": "https://deltakeyco.com/cdn/shop/files/unnamed_6fac4d39-4598-4e2d-a290-47af580456d2.jpg?v=1791987094&width=700"
+  },
+  {
+   "id": "touchstone",
+   "name": "Touchstone",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "$580",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "CannonKeys",
+     "r": "US",
+     "u": "https://cannonkeys.com/products/touchstone"
+    }
+   ],
+   "img": "https://cannonkeys.com/cdn/shop/files/S6GKMOR1_o_6cf28ae9-6a4d-4a78-98f2-887704b54c2c.jpg?v=1770763740&width=700"
+  },
+  {
+   "id": "overture-v2-he",
+   "name": "Overture V2 Hall-Effect",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "€280",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/overture-v2-hall-effect"
+    }
+   ],
+   "img": "https://deltakeyco.com/cdn/shop/files/telechargement_29_408acfd5-434f-44a4-975f-781b3c1c840d.png?v=1775847569&width=700"
+  },
+  {
+   "id": "np-r-numpad",
+   "name": "NP-R Numpad",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "From €219",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/np-r-numpad"
+    }
+   ],
+   "img": "https://deltakeyco.com/cdn/shop/files/04.jpg?v=1771688050&width=700"
+  },
+  {
+   "id": "velora-80",
+   "name": "Velora 80% TKL",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "C$540",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/preorder-velora-80-tkl"
+    }
+   ],
+   "img": "https://keybay.tech/cdn/shop/files/Silver.png?v=1792056046&width=700"
+  },
+  {
+   "id": "luminkey80-mk2",
+   "name": "Luminkey80 MK II",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "C$369",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/preorder-luminkey80-mk-ii-trimode-keyboard-kit"
+    }
+   ],
+   "img": "https://keybay.tech/cdn/shop/files/redb.jpg?v=1785392002&width=700"
+  },
+  {
+   "id": "of-1-60",
+   "name": "OF-1 60",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "C$420",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/preorder-of-1-60-custom-keyboard-kit"
+    }
+   ],
+   "img": "https://keybay.tech/cdn/shop/files/lpEQEhn_WeMYhIU8_FQGCJP42OeC.jpg?v=1793760731&width=700"
+  },
+  {
+   "id": "binepad-bnk9",
+   "name": "Binepad BNK9 Macropad",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "£57.50",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/binepad-bnk9-macropad-pre-order"
+    }
+   ],
+   "img": "https://prototypist.net/cdn/shop/files/Banner_68b79d54-9f3e-4d32-87b5-18c86c9cd663.jpg?v=1795005439&width=700"
+  },
+  {
+   "id": "onibi-r2",
+   "name": "Onibi R2",
+   "type": "keyboard",
+   "kind": "preorder",
+   "soon": true,
+   "price": "$346.80",
+   "note": "Ko-Onibi accessories and a deskmat are coming too.",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/onibi"
+    }
+   ]
+  },
+  {
+   "id": "hawk-linear",
+   "name": "Hawk Linear",
+   "type": "switches",
+   "kind": "preorder",
+   "soon": true,
+   "price": "$0.35 each",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/hawk-linear-switches"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/OTHawkGroup.jpg?v=1793821261&width=700"
+  },
+  {
+   "id": "mozzarella-cheese",
+   "name": "Mozzarella Cheese Tactile",
+   "type": "switches",
+   "kind": "preorder",
+   "price": "C$4.80",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/mozzarella-cheese-switch"
+    }
+   ],
+   "img": "https://keybay.tech/cdn/shop/files/preorder-mozzarella-cheese-switch-tactile-6673777.jpg?v=1766193140&width=700"
+  },
+  {
+   "id": "pbtfans-last-logic",
+   "name": "PBTfans Last Logic",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/pbtfans-last-logic"
+    }
+   ]
+  },
+  {
+   "id": "pbtfans-genius-81",
+   "name": "PBTfans Genius#81",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/pbtfans-genius-81"
+    }
+   ]
+  },
+  {
+   "id": "pbtfans-idol-tenshi",
+   "name": "PBTfans Idol Tenshi",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/pbtfans-idol-tenshi"
+    }
+   ],
+   "img": "https://kbdfans.com/cdn/shop/files/00base.jpg?v=1789714087&width=700"
+  },
+  {
+   "id": "pbtfans-luna",
+   "name": "PBTfans Luna",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/pbtfans-luna"
+    }
+   ],
+   "img": "https://kbdfans.com/cdn/shop/files/base_a1d0a950-dd01-4416-8fe0-82dc197a4fd0.jpg?v=1788159992&width=700"
+  },
+  {
+   "id": "redacted-deskpad",
+   "name": "Redacted Deskpad",
+   "type": "accessory",
+   "kind": "ic",
+   "price": "$25",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/redacted-deskpad"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Redaction-Deskpad-Mockup.png?v=1790962915&width=700"
+  },
+  {
+   "id": "highlighted-deskpad",
+   "name": "Highlighted Deskpad",
+   "type": "accessory",
+   "kind": "ic",
+   "price": "$25",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/highlighted-deskpad"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Highlighted-Circles-Cropped-Deskpad-Mockup.png?v=1790962915&width=700"
+  },
+  {
+   "id": "chamber-tkl",
+   "name": "Chamber TKL",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-10-27",
+   "end": "2026-11-27",
+   "designer": "Masro",
+   "ships": "Q2 2027",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/chamber-tkl"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-chamber-tkl",
+     "p": "C$220"
+    },
+    {
+     "n": "Eloquent Clicks",
+     "r": "EU",
+     "u": "https://www.eloquentclicks.com/products/kbdfans-chamber-tkl-custom-keyboard"
+    }
+   ],
+   "note": "Eloquent Clicks is still taking pre-orders.",
+   "img": "https://kbdfans.com/cdn/shop/files/17_f2aaf69d-062e-43f5-ab4c-815db9d1a7d0.jpg?v=1792370614&width=700"
+  },
+  {
+   "id": "gmk-cyl-beige-boogaloo",
+   "name": "GMK CYL Beige Boogaloo",
+   "type": "keycaps",
+   "kind": "preorder",
+   "start": "2026-11-06",
+   "price": "$40",
+   "designer": "Alexotos & Nephlock",
+   "added": "2026-12-04",
+   "vendors": [
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/gmk-cyl-beige-boogaloo",
+     "end": "2026-11-27"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-beige-boogaloo"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-cyl-beige-boogaloo"
+    }
+   ],
+   "note": "NovelKeys closed Nov 27; still open at Oblotzky and iLumkb.",
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/05-gmk-beige-boogaloo-manta-gallery.jpg?v=1793918397&width=700"
+  },
+  {
+   "id": "seal80-night",
+   "name": "Seal80 Night Edition",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-04",
+   "end": "2026-12-18",
+   "price": "£382.50",
+   "designer": "SensyLab x Captain Mike",
+   "ships": "Q2 2027",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/seal80-keyboard-kit-night-edition-group-buy"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/sensy-seal-80-dcs-night-edition"
+    },
+    {
+     "n": "Sneakbox",
+     "r": "UK",
+     "u": "https://sneakbox.com/products/pre-order-seal80-tkl-nights-edition-sensy-lab-x-kaptain-mike"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/seal80-night-edition"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/seal80_night_front.avif?v=1796380887&width=700"
+  },
+  {
+   "id": "gmk-cyl-3077",
+   "name": "GMK CYL 3077",
+   "type": "keycaps",
+   "kind": "gb",
+   "end": "2026-12-20",
+   "price": "€135 base",
+   "designer": "cafege",
+   "ships": "Q2 2027",
+   "vendors": [
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-3077",
+     "end": "2026-12-20"
+    },
+    {
+     "n": "Minokeys",
+     "r": "CA",
+     "u": "https://minokeys.com/products/gmk-cyl-3077"
+    },
+    {
+     "n": "Cafege",
+     "r": "AU",
+     "u": "https://cafege.com.au/products/group-buy-gmk-3077"
+    },
+    {
+     "n": "zFrontier",
+     "r": "CN",
+     "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-3077"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://oblotzky.industries/cdn/shop/files/gmk_cyl_3077_keyboard_02.jpg?v=1796034387&width=700"
+  },
+  {
+   "id": "dynacap-ec-kits",
+   "name": "DynaCap EC Kits (Kohaku and Derivative)",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-02",
+   "end": "2026-12-28",
+   "price": "From $164.99",
+   "designer": "DynaCap (Clever)",
+   "ships": "Q2 2027",
+   "note": "EC conversion kits for the Kohaku 65% and JJW Derivative 60%.",
+   "vendors": [
+    {
+     "n": "Minokeys",
+     "r": "CA",
+     "u": "https://minokeys.com/products/derivative-dynacap-ec-conversion-kit"
+    },
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/derivative-dynacap-ec-plate-kit"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/derivative-dynacap-ec-plate-kit-group-buy"
+    },
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/jjw-derivative-dynacap-ec-plate-kit"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-jjw-derivative-dynacap-ec-conversion-kit"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/kohaku-dynacap-ec-plate-kit"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/kohaku-dynacap-ec-plate-kit"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://minokeys.com/cdn/shop/files/derivative-dynacap-ec-kit-1.webp?v=1796147776&width=700"
+  },
+  {
+   "id": "gmk-mtnu-oblivion",
+   "name": "GMK MTNU Oblivion",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "S$229",
+   "designer": "Oblotzky",
+   "ships": "Q2 2027",
+   "vendors": [
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/gmk-mtnu-oblivion"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://ilumkb.com/cdn/shop/files/MTNU_Oblivion_COVER_20ea0db0-2a4d-4e1b-91f9-699dc18355e5.png?v=1789476818&width=700"
+  },
+  {
+   "id": "gmk-rainy-day-r3",
+   "name": "GMK Rainy Day R3",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "S$219",
+   "designer": "Owl",
+   "ships": "March 2027",
+   "note": "In production; extras open for pre-order.",
+   "vendors": [
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-rainy-day-r3"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://ilumkb.com/cdn/shop/files/DSCF4132.jpg?v=1715775858&width=700"
+  },
+  {
+   "id": "vida-doo",
+   "name": "Vida Doo",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "S$459",
+   "vendors": [
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/group-buy-vida-doo-keyboard-kit"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://ilumkb.com/cdn/shop/files/DooTopCase_CoatedGray.png?v=1794485397&width=700"
+  },
+  {
+   "id": "gmk-cyl-burgundy",
+   "name": "GMK CYL Burgundy",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "€149 base",
+   "ships": "Q2 2027",
+   "note": "Limited units left at Oblotzky.",
+   "vendors": [
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-burgundy-r5"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-burgundy-keycap-set-pre-order"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-cyl-burgundy"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://oblotzky.industries/cdn/shop/files/gmk_cyl_burgundy_keyboard_02_01f93255-b14c-4a0e-b088-0230e92c5b00.jpg?v=1777644530&width=700"
+  },
+  {
+   "id": "gmk-spacekeys-ec",
+   "name": "GMK Spacekeys EC",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From €15",
+   "ships": "Q1 2027",
+   "vendors": [
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-spacekeys-ec"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-spacekeys-ec-keycap-set-pre-order"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-spacekeys-ec"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://oblotzky.industries/cdn/shop/files/gmk_spacekeys_ec_kit_02_cyl_cc_n9_cr.jpg?v=1793645362&width=700"
+  },
+  {
+   "id": "gmk-cyl-motif",
+   "name": "GMK CYL Motif",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "$172",
+   "designer": "Akuko Labs",
+   "ships": "January 2027",
+   "vendors": [
+    {
+     "n": "zFrontier",
+     "r": "CN",
+     "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-motif"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://en.zfrontier.com/cdn/shop/files/GMK_CYL_Motif_Classic_TKL_Wide.jpg?v=1739002190&width=700"
+  },
+  {
+   "id": "forager",
+   "name": "Forager Split",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "£136",
+   "designer": "carrefinho",
+   "ships": "February 2027",
+   "note": "Choc split inspired by the ZSA Voyager.",
+   "vendors": [
+    {
+     "n": "Mechboards",
+     "r": "UK",
+     "u": "https://mechboards.co.uk/products/forager-split-ergonomic-keyboard"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://mechboards.co.uk/cdn/shop/files/Forager_0004_Generative-Fill.png?v=1794935373&width=700"
+  },
+  {
+   "id": "mw-zoltraak",
+   "name": "MW Zoltraak",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/mw-zoltraak-keycap-set-coming-soon"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/01.LostLove-General.png?v=1796388738&width=700"
+  },
+  {
+   "id": "sws-beige",
+   "name": "SWS Beige",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/sws-beige"
+    },
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/sws-beige-keycaps"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/w_2000.jpg?v=1795138041&width=700"
+  },
+  {
+   "id": "neo65-core-plus",
+   "name": "Neo65 Core Plus",
+   "type": "keyboard",
+   "kind": "preorder",
+   "vendors": [
+    {
+     "n": "Switchkeys",
+     "r": "AU",
+     "u": "https://www.switchkeys.com.au/products/neo65-core-plus-pre-order"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://www.switchkeys.com.au/cdn/shop/files/AnodizedBurgundy_Brassweight.jpg?v=1758206762&width=700"
+  },
+  {
+   "id": "code-002-tkl",
+   "name": "Code:002 TKL",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "$699",
+   "ships": "Q2 2027",
+   "note": "PCB by Harky; colours matched to GMK Darling.",
+   "vendors": [
+    {
+     "n": "Kezewa",
+     "r": "CN",
+     "u": "https://kezewa.store/products/code-002"
+    },
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/group-buy-code-002-tkl"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://kezewa.store/cdn/shop/files/TKL002_1.webp?v=1793531592&width=700"
+  },
+  {
+   "id": "kezewa-do25-doo",
+   "name": "Do.25 & Doo",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-11-12",
+   "end": "2026-12-13",
+   "price": "$305",
+   "ships": "Q2 2027",
+   "note": "zFrontier has the extras.",
+   "vendors": [
+    {
+     "n": "Kezewa",
+     "r": "CN",
+     "u": "https://kezewa.store/products/do25"
+    },
+    {
+     "n": "zFrontier",
+     "r": "CN",
+     "u": "https://en.zfrontier.com/products/doo-do25-extras"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://kezewa.store/cdn/shop/files/Coated_White_Top_Case.png?v=1793941046&width=700"
+  },
+  {
+   "id": "chilkey-sf60-diamond",
+   "name": "Chilkey SF60 Diamond Edition",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-02",
+   "end": "2026-12-23",
+   "price": "€179",
+   "ships": "February 2027",
+   "note": "Hall-effect 60%.",
+   "vendors": [
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/chilkey-sf60-diamond-edition-hall-effect-gaming-keyboard"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://coffeekeys.eu/cdn/shop/files/SF60_SILVER.png?v=1794931317&width=700"
+  },
+  {
+   "id": "gmk-cyl-purple",
+   "name": "GMK CYL Purple",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "€118.93",
+   "ships": "Q1 2027",
+   "vendors": [
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/group-buy-gmk-cyl-purple"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://coffeekeys.eu/cdn/shop/files/base_kit_1_a669f202-7c7f-47bd-ae04-0da66197022e.png?v=1791634107&width=700"
+  },
+  {
+   "id": "gmk-salamander",
+   "name": "GMK Salamander",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "€130",
+   "ships": "February 2027",
+   "vendors": [
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/group-buy-gmk-salamander"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://coffeekeys.eu/cdn/shop/files/SalamanderBaseKit.png?v=1791530754&width=700"
+  },
+  {
+   "id": "gmk-cyl-blanks",
+   "name": "GMK CYL Blanks",
+   "type": "keycaps",
+   "kind": "preorder",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-blank-keycaps-pre-order"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-blanks"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-cyl-blanks"
+    },
+    {
+     "n": "RNDKBD",
+     "r": "CA",
+     "u": "https://rndkbd.com/products/gmk-cyl-blanks"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://prototypist.net/cdn/shop/files/Frog-2.png?v=1791545617&width=700"
+  },
+  {
+   "id": "mag-night-tare",
+   "name": "MAG Night Tare",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "price": "€75",
+   "designer": "Ghost",
+   "note": "In production; MonacoKeys also lists MAG Black on White.",
+   "vendors": [
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/mag-night-tare"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://monacokeys.de/cdn/shop/files/mag-night-tare-render-1-2400.webp?v=1796390114&width=700"
+  },
+  {
+   "id": "kbs-flat-out",
+   "name": "KBS Flat Out",
+   "type": "keycaps",
+   "kind": "gb",
+   "start": "2026-10-23",
+   "end": "2026-11-19",
+   "ships": "Q1 2027",
+   "vendors": [
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/group-buy-kbs-flat-out"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://coffeekeys.eu/cdn/shop/files/Base_f1cc8a86-2690-42c9-afd5-a3eb1e1a25c4.png?v=1793181475&width=700"
+  },
+  {
+   "id": "space66-spaceforge",
+   "name": "Space66 Spaceforge",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-10-07",
+   "end": "2026-10-30",
+   "price": "$349",
+   "vendors": [
+    {
+     "n": "Graystudio",
+     "r": "CN",
+     "u": "https://graystudio.club/products/gbspace66-spaceforge"
+    }
+   ],
+   "added": "2026-12-04",
+   "img": "https://graystudio.club/cdn/shop/files/01Quick_Silver.png?v=1791395933&width=700"
+  }
+ ]
+}
