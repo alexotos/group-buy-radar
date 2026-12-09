@@ -70,6 +70,13 @@ def norm_name(s):
     return re.sub(r"[^a-z0-9]+", "", s)
 
 
+def similar(a, b):
+    """Same product name: equal, or one contains the other and they're close in length."""
+    if not a or not b or min(len(a), len(b)) < 5:
+        return False
+    return a == b or ((a in b or b in a) and min(len(a), len(b)) / max(len(a), len(b)) >= 0.6)
+
+
 def group_key(title):
     t = re.sub(r"\[[^\]]*\]|\([^)]*\)|[\u2013\u2014-]\s.*$", " ", title.lower())
     t = re.sub(r"group[\s-]?buy|pre[\s-]?order|interest check|coming soon|\bgb\b|\bic\b", " ", t)
@@ -215,7 +222,7 @@ def main():
                 continue
             match = None
             for nn in (norm_name(title), group_key(title)):
-                match = match or next((iid for n, iid in names.items() if n and len(n) >= 5 and (n == nn or (len(nn) >= 5 and (n in nn or nn in n)))), None)
+                match = match or next((iid for n, iid in names.items() if similar(n, nn)), None)
             entry = {"vendor": v["n"], "r": v.get("r"), "title": title, "url": purl,
                      "published": pub, "new": recent, "tags": tags[:12], "img": img}
             if match and v["n"] in {x["n"] for x in by_id[match].get("vendors", [])}:
@@ -243,7 +250,7 @@ def main():
     groups = {}
     for c in res["candidates"]:
         k = group_key(c["title"]) or c["url"]
-        hit = next((g for gk, g in groups.items() if len(k) >= 5 and len(gk) >= 5 and (k in gk or gk in k)), None)
+        hit = next((g for gk, g in groups.items() if similar(k, gk)), None)
         if hit is None:
             hit = groups.setdefault(k, {"name": c["title"], "new": False, "published": c["published"],
                                         "img": c["img"], "date_hints": [], "vendors": []})
