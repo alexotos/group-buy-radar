@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-09",
- "checked": "Full 90-day pass of 119 of Alex's 160 listed shops via their product feeds (41 shops have no readable feed).",
+ "checked": "Full 90-day pass of 119 of Alex's 160 listed shops via their product feeds (41 shops have no readable feed). Seven group buys that had already closed were removed after their product pages were checked.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -2317,77 +2317,6 @@
    ]
   },
   {
-   "id": "mw-datenshi",
-   "name": "MW Datenshi",
-   "type": "keycaps",
-   "kind": "gb",
-   "price": "From US$15",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/board1.png?v=1792747594&width=700",
-   "vendors": [
-    {
-     "n": "Unikeys",
-     "r": "CA",
-     "u": "https://unikeyboards.com/products/mw-datenshi-pbt-dye-sub-keycap-set-group-buy",
-     "p": "From US$15"
-    },
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-mw-datenshi"
-    }
-   ]
-  },
-  {
-   "id": "f8x",
-   "name": "Geon x Nuxroskb F8X",
-   "type": "keyboard",
-   "kind": "gb",
-   "price": "$395",
-   "note": "Prototypist and MonacoKeys list it as coming soon.",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/geon-x-nuxroskb-f8x-keyboard-3685312.webp?v=1792202893&width=700",
-   "vendors": [
-    {
-     "n": "Divinikey",
-     "r": "US",
-     "u": "https://divinikey.com/products/geon-x-nuxroskb-f8x-keyboard"
-    },
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-f8x-keyboard-kit"
-    },
-    {
-     "n": "MonacoKeys",
-     "r": "EU",
-     "u": "https://monacokeys.de/products/f8x-80-tkl-mechanical-aluminium-keyboard-kit",
-     "p": "€399"
-    }
-   ]
-  },
-  {
-   "id": "pbs-kids-typewriter",
-   "name": "PBS Kids Typewriter",
-   "type": "keycaps",
-   "kind": "gb",
-   "price": "US$45",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/43.webp?v=1791276905&width=700",
-   "vendors": [
-    {
-     "n": "Unikeys",
-     "r": "CA",
-     "u": "https://unikeyboards.com/products/pbs-kids-typewriter-pbt-keycap-set"
-    },
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-pbs-kids-typewriter"
-    }
-   ]
-  },
-  {
    "id": "dcs-mudbeam",
    "name": "DCS Mudbeam",
    "type": "keycaps",
@@ -2445,30 +2374,6 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/coming-soon-deacon-keyboard-kit"
-    }
-   ]
-  },
-  {
-   "id": "nexus-60",
-   "name": "Nexus 60",
-   "type": "keyboard",
-   "kind": "gb",
-   "price": "US$120",
-   "note": "Mechanical and Hall-effect compatible.",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/lhiHjUlOa5rRvwGjeorPcUn-QDdK.jpg-cover960.webp?v=1789582312&width=700",
-   "vendors": [
-    {
-     "n": "Unikeys",
-     "r": "CA",
-     "u": "https://unikeyboards.com/products/nexus-60-keyboard-kit-mechanical-and-he-compatible",
-     "p": "US$120"
-    },
-    {
-     "n": "KeebzNCables",
-     "r": "AU",
-     "u": "https://www.keebzncables.com/products/nexus60",
-     "p": "A$200"
     }
    ]
   },
@@ -2564,22 +2469,6 @@
      "n": "MonacoKeys",
      "r": "EU",
      "u": "https://monacokeys.de/products/mag-black-on-white"
-    }
-   ]
-  },
-  {
-   "id": "glare-60-fe",
-   "name": "Glare 60 FE",
-   "type": "keyboard",
-   "kind": "gb",
-   "price": "$530",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/addonmain_3cca8174-11d8-49d5-946f-6d1720adcf00.png?v=1794280121&width=700",
-   "vendors": [
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-glare-60-fe-barebone-kit"
     }
    ]
   },
@@ -2745,22 +2634,6 @@
    ]
   },
   {
-   "id": "keymaze-eden-sin",
-   "name": "Keymaze Eden Sin",
-   "type": "keycaps",
-   "kind": "gb",
-   "soon": true,
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/watermarkb73b002cc04df8d2b4c61de14e684e0d.avif?v=1792400028&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-keymaze-eden-sin"
-    }
-   ]
-  },
-  {
    "id": "gmk-cyl-miami-tokyo-nights",
    "name": "GMK CYL Miami and Tokyo Nights",
    "type": "keycaps",
@@ -2772,22 +2645,6 @@
      "n": "Oblotzky Industries",
      "r": "EU",
      "u": "https://oblotzky.industries/products/gmk-cyl-miami-and-tokyo-nights"
-    }
-   ]
-  },
-  {
-   "id": "geist-totem",
-   "name": "Geist Totem",
-   "type": "keyboard",
-   "kind": "gb",
-   "soon": true,
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/totem.png?v=1791968449&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-geist-totem-keyboard-kit"
     }
    ]
   },
