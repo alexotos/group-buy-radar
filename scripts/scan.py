@@ -41,6 +41,10 @@ MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
 DATE = re.compile(
     rf"\b\d{{4}}[-/.]\d{{1,2}}[-/.]\d{{1,2}}\b|\b{MONTHS}\s+\d{{1,2}}(?:st|nd|rd|th)?\b"
     rf"|\b\d{{1,2}}(?:st|nd|rd|th)?\s+{MONTHS}|\b\d{{1,2}}/\d{{1,2}}(?:/\d{{2,4}})?\b", re.I)
+# Shops whose pre-orders are skipped unless another shop also carries the product
+# (Prototypist keeps extras for sets already in production listed for months).
+PREORDER_SKIP = {"Prototypist"}
+GB_IC = re.compile(r"group[\s-]?buy|\bgb\b|\[gb\]|interest[\s-]?check|\[ic\]|\bic\b", re.I)
 DATE_CTX = re.compile(r"start|begin|open|end|clos|run|until|till|through|deadline|ship|eta|fulfil", re.I)
 
 
@@ -263,6 +267,9 @@ def main():
             if d not in hit["date_hints"] and len(hit["date_hints"]) < 4:
                 hit["date_hints"].append(d)
         hit["vendors"].append({k2: c[k2] for k2 in ("vendor", "r", "title", "url", "price_raw", "published", "tags")})
+    groups = {k: g for k, g in groups.items()
+              if not (all(x["vendor"] in PREORDER_SKIP for x in g["vendors"])
+                      and not any(GB_IC.search(x["title"] + " " + " ".join(x["tags"])) for x in g["vendors"]))}
     res["candidates"] = sorted(groups.values(), key=lambda g: (len(g["vendors"]), g["published"]), reverse=True)
     res["keyword_since"] = str(kw_since)
     res["candidates"].sort(key=lambda c: not c["new"])

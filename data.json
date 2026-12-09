@@ -988,22 +988,6 @@
    "img": "https://keybay.tech/cdn/shop/files/lpEQEhn_WeMYhIU8_FQGCJP42OeC.jpg?v=1793760731&width=700"
   },
   {
-   "id": "binepad-bnk9",
-   "name": "Binepad BNK9 Macropad",
-   "type": "keyboard",
-   "kind": "preorder",
-   "price": "£57.50",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/binepad-bnk9-macropad-pre-order"
-    }
-   ],
-   "img": "https://prototypist.net/cdn/shop/files/Banner_68b79d54-9f3e-4d32-87b5-18c86c9cd663.jpg?v=1795005439&width=700"
-  },
-  {
    "id": "onibi-r2",
    "name": "Onibi R2",
    "type": "keyboard",
@@ -2302,21 +2286,6 @@
    ]
   },
   {
-   "id": "dcs-smrt-r2",
-   "name": "DCS SMRT R2",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DCS_SMRT_165.jpg?v=1789719224&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/dcs-smrt-r2-keycap-set-pre-order"
-    }
-   ]
-  },
-  {
    "id": "dcs-mudbeam",
    "name": "DCS Mudbeam",
    "type": "keycaps",
@@ -2469,38 +2438,6 @@
    ]
   },
   {
-   "id": "binepad-bnk8-ai",
-   "name": "Binepad BNK8 AI Edition",
-   "type": "keyboard",
-   "kind": "preorder",
-   "price": "£19.17",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/BNK8-AI_01_Black_Hero_3840x3840_8a509852-8a9f-4d8a-849e-4d7b8f32e482.png?v=1795171491&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/binepad-bnk8-ai-edition-macropad-pre-order"
-    }
-   ]
-  },
-  {
-   "id": "binepad-bnk16",
-   "name": "Binepad BNK16 Macropad",
-   "type": "keyboard",
-   "kind": "preorder",
-   "price": "£106.67",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/P1031037.jpg?v=1793618307&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/binepad-bnk16-macropad"
-    }
-   ]
-  },
-  {
    "id": "sho-labs-hhkb-aluminium",
    "name": "Sho Labs HHKB Aluminium Keycaps",
    "type": "keycaps",
@@ -2519,37 +2456,6 @@
    ]
   },
   {
-   "id": "dcs-holy-caster",
-   "name": "DCS Holy Caster",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/1_4c8867bd-ad5b-4b5b-ae89-1e8a637afadd.jpg?v=1788339134&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/dcs-holy-caster-keycap-set-pre-order"
-    }
-   ]
-  },
-  {
-   "id": "awekeys-rgb-metal",
-   "name": "Awekeys RGB Shine-Through Metal Keycaps",
-   "type": "keycaps",
-   "kind": "preorder",
-   "soon": true,
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/bannermobile.jpg?v=1793957770&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/awekeys-rgb-shine-through-metal-keycaps"
-    }
-   ]
-  },
-  {
    "id": "swg-meadow",
    "name": "SWG Meadow",
    "type": "keycaps",
@@ -2562,22 +2468,6 @@
      "n": "Delta Key Co",
      "r": "EU",
      "u": "https://deltakeyco.com/products/swg-meadow"
-    }
-   ]
-  },
-  {
-   "id": "swg-retroguardia",
-   "name": "SWG Retroguardia",
-   "type": "keycaps",
-   "kind": "preorder",
-   "soon": true,
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/RetroguardiaSWG-Flatlay4x5.png?v=1793786461&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/swg-retroguardia-keycap-set"
     }
    ]
   },
@@ -2662,261 +2552,6 @@
      "n": "NovelKeys",
      "r": "US",
      "u": "https://novelkeys.com/products/cyl-evil-dolch-the-split-keycaps"
-    }
-   ]
-  },
-  {
-   "id": "kkb-cross-impact",
-   "name": "KKB Cross Impact",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/50_17946092-e5c0-4c10-8b8d-d3b4aaf7690b.jpg?v=1785836355&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-kkb-cross-impact"
-    }
-   ]
-  },
-  {
-   "id": "mw-norse",
-   "name": "MW Norse",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/MW_Norse_Alice_1.webp?v=1783934984&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-mw-norse"
-    }
-   ]
-  },
-  {
-   "id": "mw-meteor-dreams",
-   "name": "MW Meteor Dreams",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Katana4.png?v=1780043710&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-mw-meteor-dreams"
-    }
-   ]
-  },
-  {
-   "id": "dcs-molch",
-   "name": "DCS Molch",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/2026.05.10_DCS_Molch_bbtklrev3_11.png?v=1784716430&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-dcs-molch"
-    }
-   ]
-  },
-  {
-   "id": "gmk-cyl-orange-alert",
-   "name": "GMK CYL Orange Alert",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/marcy80_baucts_orange_alert_fall.png?v=1786351875&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-gmk-cyl-orange-alert"
-    }
-   ]
-  },
-  {
-   "id": "gmk-cyl-pandemonium",
-   "name": "GMK CYL Pandemonium",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_Pandemonium_Simple_Render_1_MiKeyDigit.png?v=1779976155&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-gmk-cyl-pandemonium"
-    }
-   ]
-  },
-  {
-   "id": "swg-salmon",
-   "name": "SWG Salmon",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/w_1380_1b03dcec-d2ea-4d42-bd23-fe673b5c3855.jpg?v=1781012178&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-salmon"
-    }
-   ]
-  },
-  {
-   "id": "swg-rainbow-alert",
-   "name": "SWG Rainbow Alert",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/SWG_Rainbow_Alert_Simple_Render_3_MiKeyDigit.png?v=1779871816&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-rainbow-alert"
-    }
-   ]
-  },
-  {
-   "id": "swg-feralis",
-   "name": "SWG Feralis",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/BASEKIT_62a85119-1ddb-4b3c-9170-38ac3d765e3c.jpg?v=1788177970&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-feralis"
-    }
-   ]
-  },
-  {
-   "id": "swg-hypermix",
-   "name": "SWG Hypermix",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/SWG_HyperMix_-_TKL.webp?v=1787044173&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-hypermix"
-    }
-   ]
-  },
-  {
-   "id": "swg-evil-eye",
-   "name": "SWG Evil Eye",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/3_1_b3f948c5-0370-4454-ba6e-0d1a7bafe9e4.jpg?v=1785917282&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-evil-eye"
-    }
-   ]
-  },
-  {
-   "id": "swg-hazakura-light",
-   "name": "SWG Hazakura Light",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/1_89c67b55-968f-4079-a266-2bf7fcf8f56e.jpg?v=1785751128&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-hazakura-light"
-    }
-   ]
-  },
-  {
-   "id": "swg-nerve",
-   "name": "SWG Nerve",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/SWG_Nerve_Complex_Render1_MiKeyDigit.webp?v=1783330140&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-nerve"
-    }
-   ]
-  },
-  {
-   "id": "swg-lavender",
-   "name": "SWG Lavender",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/3_aa474993-5249-454d-a9e9-1d92473db25a.jpg?v=1787304429&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-swg-lavender"
-    }
-   ]
-  },
-  {
-   "id": "mw-virtual",
-   "name": "MW Virtual",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/01.png?v=1785319316&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-mw-virtual"
-    }
-   ]
-  },
-  {
-   "id": "gmk-cyl-solarized-reborn",
-   "name": "GMK CYL Solarized Reborn",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_CYL_Solarised_Reborn_Desk_CTKL_CU.png?v=1785833979&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-gmk-cyl-solarized-reborn"
-    }
-   ]
-  },
-  {
-   "id": "gmk-mtnu-just",
-   "name": "GMK MTNU Just",
-   "type": "keycaps",
-   "kind": "preorder",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Just_MTNU_TILE.jpg?v=1785834845&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-gmk-mtnu-just"
     }
    ]
   },
