@@ -165,7 +165,8 @@
     {
      "n": "Deskhero",
      "r": "CA",
-     "u": "https://deskhero.ca/products/gmk-cyl-gorp"
+     "u": "https://deskhero.ca/products/gmk-cyl-gorp",
+     "end": "2026-12-14"
     },
     {
      "n": "KeebzNCables",
@@ -534,7 +535,8 @@
     {
      "n": "Toronto Keyboard Man",
      "r": "CA",
-     "u": "https://torontokeyboardman.ca/products/group-buy-xvx-pandora-60-keyboard-kit"
+     "u": "https://torontokeyboardman.ca/products/group-buy-xvx-pandora-60-keyboard-kit",
+     "end": "2026-12-20"
     }
    ],
    "img": "https://prototypist.net/cdn/shop/files/DSC03051.jpg?v=1795435530&width=700",
@@ -577,7 +579,8 @@
     {
      "n": "Qwertypop",
      "r": "SG",
-     "u": "https://qwertyqop.com/products/smurve80-r2-lume-edition-barebones-kit"
+     "u": "https://qwertyqop.com/products/smurve80-r2-lume-edition-barebones-kit",
+     "end": "2026-12-07"
     },
     {
      "n": "NovelKeys",
@@ -784,7 +787,8 @@
     {
      "n": "Ktechs",
      "r": "SG",
-     "u": "https://ktechs.store/products/gmk-cyl-ghostship"
+     "u": "https://ktechs.store/products/gmk-cyl-ghostship",
+     "end": "2026-12-20"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Ghostship_Akuma.jpg?v=1795183953&width=700",
@@ -1590,11 +1594,13 @@
     {
      "n": "Coffeekeys",
      "r": "EU",
-     "u": "https://coffeekeys.eu/products/group-buy-code-002-tkl"
+     "u": "https://coffeekeys.eu/products/group-buy-code-002-tkl",
+     "end": "2026-11-29"
     }
    ],
    "added": "2026-12-04",
-   "img": "https://kezewa.store/cdn/shop/files/TKL002_1.webp?v=1793531592&width=700"
+   "img": "https://kezewa.store/cdn/shop/files/TKL002_1.webp?v=1793531592&width=700",
+   "end": "2026-11-29"
   },
   {
    "id": "kezewa-do25-doo",
@@ -2166,7 +2172,8 @@
      "u": "https://mech.land/products/limousine-cat-deskmat"
     }
    ],
-   "ships": "Early January 2027"
+   "ships": "Early January 2027",
+   "note": "The group buy ran November 11 to 18, 2026; a limited pre-order is open until it sells out."
   },
   {
    "id": "dcs-chladni",
@@ -2492,22 +2499,6 @@
      "n": "NovelKeys",
      "r": "US",
      "u": "https://novelkeys.com/products/cyl-evil-dolch-the-split-keycaps"
-    }
-   ]
-  },
-  {
-   "id": "ok-ii-keycaps",
-   "name": "O.K.II Keycaps",
-   "type": "keycaps",
-   "kind": "gb",
-   "note": "Matching deskmat and screw tray in the same group buy.",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/53ab8ea4da8cde5d3b982535c6b34a41-large5000.webp?v=1790588301&width=700",
-   "vendors": [
-    {
-     "n": "Qwertypop",
-     "r": "SG",
-     "u": "https://qwertyqop.com/products/o-k-ii-keycaps"
     }
    ]
   },
