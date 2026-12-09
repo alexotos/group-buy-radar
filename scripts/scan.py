@@ -216,6 +216,8 @@ def main():
             available = any(x.get("available") for x in p.get("variants") or [])
             if not available and not soon:
                 continue
+            if not soon and not price_of(p):  # $0.00 placeholder pages (e.g. colorway/layout pickers)
+                continue
             if ADDON.search(title) and not re.search(r"group[\s-]?buy|\bgb\b|pre[\s-]?order", title, re.I):
                 continue
             if done or not (kw or recent):
