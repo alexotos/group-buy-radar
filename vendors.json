@@ -1,0 +1,965 @@
+{
+ "note": "Alex's trusted vendors (alexotos.com/keyboard-vendor-list). Edit this list by hand; the scanner reads it. tier 1 = shops that regularly run group buys.",
+ "vendors": [
+  {
+   "n": "NovelKeys",
+   "r": "US",
+   "d": "novelkeys.com",
+   "tier": 1
+  },
+  {
+   "n": "CannonKeys",
+   "r": "US",
+   "d": "cannonkeys.com",
+   "tier": 1
+  },
+  {
+   "n": "KBDfans",
+   "r": "CN",
+   "d": "kbdfans.com",
+   "tier": 1
+  },
+  {
+   "n": "Prototypist",
+   "r": "UK",
+   "d": "prototypist.net",
+   "tier": 1
+  },
+  {
+   "n": "Delta Key Co",
+   "r": "EU",
+   "d": "deltakeyco.com",
+   "tier": 1
+  },
+  {
+   "n": "Omnitype",
+   "r": "US",
+   "d": "omnitype.com",
+   "tier": 1
+  },
+  {
+   "n": "Keybay",
+   "r": "CA",
+   "d": "keybay.tech",
+   "tier": 1
+  },
+  {
+   "n": "Swagkeys",
+   "r": "KR",
+   "d": "swagkeys.com",
+   "tier": 1
+  },
+  {
+   "n": "Oblotzky Industries",
+   "r": "EU",
+   "d": "oblotzky.industries",
+   "tier": 1
+  },
+  {
+   "n": "Geon Works",
+   "r": "KR",
+   "d": "geon.works",
+   "tier": 1
+  },
+  {
+   "n": "iLumKB",
+   "r": "SG",
+   "d": "ilumkb.com",
+   "tier": 1
+  },
+  {
+   "n": "Deskhero",
+   "r": "CA",
+   "d": "deskhero.ca",
+   "tier": 1
+  },
+  {
+   "n": "Kinetic Labs",
+   "r": "US",
+   "d": "kineticlabs.com",
+   "tier": 1
+  },
+  {
+   "n": "Mode Designs",
+   "r": "US",
+   "d": "modedesigns.com",
+   "tier": 1
+  },
+  {
+   "n": "Bowl Keyboards",
+   "r": "US",
+   "d": "bowlkeyboards.com",
+   "tier": 1
+  },
+  {
+   "n": "Wuque Studio",
+   "r": "CN",
+   "d": "shop.wuquestudio.com",
+   "tier": 1
+  },
+  {
+   "n": "Qwertykeys",
+   "r": "CN",
+   "d": "qwertykeys.com",
+   "tier": 1
+  },
+  {
+   "n": "Meletrix",
+   "r": "CN",
+   "d": "meletrix.com",
+   "tier": 1
+  },
+  {
+   "n": "Mechboards",
+   "r": "UK",
+   "d": "mechboards.co.uk",
+   "tier": 1
+  },
+  {
+   "n": "Yushakobo",
+   "r": "JP",
+   "d": "yushakobo.jp",
+   "tier": 1
+  },
+  {
+   "n": "Pantheon Keys",
+   "r": "SG",
+   "d": "pantheonkeys.com",
+   "tier": 1
+  },
+  {
+   "n": "Aiglatson Studio",
+   "r": "TH",
+   "d": "aiglatsonstudio.com",
+   "tier": 1
+  },
+  {
+   "n": "zFrontier",
+   "r": "CN",
+   "d": "en.zfrontier.com",
+   "tier": 1
+  },
+  {
+   "n": "Kibou",
+   "r": "CN",
+   "d": "kibou.store",
+   "tier": 1
+  },
+  {
+   "n": "Type Machina",
+   "r": "US",
+   "d": "typemachina.com",
+   "tier": 1
+  },
+  {
+   "n": "Divinikey",
+   "r": "US",
+   "d": "divinikey.com",
+   "tier": 1
+  },
+  {
+   "n": "Unikeys",
+   "r": "CA",
+   "d": "unikeyboards.com",
+   "tier": 1
+  },
+  {
+   "n": "Minokeys",
+   "r": "CA",
+   "d": "minokeys.com",
+   "tier": 1
+  },
+  {
+   "n": "Switchkeys",
+   "r": "AU",
+   "d": "www.switchkeys.com.au",
+   "tier": 1
+  },
+  {
+   "n": "KeebzNCables",
+   "r": "AU",
+   "d": "www.keebzncables.com",
+   "tier": 1
+  },
+  {
+   "n": "Cafege",
+   "r": "AU",
+   "d": "cafege.com.au",
+   "tier": 1
+  },
+  {
+   "n": "Monstargear",
+   "r": "KR",
+   "d": "www.monstargears.com",
+   "tier": 1
+  },
+  {
+   "n": "Keyspresso",
+   "r": "CA",
+   "d": "keyspresso.ca",
+   "tier": 2
+  },
+  {
+   "n": "HypeKeyboards",
+   "r": "CA",
+   "d": "hypekeyboards.ca",
+   "tier": 2
+  },
+  {
+   "n": "BeaverKeys",
+   "r": "CA",
+   "d": "beaverkeys.ca",
+   "tier": 2
+  },
+  {
+   "n": "Zeal",
+   "r": "CA",
+   "d": "zealpc.net",
+   "tier": 2
+  },
+  {
+   "n": "ApexKeyboards",
+   "r": "CA",
+   "d": "www.apexkeyboards.ca",
+   "tier": 2
+  },
+  {
+   "n": "Vintkeys",
+   "r": "CA",
+   "d": "vintkeys.ca",
+   "tier": 2
+  },
+  {
+   "n": "Mech Land",
+   "r": "CA",
+   "d": "mech.land",
+   "tier": 2
+  },
+  {
+   "n": "RNDKBD",
+   "r": "CA",
+   "d": "rndkbd.com",
+   "tier": 2
+  },
+  {
+   "n": "Shockport",
+   "r": "CA",
+   "d": "shockport.com",
+   "tier": 2
+  },
+  {
+   "n": "Osume Keys",
+   "r": "CA",
+   "d": "osume.com",
+   "tier": 2
+  },
+  {
+   "n": "Feng Studio",
+   "r": "CA",
+   "d": "fengstudio.ca",
+   "tier": 2
+  },
+  {
+   "n": "Keyz.io",
+   "r": "CA",
+   "d": "keyz.io",
+   "tier": 2
+  },
+  {
+   "n": "NyxKeys",
+   "r": "CA",
+   "d": "www.nyxkeys.com",
+   "tier": 2
+  },
+  {
+   "n": "X-Bows",
+   "r": "CA",
+   "d": "x-bows.com",
+   "tier": 2
+  },
+  {
+   "n": "TurtleKeebs",
+   "r": "CA",
+   "d": "turtlekeebs.com",
+   "tier": 2
+  },
+  {
+   "n": "Clickety Split",
+   "r": "CA",
+   "d": "clicketysplit.ca",
+   "tier": 2
+  },
+  {
+   "n": "MajorKB",
+   "r": "CA",
+   "d": "www.majorkb.com",
+   "tier": 2
+  },
+  {
+   "n": "Omega Keys",
+   "r": "CA",
+   "d": "omegakeys.ca",
+   "tier": 2
+  },
+  {
+   "n": "ONEofZero",
+   "r": "CA",
+   "d": "oneofzero.net",
+   "tier": 2
+  },
+  {
+   "n": "Toronto Keyboard Man",
+   "r": "CA",
+   "d": "torontokeyboardman.ca",
+   "tier": 2
+  },
+  {
+   "n": "3dKeycap",
+   "r": "CA",
+   "d": "3dkeycap.com",
+   "tier": 2
+  },
+  {
+   "n": "Modern Coup Design Studio",
+   "r": "CA",
+   "d": "www.moderncoup.com",
+   "tier": 2
+  },
+  {
+   "n": "Milktooth",
+   "r": "US",
+   "d": "milktooth.com",
+   "tier": 2
+  },
+  {
+   "n": "Ceremony",
+   "r": "US",
+   "d": "useceremony.com",
+   "tier": 2
+  },
+  {
+   "n": "Wired In",
+   "r": "US",
+   "d": "wiredin.design",
+   "tier": 2
+  },
+  {
+   "n": "Dangkeebs",
+   "r": "US",
+   "d": "dangkeebs.com",
+   "tier": 2
+  },
+  {
+   "n": "Mechanical Keyboards",
+   "r": "US",
+   "d": "mechanicalkeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Keyspensory",
+   "r": "US",
+   "d": "keyspensory.store",
+   "tier": 2
+  },
+  {
+   "n": "Keebfront",
+   "r": "US",
+   "d": "keebfront.com",
+   "tier": 2
+  },
+  {
+   "n": "Odin PC",
+   "r": "US",
+   "d": "www.odinpc.com",
+   "tier": 2
+  },
+  {
+   "n": "Lume Keebs",
+   "r": "US",
+   "d": "lumekeebs.com",
+   "tier": 2
+  },
+  {
+   "n": "Flashquark",
+   "r": "US",
+   "d": "flashquark.com",
+   "tier": 2
+  },
+  {
+   "n": "ClickClack",
+   "r": "US",
+   "d": "clickclack.io",
+   "tier": 2
+  },
+  {
+   "n": "Ordinary Labs",
+   "r": "US",
+   "d": "ordinarylabs.com",
+   "tier": 2
+  },
+  {
+   "n": "Prime Keyboards",
+   "r": "US",
+   "d": "www.primekb.com",
+   "tier": 2
+  },
+  {
+   "n": "Keycult",
+   "r": "US",
+   "d": "keycult.com",
+   "tier": 2
+  },
+  {
+   "n": "pkkeyboards",
+   "r": "US",
+   "d": "pkkeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Thockpop",
+   "r": "US",
+   "d": "thockpop.com",
+   "tier": 2
+  },
+  {
+   "n": "KeebsForAll",
+   "r": "US",
+   "d": "keebsforall.com",
+   "tier": 2
+  },
+  {
+   "n": "Stupid Bullets Tech",
+   "r": "US",
+   "d": "stupidbulletstech.com",
+   "tier": 2
+  },
+  {
+   "n": "Asceny Gear",
+   "r": "US",
+   "d": "asceny.com",
+   "tier": 2
+  },
+  {
+   "n": "The Key Machine",
+   "r": "US",
+   "d": "thekeymachine.com",
+   "tier": 2
+  },
+  {
+   "n": "Teal Technik",
+   "r": "US",
+   "d": "tealtechnik.com",
+   "tier": 2
+  },
+  {
+   "n": "Little Keyboards",
+   "r": "US",
+   "d": "www.littlekeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Ringerkeys",
+   "r": "US",
+   "d": "ringerkeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Clawsome Boards",
+   "r": "US",
+   "d": "www.clawboards.xyz",
+   "tier": 2
+  },
+  {
+   "n": "Keeb.io",
+   "r": "US",
+   "d": "keeb.io",
+   "tier": 2
+  },
+  {
+   "n": "1upkeyboards",
+   "r": "US",
+   "d": "1upkeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Hippokeys",
+   "r": "US",
+   "d": "hippokeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Invokeys Co.",
+   "r": "US",
+   "d": "invokeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Upgrade Keyboards",
+   "r": "US",
+   "d": "upgradekeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Poverty Keys",
+   "r": "US",
+   "d": "povertykeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Keebhut",
+   "r": "US",
+   "d": "keebhut.com",
+   "tier": 2
+  },
+  {
+   "n": "Apos Audio",
+   "r": "US",
+   "d": "apos.audio",
+   "tier": 2
+  },
+  {
+   "n": "Clackify",
+   "r": "US",
+   "d": "clackify.com",
+   "tier": 2
+  },
+  {
+   "n": "KBDcraft",
+   "r": "US",
+   "d": "kbdcraft.store",
+   "tier": 2
+  },
+  {
+   "n": "Signature Plastics",
+   "r": "US",
+   "d": "spkeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Typface",
+   "r": "US",
+   "d": "typface.com",
+   "tier": 2
+  },
+  {
+   "n": "Carolina Mech",
+   "r": "US",
+   "d": "carolinamech.com",
+   "tier": 2
+  },
+  {
+   "n": "Keebhaus",
+   "r": "US",
+   "d": "keebhaus.com",
+   "tier": 2
+  },
+  {
+   "n": "Nonamekeys",
+   "r": "US",
+   "d": "nonamekeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Thocc Exchange",
+   "r": "UK",
+   "d": "thoccexchange.com",
+   "tier": 2
+  },
+  {
+   "n": "Sneakbox",
+   "r": "UK",
+   "d": "sneakbox.com",
+   "tier": 2
+  },
+  {
+   "n": "Signatura & Co.",
+   "r": "UK",
+   "d": "signatura.limited",
+   "tier": 2
+  },
+  {
+   "n": "Mechbox",
+   "r": "UK",
+   "d": "mechbox.co.uk",
+   "tier": 2
+  },
+  {
+   "n": "OZO Keyboards",
+   "r": "UK",
+   "d": "ozokeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "MechMods",
+   "r": "UK",
+   "d": "www.mechmods.co.uk",
+   "tier": 2
+  },
+  {
+   "n": "Serpent Keys",
+   "r": "UK",
+   "d": "www.serpentkeys.co.uk",
+   "tier": 2
+  },
+  {
+   "n": "RGBKeys",
+   "r": "EU",
+   "d": "rgbkeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Antipode",
+   "r": "EU",
+   "d": "www.antipode.no",
+   "tier": 2
+  },
+  {
+   "n": "Salvun",
+   "r": "EU",
+   "d": "salvun.com",
+   "tier": 2
+  },
+  {
+   "n": "KeebMat",
+   "r": "EU",
+   "d": "keebmat.com",
+   "tier": 2
+  },
+  {
+   "n": "Eloquent Clicks",
+   "r": "EU",
+   "d": "www.eloquentclicks.com",
+   "tier": 2
+  },
+  {
+   "n": "GMK Official Store",
+   "r": "EU",
+   "d": "www.gmk.net",
+   "tier": 2
+  },
+  {
+   "n": "Keycapsule",
+   "r": "EU",
+   "d": "keycapsule.shop",
+   "tier": 2
+  },
+  {
+   "n": "ThockFactory",
+   "r": "EU",
+   "d": "thockfactory.com",
+   "tier": 2
+  },
+  {
+   "n": "Splitkb",
+   "r": "EU",
+   "d": "splitkb.com",
+   "tier": 2
+  },
+  {
+   "n": "MonacoKeys",
+   "r": "EU",
+   "d": "monacokeys.de",
+   "tier": 2
+  },
+  {
+   "n": "Keycapsss",
+   "r": "EU",
+   "d": "keycapsss.com",
+   "tier": 2
+  },
+  {
+   "n": "42. Keebs",
+   "r": "EU",
+   "d": "42keebs.eu",
+   "tier": 2
+  },
+  {
+   "n": "KBnordic",
+   "r": "EU",
+   "d": "kbnordic.eu",
+   "tier": 2
+  },
+  {
+   "n": "Maxgaming",
+   "r": "EU",
+   "d": "www.maxgaming.com",
+   "tier": 2
+  },
+  {
+   "n": "keyoo",
+   "r": "EU",
+   "d": "keyoo-keyboards.de",
+   "tier": 2
+  },
+  {
+   "n": "Cable Hero",
+   "r": "EU",
+   "d": "cableshero.com",
+   "tier": 2
+  },
+  {
+   "n": "Geekboards",
+   "r": "EU",
+   "d": "geekboards.de",
+   "tier": 2
+  },
+  {
+   "n": "Coffeekeys",
+   "r": "EU",
+   "d": "coffeekeys.eu",
+   "tier": 2
+  },
+  {
+   "n": "KHOR",
+   "r": "EU",
+   "d": "khor.store",
+   "tier": 2
+  },
+  {
+   "n": "Rationalkeys",
+   "r": "EU",
+   "d": "www.rationalkeys.com.tr",
+   "tier": 2
+  },
+  {
+   "n": "KeebSupply",
+   "r": "EU",
+   "d": "keeb.supply",
+   "tier": 2
+  },
+  {
+   "n": "Ktechs",
+   "r": "SG",
+   "d": "ktechs.store",
+   "tier": 2
+  },
+  {
+   "n": "Qwertypop",
+   "r": "SG",
+   "d": "qwertyqop.com",
+   "tier": 2
+  },
+  {
+   "n": "Momoka",
+   "r": "TW",
+   "d": "www.momoka.co",
+   "tier": 2
+  },
+  {
+   "n": "Basekeys",
+   "r": "JP",
+   "d": "basekeys.jp",
+   "tier": 2
+  },
+  {
+   "n": "Talpkeyboard",
+   "r": "JP",
+   "d": "shop.talpkeyboard.com",
+   "tier": 2
+  },
+  {
+   "n": "LuminKey",
+   "r": "CN",
+   "d": "www.luminkey.com",
+   "tier": 2
+  },
+  {
+   "n": "Chosfox",
+   "r": "CN",
+   "d": "chosfox.com",
+   "tier": 2
+  },
+  {
+   "n": "Graystudio",
+   "r": "CN",
+   "d": "graystudio.club",
+   "tier": 2
+  },
+  {
+   "n": "KPrepublic",
+   "r": "CN",
+   "d": "kprepublic.com",
+   "tier": 2
+  },
+  {
+   "n": "Matrix Keyboards",
+   "r": "CN",
+   "d": "matrixkeyboards.com",
+   "tier": 2
+  },
+  {
+   "n": "Jackylab",
+   "r": "CN",
+   "d": "jackylab.com",
+   "tier": 2
+  },
+  {
+   "n": "Melgeek",
+   "r": "CN",
+   "d": "www.melgeek.com",
+   "tier": 2
+  },
+  {
+   "n": "ChillKey",
+   "r": "CN",
+   "d": "chilkey.com",
+   "tier": 2
+  },
+  {
+   "n": "FKcaps",
+   "r": "CN",
+   "d": "fkcaps.com",
+   "tier": 2
+  },
+  {
+   "n": "KeyPro",
+   "r": "CN",
+   "d": "keyprokb.com",
+   "tier": 2
+  },
+  {
+   "n": "Kezewa",
+   "r": "CN",
+   "d": "kezewa.store",
+   "tier": 2
+  },
+  {
+   "n": "TTC Switches",
+   "r": "CN",
+   "d": "ttcswitches.com",
+   "tier": 2
+  },
+  {
+   "n": "YUZU Keycaps",
+   "r": "CN",
+   "d": "yuzukeycaps.com",
+   "tier": 2
+  },
+  {
+   "n": "Mechkey Store",
+   "r": null,
+   "d": "mechkey.store",
+   "tier": 2
+  },
+  {
+   "n": "GoblinTechKeys",
+   "r": null,
+   "d": "goblintechkeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Keyhive",
+   "r": null,
+   "d": "keyhive.xyz",
+   "tier": 2
+  },
+  {
+   "n": "Splitted Space",
+   "r": null,
+   "d": "splitted.space",
+   "tier": 2
+  },
+  {
+   "n": "Keyboard Treehouse",
+   "r": "AU",
+   "d": "keyboardtreehouse.com",
+   "tier": 2
+  },
+  {
+   "n": "BerserKeys",
+   "r": "AU",
+   "d": "berserkeys.com.au",
+   "tier": 2
+  },
+  {
+   "n": "Machina",
+   "r": "AU",
+   "d": "machina.mx",
+   "tier": 2
+  },
+  {
+   "n": "Mechstock",
+   "r": "AU",
+   "d": "mechstock.com.au",
+   "tier": 2
+  },
+  {
+   "n": "Custom KBD",
+   "r": "AU",
+   "d": "customkbd.com",
+   "tier": 2
+  },
+  {
+   "n": "Thocc Supply",
+   "r": "AU",
+   "d": "thocc.supply",
+   "tier": 2
+  },
+  {
+   "n": "Keebd",
+   "r": "AU",
+   "d": "keebd.com",
+   "tier": 2
+  },
+  {
+   "n": "CLS Tech",
+   "r": "AU",
+   "d": "clstech.com.au",
+   "tier": 2
+  },
+  {
+   "n": "All Caps",
+   "r": "AU",
+   "d": "allcaps.store",
+   "tier": 2
+  },
+  {
+   "n": "Kea Workshop",
+   "r": "NZ",
+   "d": "www.keaworkshop.com",
+   "tier": 2
+  },
+  {
+   "n": "StacksKB",
+   "r": "IN",
+   "d": "stackskb.com",
+   "tier": 2
+  },
+  {
+   "n": "Meckeys",
+   "r": "IN",
+   "d": "www.meckeys.com",
+   "tier": 2
+  },
+  {
+   "n": "Neo Macro",
+   "r": "IN",
+   "d": "neomacro.in",
+   "tier": 2
+  },
+  {
+   "n": "CtrlShiftStore",
+   "r": "IN",
+   "d": "ctrlshiftstore.com",
+   "tier": 2
+  },
+  {
+   "n": "Fancy Customs",
+   "r": "LATAM",
+   "d": "fancycustoms.com",
+   "tier": 2
+  },
+  {
+   "n": "LatamKeys",
+   "r": "LATAM",
+   "d": "latamkeys.com",
+   "tier": 2
+  },
+  {
+   "n": "CtrlShiftEsc",
+   "r": "ZA",
+   "d": "www.ctrlshiftesc.co.za",
+   "tier": 2
+  }
+ ]
+}

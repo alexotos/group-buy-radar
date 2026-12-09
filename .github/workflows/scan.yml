@@ -1,0 +1,42 @@
+name: Scan vendors
+
+on:
+  schedule:
+    # Mondays and Thursdays, about an hour before the Claude review task (7:41 Toronto).
+    - cron: "40 11 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Full pass: look back this many days (blank = since the last Radar update)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan vendor feeds
+        run: |
+          if [ -n "${{ github.event.inputs.days }}" ]; then
+            python3 scripts/scan.py --days "${{ github.event.inputs.days }}"
+          else
+            python3 scripts/scan.py
+          fi
+      - name: Commit candidates.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candidates.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar scan: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
