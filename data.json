@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-09",
- "checked": "Full check of all 32 main group buy shops plus about 75 of the other vendor list shops (around 25 sites refused automated checks).",
+ "checked": "Full 90-day pass of 119 of Alex's 160 listed shops via their product feeds (41 shops have no readable feed).",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -23,6 +23,16 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/gmk-mtnu-1976-keycap-set-group-buy"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-mtnu-1976"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/group-buy-gmk-mtnu-1976"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/MTNU_1976_Encore_Gallery.png?v=1796360714&width=700"
@@ -62,6 +72,21 @@
      "n": "Keycapsule",
      "r": "EU",
      "u": "https://keycapsule.shop/products/clavier-cat60"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-cat-60-barebone-kit-single-cat"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/kbdfans-cat-60-keyboard"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/kbdfans-cat60"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Cat__G_01.jpg?v=1795287117&width=700"
@@ -91,6 +116,11 @@
      "n": "zFrontier",
      "r": "CN",
      "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-neon-vice"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-neon-vice"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/60_CloseUp_NeonVice-withNovelties_Edited_a6cf790e-812f-441b-a02d-a6f260e06d24.png?v=1794849334&width=700"
@@ -118,6 +148,31 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-gorp-r2"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-gorp-r2"
+    },
+    {
+     "n": "Deskhero",
+     "r": "CA",
+     "u": "https://deskhero.ca/products/gmk-cyl-gorp"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-gorp-keycaps"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/gmk-cyl-gorp"
     }
    ],
    "img": "https://omnitype.com/cdn/shop/files/GMK_CYL_Gorp_Product_Photo-11.jpg?v=1778700510&width=700"
@@ -152,6 +207,26 @@
      "n": "Minokeys",
      "r": "CA",
      "u": "https://minokeys.com/products/gmk-cyl-pilot"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-pilot"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gmk-cyl-pilot"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-pilot"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/gmk-cyl-pilot"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/GMK_CYL_Pilot_1.png?v=1795802147&width=700"
@@ -190,6 +265,16 @@
      "n": "Pantheon Keys",
      "r": "SG",
      "u": "https://pantheonkeys.com/products/gb-gmk-cyl-liminal-abs-keycap-set"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-liminal-keycap-set-group-buy"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gmk-luminal"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/render-6-large.webp?v=1792676883&width=700"
@@ -215,6 +300,16 @@
      "n": "Oblotzky Industries",
      "r": "EU",
      "u": "https://oblotzky.industries/products/gmk-mtnu-dasher"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-gmk-mtnu-dasher"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-mtnu-dasher"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/03-j01-plain.jpg?v=1793796316&width=700"
@@ -253,6 +348,16 @@
      "n": "Switchkeys",
      "r": "AU",
      "u": "https://www.switchkeys.com.au/products/gmk-cyl-draco-group-buy"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-draco"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gmk-cyl-draco"
     }
    ],
    "end": "2026-12-27",
@@ -285,6 +390,16 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/dcs-night-abs-double-shot-keycap-set-gb",
      "p": "From US$7"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/dcs-nights-keycap-set-alps-group-buy"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/dcs-nights"
     }
    ],
    "designer": "Kaptain Mike",
@@ -310,6 +425,21 @@
      "n": "Ktechs",
      "r": "SG",
      "u": "https://ktechs.store/products/pbtfans-ctrl-frek"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/pbtfans-ctrl-frek"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/pbtfans-ctrl-frek-keycaps"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/pbtfans-ctrlfrek-deskmat-mini"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/pbtfans-ctrl-frek-d02-2eba1bce9d474c26.webp?v=1795290961&width=700"
@@ -355,6 +485,11 @@
      "n": "Pantheon Keys",
      "r": "SG",
      "u": "https://pantheonkeys.com/products/gb-swg-koyo-abs-keycap-set"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/swg-koyo"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_98db1bb4-e996-436d-93e4-e8f80df1772b.jpg?v=1791987381&width=700"
@@ -430,6 +565,16 @@
      "n": "Qwertypop",
      "r": "SG",
      "u": "https://qwertyqop.com/products/smurve80-r2-lume-edition-barebones-kit"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/smurve80-r2"
+    },
+    {
+     "n": "OZO Keyboards",
+     "r": "UK",
+     "u": "https://ozokeyboards.com/products/play-keyboards-smurve80-r2-lume-edition-keyboard"
     }
    ],
    "img": "https://prototypist.net/cdn/shop/files/Smurve80_ISO-DE_LeftFront.png?v=1796120182&width=700"
@@ -468,6 +613,16 @@
      "r": "TH",
      "u": "https://aiglatsonstudio.com/products/gmk-denim-r2",
      "end": "2026-12-20"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-denim-r2"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-denim-r2"
     }
    ],
    "end": "2026-12-20",
@@ -493,6 +648,31 @@
      "r": "US",
      "u": "https://typemachina.com/products/gmk-cyl-skidolcha-r2",
      "end": "2026-12-12"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-skidolcha"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-skidolcha-r2"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-skidolcha"
+    },
+    {
+     "n": "Apos Audio",
+     "r": "US",
+     "u": "https://apos.audio/products/gmk-cyl-skidolcha-r2"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/gmk-cyl-skidolcha"
     }
    ],
    "end": "2026-12-12",
@@ -512,6 +692,11 @@
      "n": "Swagkeys",
      "r": "KR",
      "u": "https://swagkeys.com/products/group-buy-swg-classic-blue-%EC%82%AC%EB%B3%B8"
+    },
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/swg-classic-blue-keycaps"
     }
    ],
    "img": "https://swagkeys.com/cdn/shop/files/5841.webp?v=1777852574&width=700"
@@ -555,6 +740,11 @@
      "n": "Mech Land",
      "r": "CA",
      "u": "https://mech.land/products/nuxros-84-tkl-wrist-rest"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/84-wrist-rest"
     }
    ],
    "end": "2026-12-10",
@@ -577,6 +767,26 @@
      "n": "Oblotzky Industries",
      "r": "EU",
      "u": "https://oblotzky.industries/products/gmk-cyl-ghostship"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-ghostship-keycap-set-group-buy"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-ghostship"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-ghostship"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/gmk-cyl-ghostship"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Ghostship_Akuma.jpg?v=1795183953&width=700"
@@ -609,6 +819,16 @@
      "n": "Delta Key Co",
      "r": "EU",
      "u": "https://deltakeyco.com/products/gmk-cyl-varenye"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/gmk-cyl-varenye"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-varenye-keycap-set-pre-order"
     }
    ],
    "img": "https://deltakeyco.com/cdn/shop/files/frog-wide.webp?v=1788488048&width=700"
@@ -631,6 +851,11 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/gb-keykobo-cobalt-abs-double-shot-keycap-set",
      "p": "From US$17"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/kkb-cobalt-keycap-set-pre-order"
     }
    ],
    "img": "https://deltakeyco.com/cdn/shop/files/hZaiGJv.jpg?v=1787390288&width=700"
@@ -652,6 +877,11 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/swg-nightshift-keycap-set-pre-order"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/swg-nightshift"
     }
    ],
    "img": "https://deltakeyco.com/cdn/shop/files/unnamed_6fac4d39-4598-4e2d-a290-47af580456d2.jpg?v=1791987094&width=700"
@@ -668,6 +898,11 @@
      "n": "CannonKeys",
      "r": "US",
      "u": "https://cannonkeys.com/products/touchstone"
+    },
+    {
+     "n": "RNDKBD",
+     "r": "CA",
+     "u": "https://rndkbd.com/products/gb-touchstone-full-size-keyboard-kit"
     }
    ],
    "img": "https://cannonkeys.com/cdn/shop/files/S6GKMOR1_o_6cf28ae9-6a4d-4a78-98f2-887704b54c2c.jpg?v=1770763740&width=700"
@@ -830,7 +1065,8 @@
      "r": "CN",
      "u": "https://kbdfans.com/products/pbtfans-last-logic"
     }
-   ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/01_base_7ab02cd0-6c29-4d9c-aea0-83a196759d06.jpg?v=1793176879&width=700"
   },
   {
    "id": "pbtfans-genius-81",
@@ -844,7 +1080,8 @@
      "r": "CN",
      "u": "https://kbdfans.com/products/pbtfans-genius-81"
     }
-   ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/01_Base_68b38d55-5c87-4150-8fbb-221ef5bfb6e7.jpg?v=1791857686&width=700"
   },
   {
    "id": "pbtfans-idol-tenshi",
@@ -964,6 +1201,11 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-cyl-beige-boogaloo"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-beige-boogaloo"
     }
    ],
    "note": "NovelKeys closed Nov 27; still open at Oblotzky and iLumkb.",
@@ -999,6 +1241,11 @@
      "n": "Ktechs",
      "r": "SG",
      "u": "https://ktechs.store/products/seal80-night-edition"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-sensy-seal80-dcs-night-special-edition-barebone-kit"
     }
    ],
    "added": "2026-12-04",
@@ -1034,6 +1281,21 @@
      "n": "zFrontier",
      "r": "CN",
      "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-3077"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-3077-keycap-set-group-buy"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-gmk-cyl-3077"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gmk-cyl-3077"
     }
    ],
    "added": "2026-12-04",
@@ -1103,6 +1365,16 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/gmk-mtnu-oblivion"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-mtnu-oblivion-keycap-set-pre-order"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-mtnu-oblivion"
     }
    ],
    "added": "2026-12-04",
@@ -1122,6 +1394,26 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-rainy-day-r3"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-rainy-day-r3"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-gmk-cyl-rainy-day-r3"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-rainy-day-r3"
+    },
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/group-buy-gmk-rainy-day-r3"
     }
    ],
    "added": "2026-12-04",
@@ -1138,6 +1430,16 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/group-buy-vida-doo-keyboard-kit"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/vida-doo-keyboard-kit"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-vida-doo-and-do-25-barebone-kit"
     }
    ],
    "added": "2026-12-04",
@@ -1166,6 +1468,16 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-cyl-burgundy"
+    },
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/gmk-burgundy-cyl"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-burgundy-keycaps"
     }
    ],
    "added": "2026-12-04",
@@ -1193,6 +1505,11 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-spacekeys-ec"
+    },
+    {
+     "n": "Omnitype",
+     "r": "US",
+     "u": "https://omnitype.com/products/gmk-spacekeys-ec"
     }
    ],
    "added": "2026-12-04",
@@ -1211,6 +1528,21 @@
      "n": "zFrontier",
      "r": "CN",
      "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-motif"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/gmk-cyl-motif-keycaps"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-motif"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-cyl-motif"
     }
    ],
    "added": "2026-12-04",
@@ -1252,6 +1584,21 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/mw-zoltraak-abs-double-shot-keycap-set",
      "p": "From US$18"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/mw-zoltraak"
+    },
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/gb-mw-zoltraak"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-mw-zoltraak-abs-keycap-set"
     }
    ],
    "added": "2026-12-04",
@@ -1336,6 +1683,11 @@
      "n": "zFrontier",
      "r": "CN",
      "u": "https://en.zfrontier.com/products/doo-do25-extras"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/vida-do-25-keyboard"
     }
    ],
    "added": "2026-12-04",
@@ -1356,6 +1708,21 @@
      "n": "Coffeekeys",
      "r": "EU",
      "u": "https://coffeekeys.eu/products/chilkey-sf60-diamond-edition-hall-effect-gaming-keyboard"
+    },
+    {
+     "n": "OZO Keyboards",
+     "r": "UK",
+     "u": "https://ozokeyboards.com/products/chilkey-sf60-diamond-edition-hall-effect-keyboard"
+    },
+    {
+     "n": "ChillKey",
+     "r": "CN",
+     "u": "https://chilkey.com/products/chilkey-sf60-diamond-edition-hall-effect-gaming-keyboard"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-sf60-diamond-edition-he-gaming-keyboard"
     }
    ],
    "added": "2026-12-04",
@@ -1373,6 +1740,16 @@
      "n": "Coffeekeys",
      "r": "EU",
      "u": "https://coffeekeys.eu/products/group-buy-gmk-cyl-purple"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-gmk-cyl-purple"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-purple"
     }
    ],
    "added": "2026-12-04",
@@ -1390,6 +1767,16 @@
      "n": "Coffeekeys",
      "r": "EU",
      "u": "https://coffeekeys.eu/products/group-buy-gmk-salamander"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-cyl-salamander"
+    },
+    {
+     "n": "Thocc Exchange",
+     "r": "UK",
+     "u": "https://thoccexchange.com/products/gmk-cyl-salamander-group-buy"
     }
    ],
    "added": "2026-12-04",
@@ -1420,6 +1807,11 @@
      "n": "RNDKBD",
      "r": "CA",
      "u": "https://rndkbd.com/products/gmk-cyl-blanks"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gmk-cyl-blanks"
     }
    ],
    "added": "2026-12-04",
@@ -1457,6 +1849,11 @@
      "n": "Coffeekeys",
      "r": "EU",
      "u": "https://coffeekeys.eu/products/group-buy-kbs-flat-out"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-kbs-flat-out"
     }
    ],
    "added": "2026-12-04",
@@ -1502,6 +1899,11 @@
      "n": "Machina",
      "r": "AU",
      "u": "https://machina.mx/products/tiga-2"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-tiga-2-barebone-kit"
     }
    ]
   },
@@ -1563,6 +1965,1185 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/mag-bad-rabbit-pbt-double-shot-keycap-set"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/mag-bad-rabbit-keycap-set-group-buy"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/mag-bad-rabbit-keycaps"
+    }
+   ]
+  },
+  {
+   "id": "class60-v2",
+   "name": "Class60 V2",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-08",
+   "end": "2027-01-08",
+   "price": "From $240",
+   "ships": "Q2 2027",
+   "designer": "MM Studio",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/retro-green-angled.webp?v=1796712476&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/class60-v2"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/mm-class60-v2-keyboard-kit-group-buy"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/class60-v2-barebone-kit",
+     "p": "C$349"
+    },
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-mm-studio-class-60-v2"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/mm-studio-class60-v2-keyboard"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/mm-studio-class60-v2-keyboard"
+    },
+    {
+     "n": "Coffeekeys",
+     "r": "EU",
+     "u": "https://coffeekeys.eu/products/class60v2-plates",
+     "p": "€240"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/class60-v2",
+     "p": "S$312"
+    }
+   ]
+  },
+  {
+   "id": "onibi-deskmat",
+   "name": "Onibi Deskmat",
+   "type": "accessory",
+   "kind": "preorder",
+   "soon": true,
+   "note": "Deskmats to match the Onibi R2.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/01_Main_0000_b086268b-72ef-4b63-a7c4-c63d19b3201c.jpg?v=1758764527&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/onibi-deskmat"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/kbdfans-onibi-deskmat-azure-lotus-core-flame"
+    }
+   ]
+  },
+  {
+   "id": "swg-crimson-cadet",
+   "name": "SWG Crimson Cadet",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From £10",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/RED-2_c12e3782-2395-45ac-ac94-9ca072681ca1.jpg?v=1791970890&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/swg-crimson-cadet-keycap-set-pre-order"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-swg-crimson-cadet"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/swg-crimson-cadet"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/swg-crimson-cadet"
+    }
+   ]
+  },
+  {
+   "id": "swg-space-cadet",
+   "name": "SWG Space Cadet",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From £10",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/BASE-SPACE.png?v=1791969863&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/swg-space-cadet-keycap-set-pre-order"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-swg-space-cadet"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/swg-space-cadet"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/swg-space-cadet"
+    }
+   ]
+  },
+  {
+   "id": "swg-forest-cadet",
+   "name": "SWG Forest Cadet",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From £10",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GREEN-1_ecdd5ad4-4a02-426f-90a3-a9e9f3972ef6.jpg?v=1791971562&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/swg-forest-cadet-keycap-set-pre-order"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-swg-forest-cadet"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/swg-forest-cadet"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-boho",
+   "name": "GMK CYL Boho (Small Batch)",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From £111.67",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_CYL_Boho_Kaze_Wide_cc958255-35a9-49d3-9904-e154ff475797.png?v=1790150534&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-boho-keycap-set-small-batch-pre-order"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-boho-r2"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/gmk-cyl-boho-small-batch"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-red-devils",
+   "name": "GMK CYL Red Devils R2",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Red-Devils-Carnival-2_2048x_535badce-b82a-4ff8-aadb-7c78bb308ca6.webp?v=1789394645&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-red-devils"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-red-devils-r2"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-cyl-red-devils"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gb-gmk-cyl-red-devils"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-red-devil-r2"
+    }
+   ]
+  },
+  {
+   "id": "limousine-cat-deskmat",
+   "name": "Limousine Cat Deskmat",
+   "type": "accessory",
+   "kind": "gb",
+   "price": "$25",
+   "designer": "Nuxroskb",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0709/1218/0500/files/97fd52e5-a534-4851-9e8d-5c5f78e20d27_copy.png?v=1794900869&width=700",
+   "vendors": [
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/limousine-cat-deskmat"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/nuxroskb-limousine-cat-deskmat"
+    },
+    {
+     "n": "Mech Land",
+     "r": "CA",
+     "u": "https://mech.land/products/limousine-cat-deskmat"
+    }
+   ]
+  },
+  {
+   "id": "dcs-chladni",
+   "name": "DCS Chladni",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DCS_Chladni_Beetle60_Gallery.png?v=1791195079&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/dcs-chladni-keycap-set"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/dcs-chladni"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/group-buy-dcs-chladni"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-zombie",
+   "name": "GMK CYL Zombie",
+   "type": "keycaps",
+   "kind": "preorder",
+   "note": "Group buy ran Oct 2–31; extras on pre-order.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_CYL_Zombie_Horde_01.png?v=1790676884&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-zombie-keycap-set"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-zombie"
+    }
+   ]
+  },
+  {
+   "id": "neo80-cu",
+   "name": "Neo80 Cu",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "A$265",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/16_3505e8ab-4055-4310-89b8-be455a1cc153.jpg?v=1762141174&width=700",
+   "vendors": [
+    {
+     "n": "Switchkeys",
+     "r": "AU",
+     "u": "https://www.switchkeys.com.au/products/neo80-cu-keyboard-kit-pre-order"
+    },
+    {
+     "n": "KeyPro",
+     "r": "CN",
+     "u": "https://keyprokb.com/products/pre-neo80cu"
+    }
+   ]
+  },
+  {
+   "id": "dcs-smrt-r2",
+   "name": "DCS SMRT R2",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DCS_SMRT_165.jpg?v=1789719224&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/dcs-smrt-r2-keycap-set-pre-order"
+    }
+   ]
+  },
+  {
+   "id": "mw-datenshi",
+   "name": "MW Datenshi",
+   "type": "keycaps",
+   "kind": "gb",
+   "price": "From US$15",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/board1.png?v=1792747594&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/mw-datenshi-pbt-dye-sub-keycap-set-group-buy",
+     "p": "From US$15"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-mw-datenshi"
+    }
+   ]
+  },
+  {
+   "id": "f8x",
+   "name": "Geon x Nuxroskb F8X",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "$395",
+   "note": "Prototypist and MonacoKeys list it as coming soon.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/geon-x-nuxroskb-f8x-keyboard-3685312.webp?v=1792202893&width=700",
+   "vendors": [
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/geon-x-nuxroskb-f8x-keyboard"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-f8x-keyboard-kit"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/f8x-80-tkl-mechanical-aluminium-keyboard-kit",
+     "p": "€399"
+    }
+   ]
+  },
+  {
+   "id": "pbs-kids-typewriter",
+   "name": "PBS Kids Typewriter",
+   "type": "keycaps",
+   "kind": "gb",
+   "price": "US$45",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/43.webp?v=1791276905&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/pbs-kids-typewriter-pbt-keycap-set"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-pbs-kids-typewriter"
+    }
+   ]
+  },
+  {
+   "id": "dcs-mudbeam",
+   "name": "DCS Mudbeam",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From £120.83",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DCS_Mudbeam_Desk_910_Wide.png?v=1781605775&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-dcs-mudbeam"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/dcs-mudbeam"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-arcade",
+   "name": "GMK CYL Arcade",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_Arcade_Complex_Render_1_MiKeyDigit.png?v=1785490664&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-arcade"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/gmk-arcade"
+    }
+   ]
+  },
+  {
+   "id": "deacon-tkl",
+   "name": "Deacon TKL",
+   "type": "keyboard",
+   "kind": "gb",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DSF4119.jpg?v=1789548399&width=700",
+   "vendors": [
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/deacon-colorway-and-layout"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-deacon-keyboard-kit"
+    }
+   ]
+  },
+  {
+   "id": "nexus-60",
+   "name": "Nexus 60",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "US$120",
+   "note": "Mechanical and Hall-effect compatible.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/lhiHjUlOa5rRvwGjeorPcUn-QDdK.jpg-cover960.webp?v=1789582312&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/nexus-60-keyboard-kit-mechanical-and-he-compatible",
+     "p": "US$120"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/nexus60",
+     "p": "A$200"
+    }
+   ]
+  },
+  {
+   "id": "pbtfans-glitch-zero",
+   "name": "PBTfans Glitch Zero",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/01-base_cdf947cc-3984-4c7e-ac58-800ebeca84ad.jpg?v=1796797397&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/pbtfans-glitch-zero"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-shellshocked",
+   "name": "GMK CYL Shellshocked",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMK_CYL_Shellshocked_GrandBase_square.png?v=1796796547&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-shellshocked"
+    }
+   ]
+  },
+  {
+   "id": "tofu40",
+   "name": "Tofu40",
+   "type": "keyboard",
+   "kind": "ic",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/Tofu40-_H_01.png?v=1796442176&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/tofu40-diy-kit"
+    }
+   ]
+  },
+  {
+   "id": "mode-sonnet",
+   "name": "Mode Sonnet",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "$299",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0279/3426/1330/files/sonnet-black_walnut-obsc-render.webp?v=1796717256&width=700",
+   "vendors": [
+    {
+     "n": "Mode Designs",
+     "r": "US",
+     "u": "https://modedesigns.com/products/sonnet"
+    }
+   ]
+  },
+  {
+   "id": "lowprokb-ambients-sunrise",
+   "name": "lowprokb Ambients Sunrise",
+   "type": "switches",
+   "kind": "preorder",
+   "soon": true,
+   "note": "Low-profile Choc tactile.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0582/0242/3501/files/Sunrise_0001_Sunrise_single.png?v=1796660368&width=700",
+   "vendors": [
+    {
+     "n": "Mechboards",
+     "r": "UK",
+     "u": "https://mechboards.co.uk/products/lowprokb-ambients-sunrise-coming-soon"
+    }
+   ]
+  },
+  {
+   "id": "mag-black-on-white",
+   "name": "MAG Black on White",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "price": "From €22",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/mag-black-on-white-render-2-2400.webp?v=1796394150&width=700",
+   "vendors": [
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/mag-black-on-white"
+    }
+   ]
+  },
+  {
+   "id": "glare-60-fe",
+   "name": "Glare 60 FE",
+   "type": "keyboard",
+   "kind": "gb",
+   "price": "$530",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/addonmain_3cca8174-11d8-49d5-946f-6d1720adcf00.png?v=1794280121&width=700",
+   "vendors": [
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-glare-60-fe-barebone-kit"
+    }
+   ]
+  },
+  {
+   "id": "nama-standard",
+   "name": "NAMA Standard Edition",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "A$1,230",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0602/3639/8777/files/MovementDetailPhotos.png?v=1795261190&width=700",
+   "vendors": [
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/nama-standard-edition"
+    }
+   ]
+  },
+  {
+   "id": "binepad-bnk8-ai",
+   "name": "Binepad BNK8 AI Edition",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "£19.17",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/BNK8-AI_01_Black_Hero_3840x3840_8a509852-8a9f-4d8a-849e-4d7b8f32e482.png?v=1795171491&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/binepad-bnk8-ai-edition-macropad-pre-order"
+    }
+   ]
+  },
+  {
+   "id": "binepad-bnk16",
+   "name": "Binepad BNK16 Macropad",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "£106.67",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/P1031037.jpg?v=1793618307&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/binepad-bnk16-macropad"
+    }
+   ]
+  },
+  {
+   "id": "sho-labs-hhkb-aluminium",
+   "name": "Sho Labs HHKB Aluminium Keycaps",
+   "type": "keycaps",
+   "kind": "gb",
+   "start": "2026-11-09",
+   "end": "2026-12-30",
+   "price": "£260",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0871/4849/5197/files/65657166.webp?v=1795549791&width=700",
+   "vendors": [
+    {
+     "n": "Thocc Exchange",
+     "r": "UK",
+     "u": "https://thoccexchange.com/products/group-buy-sho-labs-blank-hhkb-aluminium-keycaps"
+    }
+   ]
+  },
+  {
+   "id": "dcs-holy-caster",
+   "name": "DCS Holy Caster",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/1_4c8867bd-ad5b-4b5b-ae89-1e8a637afadd.jpg?v=1788339134&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/dcs-holy-caster-keycap-set-pre-order"
+    }
+   ]
+  },
+  {
+   "id": "awekeys-rgb-metal",
+   "name": "Awekeys RGB Shine-Through Metal Keycaps",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/bannermobile.jpg?v=1793957770&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/awekeys-rgb-shine-through-metal-keycaps"
+    }
+   ]
+  },
+  {
+   "id": "swg-meadow",
+   "name": "SWG Meadow",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_2310ef63-dbf8-43c1-9228-e84fe179b13d.png?v=1791987397&width=700",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/swg-meadow"
+    }
+   ]
+  },
+  {
+   "id": "swg-retroguardia",
+   "name": "SWG Retroguardia",
+   "type": "keycaps",
+   "kind": "preorder",
+   "soon": true,
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/RetroguardiaSWG-Flatlay4x5.png?v=1793786461&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/swg-retroguardia-keycap-set"
+    }
+   ]
+  },
+  {
+   "id": "masterpiece-deskmat",
+   "name": "Masterpiece R2 Deskmat",
+   "type": "accessory",
+   "kind": "preorder",
+   "price": "S$39",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0068/3599/4706/files/MasterpieceR2_Deskpad_Endgame_408cc205-e0de-4fe2-bcae-5eb5355c0fb4.jpg?v=1780670741&width=700",
+   "vendors": [
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/masterpiece-deskmat"
+    }
+   ]
+  },
+  {
+   "id": "swg-classic-red",
+   "name": "SWG Classic Red",
+   "type": "keycaps",
+   "kind": "gb",
+   "price": "From $15",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/swgclassicredbase.png?v=1775431751&width=700",
+   "vendors": [
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-swg-classic-red-사본"
+    }
+   ]
+  },
+  {
+   "id": "keymaze-eden-sin",
+   "name": "Keymaze Eden Sin",
+   "type": "keycaps",
+   "kind": "gb",
+   "soon": true,
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/watermarkb73b002cc04df8d2b4c61de14e684e0d.avif?v=1792400028&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-keymaze-eden-sin"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-miami-tokyo-nights",
+   "name": "GMK CYL Miami and Tokyo Nights",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0335/2087/7700/files/gmk_cyl_miami_nights_thumbnail.jpg?v=1792172666&width=700",
+   "vendors": [
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-miami-and-tokyo-nights"
+    }
+   ]
+  },
+  {
+   "id": "geist-totem",
+   "name": "Geist Totem",
+   "type": "keyboard",
+   "kind": "gb",
+   "soon": true,
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/totem.png?v=1791968449&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-geist-totem-keyboard-kit"
+    }
+   ]
+  },
+  {
+   "id": "hexapoda",
+   "name": "Hexapoda",
+   "type": "keyboard",
+   "kind": "gb",
+   "soon": true,
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/hexapoda-cover__preview.webp?v=1791811090&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-hexapoda-keyboard-kit"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-evil-dolch-r2",
+   "name": "GMK CYL Evil Dolch R2",
+   "type": "keycaps",
+   "kind": "preorder",
+   "note": "NovelKeys has the Split kit.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0335/2087/7700/files/gmk_cyl_evil_dolch_thumbnail.jpg?v=1725745077&width=700",
+   "vendors": [
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-evil-dolch-r2"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/cyl-evil-dolch-the-split-keycaps"
+    }
+   ]
+  },
+  {
+   "id": "kkb-cross-impact",
+   "name": "KKB Cross Impact",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/50_17946092-e5c0-4c10-8b8d-d3b4aaf7690b.jpg?v=1785836355&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-kkb-cross-impact"
+    }
+   ]
+  },
+  {
+   "id": "mw-norse",
+   "name": "MW Norse",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/MW_Norse_Alice_1.webp?v=1783934984&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-mw-norse"
+    }
+   ]
+  },
+  {
+   "id": "mw-meteor-dreams",
+   "name": "MW Meteor Dreams",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Katana4.png?v=1780043710&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-mw-meteor-dreams"
+    }
+   ]
+  },
+  {
+   "id": "dcs-molch",
+   "name": "DCS Molch",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/2026.05.10_DCS_Molch_bbtklrev3_11.png?v=1784716430&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-dcs-molch"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-orange-alert",
+   "name": "GMK CYL Orange Alert",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/marcy80_baucts_orange_alert_fall.png?v=1786351875&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-orange-alert"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-pandemonium",
+   "name": "GMK CYL Pandemonium",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_Pandemonium_Simple_Render_1_MiKeyDigit.png?v=1779976155&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-pandemonium"
+    }
+   ]
+  },
+  {
+   "id": "swg-salmon",
+   "name": "SWG Salmon",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/w_1380_1b03dcec-d2ea-4d42-bd23-fe673b5c3855.jpg?v=1781012178&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-salmon"
+    }
+   ]
+  },
+  {
+   "id": "swg-rainbow-alert",
+   "name": "SWG Rainbow Alert",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/SWG_Rainbow_Alert_Simple_Render_3_MiKeyDigit.png?v=1779871816&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-rainbow-alert"
+    }
+   ]
+  },
+  {
+   "id": "swg-feralis",
+   "name": "SWG Feralis",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/BASEKIT_62a85119-1ddb-4b3c-9170-38ac3d765e3c.jpg?v=1788177970&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-feralis"
+    }
+   ]
+  },
+  {
+   "id": "swg-hypermix",
+   "name": "SWG Hypermix",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/SWG_HyperMix_-_TKL.webp?v=1787044173&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-hypermix"
+    }
+   ]
+  },
+  {
+   "id": "swg-evil-eye",
+   "name": "SWG Evil Eye",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/3_1_b3f948c5-0370-4454-ba6e-0d1a7bafe9e4.jpg?v=1785917282&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-evil-eye"
+    }
+   ]
+  },
+  {
+   "id": "swg-hazakura-light",
+   "name": "SWG Hazakura Light",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/1_89c67b55-968f-4079-a266-2bf7fcf8f56e.jpg?v=1785751128&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-hazakura-light"
+    }
+   ]
+  },
+  {
+   "id": "swg-nerve",
+   "name": "SWG Nerve",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/SWG_Nerve_Complex_Render1_MiKeyDigit.webp?v=1783330140&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-nerve"
+    }
+   ]
+  },
+  {
+   "id": "swg-lavender",
+   "name": "SWG Lavender",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/3_aa474993-5249-454d-a9e9-1d92473db25a.jpg?v=1787304429&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-swg-lavender"
+    }
+   ]
+  },
+  {
+   "id": "mw-virtual",
+   "name": "MW Virtual",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/01.png?v=1785319316&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-mw-virtual"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-solarized-reborn",
+   "name": "GMK CYL Solarized Reborn",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_CYL_Solarised_Reborn_Desk_CTKL_CU.png?v=1785833979&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-solarized-reborn"
+    }
+   ]
+  },
+  {
+   "id": "gmk-mtnu-just",
+   "name": "GMK MTNU Just",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Just_MTNU_TILE.jpg?v=1785834845&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-mtnu-just"
+    }
+   ]
+  },
+  {
+   "id": "ok-ii-keycaps",
+   "name": "O.K.II Keycaps",
+   "type": "keycaps",
+   "kind": "gb",
+   "note": "Matching deskmat and screw tray in the same group buy.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/53ab8ea4da8cde5d3b982535c6b34a41-large5000.webp?v=1790588301&width=700",
+   "vendors": [
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/o-k-ii-keycaps"
+    }
+   ]
+  },
+  {
+   "id": "gmk-analog-dreams-r3",
+   "name": "GMK Analog Dreams R3",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "From S$49",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0068/3599/4706/files/CoverPage_da81cacc-693b-42e7-a8c1-2e4909fbb23e.png?v=1783059220&width=700",
+   "vendors": [
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-gmk-analog-dreams-r3-keycaps"
+    }
+   ]
+  },
+  {
+   "id": "float65",
+   "name": "Float65",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "S$189",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0068/3599/4706/files/DSC09906_3f057cd4-98fc-4ce8-8593-33166e4e5011.jpg?v=1771901996&width=700",
+   "vendors": [
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/pre-order-float65-keyboard"
+    }
+   ]
+  },
+  {
+   "id": "evanthe-alice",
+   "name": "Evanthe Alice",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "US$475",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/evanthe-alice-keyboard.webp?v=1789416170&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/evanthe-alice-keyboard-kit"
     }
    ]
   }
