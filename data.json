@@ -2358,26 +2358,6 @@
    ]
   },
   {
-   "id": "deacon-tkl",
-   "name": "Deacon TKL",
-   "type": "keyboard",
-   "kind": "gb",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DSF4119.jpg?v=1789548399&width=700",
-   "vendors": [
-    {
-     "n": "Bowl Keyboards",
-     "r": "US",
-     "u": "https://bowlkeyboards.com/products/deacon-colorway-and-layout"
-    },
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-deacon-keyboard-kit"
-    }
-   ]
-  },
-  {
    "id": "pbtfans-glitch-zero",
    "name": "PBTfans Glitch Zero",
    "type": "keycaps",
