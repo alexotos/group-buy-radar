@@ -129,20 +129,22 @@
    "id": "gmk-gorp-r2",
    "name": "GMK CYL Gorp R2",
    "type": "keycaps",
-   "kind": "preorder",
+   "kind": "gb",
    "start": "2026-12-07",
-   "price": "$144.99",
+   "price": "$139.99",
    "added": "2026-12-04",
    "vendors": [
     {
      "n": "Omnitype",
      "r": "US",
-     "u": "https://omnitype.com/products/gmk-gorp"
+     "u": "https://omnitype.com/products/gmk-gorp",
+     "end": "2026-12-14"
     },
     {
      "n": "KBDfans",
      "r": "CN",
-     "u": "https://kbdfans.com/products/gmk-cyl-gorp"
+     "u": "https://kbdfans.com/products/gmk-cyl-gorp",
+     "end": "2026-12-14"
     },
     {
      "n": "Prototypist",
@@ -152,7 +154,8 @@
     {
      "n": "Oblotzky Industries",
      "r": "EU",
-     "u": "https://oblotzky.industries/products/gmk-cyl-gorp-r2"
+     "u": "https://oblotzky.industries/products/gmk-cyl-gorp-r2",
+     "end": "2026-12-14"
     },
     {
      "n": "Geon Works",
@@ -175,7 +178,10 @@
      "u": "https://ktechs.store/products/gmk-cyl-gorp"
     }
    ],
-   "img": "https://omnitype.com/cdn/shop/files/GMK_CYL_Gorp_Product_Photo-11.jpg?v=1778700510&width=700"
+   "img": "https://omnitype.com/cdn/shop/files/GMK_CYL_Gorp_Product_Photo-11.jpg?v=1778700510&width=700",
+   "end": "2026-12-14",
+   "ships": "Q2 2027",
+   "note": "Group buy runs December 7 to 14, 2026; Omnitype and KBDfans estimate shipping in Q2 2027."
   },
   {
    "id": "gmk-pilot",
