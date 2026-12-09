@@ -505,7 +505,6 @@
    "name": "SWG 9o_o9",
    "type": "keycaps",
    "kind": "preorder",
-   "start": "2026-12-07",
    "added": "2026-12-04",
    "vendors": [
     {
@@ -514,7 +513,9 @@
      "u": "https://deltakeyco.com/products/swg-9o-o9"
     }
    ],
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_c62a9850-4d2d-4c8d-9e33-f1959e2991b7.png?v=1791987381&width=700"
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_c62a9850-4d2d-4c8d-9e33-f1959e2991b7.png?v=1791987381&width=700",
+   "soon": true,
+   "note": "Delta Key Co says the pre-order opens at the end of December 2026."
   },
   {
    "id": "pandora-60",
@@ -527,7 +528,8 @@
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/pandora-60-keyboard-kit-group-buy"
+     "u": "https://prototypist.net/products/pandora-60-keyboard-kit-group-buy",
+     "end": "2026-12-20"
     },
     {
      "n": "Toronto Keyboard Man",
@@ -535,7 +537,10 @@
      "u": "https://torontokeyboardman.ca/products/group-buy-xvx-pandora-60-keyboard-kit"
     }
    ],
-   "img": "https://prototypist.net/cdn/shop/files/DSC03051.jpg?v=1795435530&width=700"
+   "img": "https://prototypist.net/cdn/shop/files/DSC03051.jpg?v=1795435530&width=700",
+   "start": "2026-12-01",
+   "end": "2026-12-20",
+   "ships": "Q2 2027"
   },
   {
    "id": "smurve80-r2",
@@ -549,13 +554,15 @@
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/smurve80-r2-iso-edition-keyboard-group-buy"
+     "u": "https://prototypist.net/products/smurve80-r2-iso-edition-keyboard-group-buy",
+     "end": "2026-12-07"
     },
     {
      "n": "Keybay",
      "r": "CA",
      "u": "https://keybay.tech/products/gb-smurve80-r2-lume-edition",
-     "p": "C$139"
+     "p": "C$139",
+     "end": "2026-11-15"
     },
     {
      "n": "Eloquent Clicks",
@@ -575,7 +582,8 @@
     {
      "n": "NovelKeys",
      "r": "US",
-     "u": "https://novelkeys.com/products/smurve80-r2"
+     "u": "https://novelkeys.com/products/smurve80-r2",
+     "end": "2026-12-07"
     },
     {
      "n": "OZO Keyboards",
@@ -583,7 +591,8 @@
      "u": "https://ozokeyboards.com/products/play-keyboards-smurve80-r2-lume-edition-keyboard"
     }
    ],
-   "img": "https://prototypist.net/cdn/shop/files/Smurve80_ISO-DE_LeftFront.png?v=1796120182&width=700"
+   "img": "https://prototypist.net/cdn/shop/files/Smurve80_ISO-DE_LeftFront.png?v=1796120182&width=700",
+   "end": "2026-12-07"
   },
   {
    "id": "gmk-denim-r2",
@@ -687,27 +696,6 @@
    "img": "https://prototypist.net/cdn/shop/files/Skidolcha-Keyset-Base.jpg?v=1795775937&width=700"
   },
   {
-   "id": "swg-classic-blue",
-   "name": "SWG Classic Blue",
-   "type": "keycaps",
-   "kind": "gb",
-   "price": "From $15",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Swagkeys",
-     "r": "KR",
-     "u": "https://swagkeys.com/products/group-buy-swg-classic-blue-%EC%82%AC%EB%B3%B8"
-    },
-    {
-     "n": "Qwertypop",
-     "r": "SG",
-     "u": "https://qwertyqop.com/products/swg-classic-blue-keycaps"
-    }
-   ],
-   "img": "https://swagkeys.com/cdn/shop/files/5841.webp?v=1777852574&width=700"
-  },
-  {
    "id": "plus84-wrist",
    "name": "Nuxros +84 Wrist Rest",
    "type": "accessory",
@@ -760,24 +748,27 @@
    "id": "gmk-ghostship",
    "name": "GMK CYL Ghostship",
    "type": "keycaps",
-   "kind": "preorder",
+   "kind": "gb",
    "price": "$125 big base",
    "added": "2026-12-04",
    "vendors": [
     {
      "n": "NovelKeys",
      "r": "US",
-     "u": "https://novelkeys.com/collections/frontpage/products/gmk-cyl-ghostship"
+     "u": "https://novelkeys.com/collections/frontpage/products/gmk-cyl-ghostship",
+     "end": "2026-12-20"
     },
     {
      "n": "Oblotzky Industries",
      "r": "EU",
-     "u": "https://oblotzky.industries/products/gmk-cyl-ghostship"
+     "u": "https://oblotzky.industries/products/gmk-cyl-ghostship",
+     "end": "2026-12-20"
     },
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/gmk-cyl-ghostship-keycap-set-group-buy"
+     "u": "https://prototypist.net/products/gmk-cyl-ghostship-keycap-set-group-buy",
+     "end": "2026-12-20"
     },
     {
      "n": "Geon Works",
@@ -787,7 +778,8 @@
     {
      "n": "KeebzNCables",
      "r": "AU",
-     "u": "https://www.keebzncables.com/products/gmk-cyl-ghostship"
+     "u": "https://www.keebzncables.com/products/gmk-cyl-ghostship",
+     "end": "2026-12-20"
     },
     {
      "n": "Ktechs",
@@ -795,7 +787,10 @@
      "u": "https://ktechs.store/products/gmk-cyl-ghostship"
     }
    ],
-   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Ghostship_Akuma.jpg?v=1795183953&width=700"
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Ghostship_Akuma.jpg?v=1795183953&width=700",
+   "start": "2026-11-20",
+   "end": "2026-12-20",
+   "ships": "Q2 2027"
   },
   {
    "id": "kch-spellbook",
@@ -962,38 +957,6 @@
    "img": "https://keybay.tech/cdn/shop/files/Silver.png?v=1792056046&width=700"
   },
   {
-   "id": "luminkey80-mk2",
-   "name": "Luminkey80 MK II",
-   "type": "keyboard",
-   "kind": "preorder",
-   "price": "C$369",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Keybay",
-     "r": "CA",
-     "u": "https://keybay.tech/products/preorder-luminkey80-mk-ii-trimode-keyboard-kit"
-    }
-   ],
-   "img": "https://keybay.tech/cdn/shop/files/redb.jpg?v=1785392002&width=700"
-  },
-  {
-   "id": "of-1-60",
-   "name": "OF-1 60",
-   "type": "keyboard",
-   "kind": "preorder",
-   "price": "C$420",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Keybay",
-     "r": "CA",
-     "u": "https://keybay.tech/products/preorder-of-1-60-custom-keyboard-kit"
-    }
-   ],
-   "img": "https://keybay.tech/cdn/shop/files/lpEQEhn_WeMYhIU8_FQGCJP42OeC.jpg?v=1793760731&width=700"
-  },
-  {
    "id": "onibi-r2",
    "name": "Onibi R2",
    "type": "keyboard",
@@ -1009,23 +972,6 @@
      "u": "https://kbdfans.com/products/onibi"
     }
    ]
-  },
-  {
-   "id": "hawk-linear",
-   "name": "Hawk Linear",
-   "type": "switches",
-   "kind": "preorder",
-   "soon": true,
-   "price": "$0.35 each",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Omnitype",
-     "r": "US",
-     "u": "https://omnitype.com/products/hawk-linear-switches"
-    }
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/OTHawkGroup.jpg?v=1793821261&width=700"
   },
   {
    "id": "mozzarella-cheese",
@@ -1424,7 +1370,8 @@
     {
      "n": "Unikeys",
      "r": "CA",
-     "u": "https://unikeyboards.com/products/vida-doo-keyboard-kit"
+     "u": "https://unikeyboards.com/products/vida-doo-keyboard-kit",
+     "end": "2026-12-13"
     },
     {
      "n": "Geon Works",
@@ -1433,7 +1380,10 @@
     }
    ],
    "added": "2026-12-04",
-   "img": "https://ilumkb.com/cdn/shop/files/DooTopCase_CoatedGray.png?v=1794485397&width=700"
+   "img": "https://ilumkb.com/cdn/shop/files/DooTopCase_CoatedGray.png?v=1794485397&width=700",
+   "start": "2026-11-12",
+   "end": "2026-12-13",
+   "ships": "Q2 2027"
   },
   {
    "id": "gmk-cyl-burgundy",
@@ -1458,16 +1408,6 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-cyl-burgundy"
-    },
-    {
-     "n": "Omnitype",
-     "r": "US",
-     "u": "https://omnitype.com/products/gmk-burgundy-cyl"
-    },
-    {
-     "n": "KeebzNCables",
-     "r": "AU",
-     "u": "https://www.keebzncables.com/products/gmk-cyl-burgundy-keycaps"
     }
    ],
    "added": "2026-12-04",
@@ -1495,11 +1435,6 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-spacekeys-ec"
-    },
-    {
-     "n": "Omnitype",
-     "r": "US",
-     "u": "https://omnitype.com/products/gmk-spacekeys-ec"
     }
    ],
    "added": "2026-12-04",
@@ -1561,29 +1496,32 @@
    "id": "mw-zoltraak",
    "name": "MW Zoltraak",
    "type": "keycaps",
-   "kind": "preorder",
-   "soon": true,
+   "kind": "gb",
    "vendors": [
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/mw-zoltraak-keycap-set-coming-soon"
+     "u": "https://prototypist.net/products/mw-zoltraak-keycap-set-coming-soon",
+     "end": "2027-01-04"
     },
     {
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/mw-zoltraak-abs-double-shot-keycap-set",
-     "p": "From US$18"
+     "p": "From US$18",
+     "end": "2027-01-04"
     },
     {
      "n": "Delta Key Co",
      "r": "EU",
-     "u": "https://deltakeyco.com/products/mw-zoltraak"
+     "u": "https://deltakeyco.com/products/mw-zoltraak",
+     "end": "2027-01-04"
     },
     {
      "n": "Bowl Keyboards",
      "r": "US",
-     "u": "https://bowlkeyboards.com/products/gb-mw-zoltraak"
+     "u": "https://bowlkeyboards.com/products/gb-mw-zoltraak",
+     "end": "2027-01-04"
     },
     {
      "n": "Pantheon Keys",
@@ -1592,7 +1530,10 @@
     }
    ],
    "added": "2026-12-04",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/01.LostLove-General.png?v=1796388738&width=700"
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/01.LostLove-General.png?v=1796388738&width=700",
+   "start": "2026-12-07",
+   "end": "2027-01-04",
+   "ships": "Q2 2027"
   },
   {
    "id": "sws-beige",
@@ -1624,11 +1565,13 @@
     {
      "n": "Switchkeys",
      "r": "AU",
-     "u": "https://www.switchkeys.com.au/products/neo65-core-plus-pre-order"
+     "u": "https://www.switchkeys.com.au/products/neo65-core-plus-pre-order",
+     "end": "2027-01-02"
     }
    ],
    "added": "2026-12-04",
-   "img": "https://www.switchkeys.com.au/cdn/shop/files/AnodizedBurgundy_Brassweight.jpg?v=1758206762&width=700"
+   "img": "https://www.switchkeys.com.au/cdn/shop/files/AnodizedBurgundy_Brassweight.jpg?v=1758206762&width=700",
+   "end": "2027-01-02"
   },
   {
    "id": "code-002-tkl",
@@ -2201,7 +2144,7 @@
    "id": "limousine-cat-deskmat",
    "name": "Limousine Cat Deskmat",
    "type": "accessory",
-   "kind": "gb",
+   "kind": "preorder",
    "price": "$25",
    "designer": "Nuxroskb",
    "added": "2026-12-09",
@@ -2222,7 +2165,8 @@
      "r": "CA",
      "u": "https://mech.land/products/limousine-cat-deskmat"
     }
-   ]
+   ],
+   "ships": "Early January 2027"
   },
   {
    "id": "dcs-chladni",
@@ -2282,14 +2226,16 @@
     {
      "n": "Switchkeys",
      "r": "AU",
-     "u": "https://www.switchkeys.com.au/products/neo80-cu-keyboard-kit-pre-order"
+     "u": "https://www.switchkeys.com.au/products/neo80-cu-keyboard-kit-pre-order",
+     "end": "2027-01-02"
     },
     {
      "n": "KeyPro",
      "r": "CN",
      "u": "https://keyprokb.com/products/pre-neo80cu"
     }
-   ]
+   ],
+   "end": "2027-01-02"
   },
   {
    "id": "dcs-mudbeam",
@@ -2360,7 +2306,8 @@
      "r": "CN",
      "u": "https://kbdfans.com/products/gmk-cyl-shellshocked"
     }
-   ]
+   ],
+   "note": "KBDfans plans the group buy for January 2027."
   },
   {
    "id": "tofu40",
@@ -2375,7 +2322,8 @@
      "r": "CN",
      "u": "https://kbdfans.com/products/tofu40-diy-kit"
     }
-   ]
+   ],
+   "note": "KBDfans lists a tentative group buy date of January 15, 2027, shipping Q2 2027."
   },
   {
    "id": "mode-sonnet",
@@ -2466,16 +2414,18 @@
    "name": "SWG Meadow",
    "type": "keycaps",
    "kind": "preorder",
-   "soon": true,
    "added": "2026-12-09",
    "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/unnamed_2310ef63-dbf8-43c1-9228-e84fe179b13d.png?v=1791987397&width=700",
    "vendors": [
     {
      "n": "Delta Key Co",
      "r": "EU",
-     "u": "https://deltakeyco.com/products/swg-meadow"
+     "u": "https://deltakeyco.com/products/swg-meadow",
+     "end": "2027-01-25"
     }
-   ]
+   ],
+   "start": "2026-12-28",
+   "end": "2027-01-25"
   },
   {
    "id": "masterpiece-deskmat",
@@ -2521,22 +2471,6 @@
      "n": "Oblotzky Industries",
      "r": "EU",
      "u": "https://oblotzky.industries/products/gmk-cyl-miami-and-tokyo-nights"
-    }
-   ]
-  },
-  {
-   "id": "hexapoda",
-   "name": "Hexapoda",
-   "type": "keyboard",
-   "kind": "gb",
-   "soon": true,
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/hexapoda-cover__preview.webp?v=1791811090&width=700",
-   "vendors": [
-    {
-     "n": "Prototypist",
-     "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-hexapoda-keyboard-kit"
     }
    ]
   },
