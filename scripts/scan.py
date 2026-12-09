@@ -115,6 +115,31 @@ def date_hints(body):
     return out
 
 
+PAGE_CTX = re.compile(r"group[\s-]?buy|pre[\s-]?order|\bgb\b|start|begin|open|end|clos|until|through|deadline|last day|ship|eta|arriv|deliver|fulfil", re.I)
+
+
+def page_hints(url):
+    """Date sentences from the product page itself: many shops show GB dates in theme sections or
+    metafields that aren't in the feed's description."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            t = r.read().decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return None
+    t = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", t, flags=re.S | re.I)
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    out = []
+    for m in DATE.finditer(t):
+        s = t[max(0, m.start() - 90):m.end() + 40].strip()
+        if PAGE_CTX.search(s) and not re.search(r"©|copyright|meetup|briefing|new arrival|reviews?\b", s, re.I):
+            if not any(s[20:60] in o for o in out):
+                out.append(s)
+        if len(out) == 4:
+            break
+    return out
+
+
 def price_of(p):
     prices = []
     for v in p.get("variants") or []:
@@ -139,6 +164,19 @@ def scan_vendor(v):
         prods = data.get("products")
         if not isinstance(prods, list):
             return v, None, "no products list (probably not Shopify)"
+        # Shops that keep group buys open as pre-orders for months (e.g. Unikeys) list them in
+        # dedicated collections: everything there is treated as a group buy / pre-order, whatever its age.
+        gb = set()
+        for c in v.get("gb_collections") or []:
+            try:
+                cp = fetch_json(f"https://{v['d']}/collections/{c}/products.json?limit={LIMIT}").get("products") or []
+            except Exception:  # noqa: BLE001
+                continue
+            gb |= {(x.get("handle") or "").lower() for x in cp}
+            have = {(x.get("handle") or "").lower() for x in prods}
+            prods = prods + [x for x in cp if (x.get("handle") or "").lower() not in have]
+        for x in prods:
+            x["_gb"] = (x.get("handle") or "").lower() in gb
         return v, prods, None
     except urllib.error.HTTPError as e:
         return v, None, f"HTTP {e.code}"
@@ -213,7 +251,8 @@ def main():
                 if img and not by_id[kid].get("img"):
                     res["img_fill"].append({"id": kid, "img": img, "from": purl})
                 continue
-            kw = bool(KW.search(blob))
+            gbc = bool(p.get("_gb"))
+            kw = gbc or bool(KW.search(blob))
             done = bool(DONE.search(" ".join(tags))) and not re.search(r"pre[\s-]?order|group[\s-]?buy\s*(live|open)", " ".join(tags), re.I)
             recent = pub >= str(since)
             soon = bool(SOON.search(blob))
@@ -233,7 +272,7 @@ def main():
                      "published": pub, "new": recent, "tags": tags[:12], "img": img}
             if match and v["n"] in {x["n"] for x in by_id[match].get("vendors", [])}:
                 continue
-            if not match and not (recent or pub >= str(kw_since)):
+            if not match and not (recent or gbc or pub >= str(kw_since)):
                 continue
             if match:
                 entry["item_id"] = match
@@ -270,6 +309,21 @@ def main():
     groups = {k: g for k, g in groups.items()
               if not (all(x["vendor"] in PREORDER_SKIP for x in g["vendors"])
                       and not any(GB_IC.search(x["title"] + " " + " ".join(x["tags"])) for x in g["vendors"]))}
+    jobs = [(g, x) for g in groups.values() for x in g["vendors"][:3]]
+    with cf.ThreadPoolExecutor(a.workers) as ex:
+        for (g, x), hints in zip(jobs, ex.map(lambda j: page_hints(j[1]["url"]), jobs)):
+            if hints:
+                x["page_hints"] = hints
+    res["no_end_dates"] = []
+    scanned = {host("https://" + v["d"]) for v in vendors}
+    todo = [(it, vv) for it in radar["items"] if not it.get("end")
+            for vv in it.get("vendors", []) if host(vv.get("u", "")) in scanned and "/products/" in vv.get("u", "")]
+    with cf.ThreadPoolExecutor(a.workers) as ex:
+        found = {}
+        for (it, vv), hints in zip(todo, ex.map(lambda j: page_hints(j[1]["u"]), todo)):
+            if hints:
+                found.setdefault(it["id"], []).append({"vendor": vv["n"], "url": vv["u"], "page_hints": hints})
+    res["no_end_dates"] = [{"id": k, "vendors": v} for k, v in found.items()]
     res["candidates"] = sorted(groups.values(), key=lambda g: (len(g["vendors"]), g["published"]), reverse=True)
     res["keyword_since"] = str(kw_since)
     res["candidates"].sort(key=lambda c: not c["new"])

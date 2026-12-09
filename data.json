@@ -2282,6 +2282,12 @@
      "n": "Delta Key Co",
      "r": "EU",
      "u": "https://deltakeyco.com/products/gmk-arcade"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/gmk-cyl-arcade-keycap-set-group-buy",
+     "p": "US$130"
     }
    ]
   },
@@ -2547,6 +2553,247 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/evanthe-alice-keyboard-kit"
+    }
+   ]
+  },
+  {
+   "id": "nexus-60",
+   "name": "Nexus 60",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "US$120",
+   "note": "Group buy ran September 16 to October 16, 2026; Unikeys takes pre-orders until its allocation sells out. Mechanical and Hall-effect compatible.",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/lhiHjUlOa5rRvwGjeorPcUn-QDdK.jpg-cover960.webp?v=1789582312&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/nexus-60-keyboard-kit-mechanical-and-he-compatible",
+     "p": "US$120"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/nexus60",
+     "p": "A$200"
+    }
+   ],
+   "ships": "December 2026"
+  },
+  {
+   "id": "pbs-kids-typewriter",
+   "name": "PBS Kids Typewriter",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "US$65",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/43.webp?v=1791276905&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/pbs-kids-typewriter-pbt-keycap-set",
+     "p": "US$65"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-pbs-kids-typewriter"
+    }
+   ],
+   "note": "Group buy ran October 9 to November 9, 2026; Unikeys takes pre-orders until its allocation sells out."
+  },
+  {
+   "id": "mw-datenshi",
+   "name": "MW Datenshi",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "US$80",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/board1.png?v=1792747594&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/mw-datenshi-pbt-dye-sub-keycap-set-group-buy",
+     "p": "US$80"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/coming-soon-mw-datenshi"
+    }
+   ],
+   "ships": "Q1 2027",
+   "note": "Group buy ran October 26 to November 15, 2026; Unikeys takes pre-orders until its allocation sells out."
+  },
+  {
+   "id": "kkb-cross-impact",
+   "name": "KKB Cross Impact",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/50_17946092-e5c0-4c10-8b8d-d3b4aaf7690b.jpg?v=1785836355&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/keykobo-cross-impact-keycap-set-group-buy",
+     "p": "US$89"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-kkb-cross-impact"
+    }
+   ],
+   "ships": "January 2027",
+   "note": "Group buy ran August 12 to September 12, 2026; Unikeys takes pre-orders until its allocation sells out."
+  },
+  {
+   "id": "gmk-cyl-orange-alert",
+   "name": "GMK CYL Orange Alert",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/marcy80_baucts_orange_alert_fall.png?v=1786351875&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/gmk-orange-alert-keycap-set-group-buy",
+     "p": "US$125"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-orange-alert"
+    }
+   ],
+   "ships": "January 2027",
+   "note": "Group buy ran August 14 to September 14, 2026; Unikeys takes pre-orders until its allocation sells out."
+  },
+  {
+   "id": "mw-virtual",
+   "name": "MW Virtual",
+   "type": "keycaps",
+   "kind": "preorder",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/01.png?v=1785319316&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/mw-virtual-abs-doubleshot-keycap-set-group-buy",
+     "p": "US$90"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/pre-order-mw-virtual"
+    }
+   ],
+   "ships": "November 2026",
+   "note": "Group buy ran July 31 to August 31, 2026; Unikeys takes pre-orders until its allocation sells out."
+  },
+  {
+   "id": "vida-do25",
+   "name": "Vida Do.25",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-11-12",
+   "end": "2026-12-13",
+   "price": "US$305",
+   "ships": "Q2 2027",
+   "added": "2026-12-09",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/vida-do25-anodized-black-top.png?v=1794256056&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/vida-do-25-keyboard-kit",
+     "p": "US$305",
+     "end": "2026-12-13"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-vida-doo-and-do-25-barebone-kit"
+    }
+   ]
+  },
+  {
+   "id": "pixel-67",
+   "name": "Pixtendo Pixel 67",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "US$149",
+   "added": "2026-12-09",
+   "note": "Group buy ran June 16 to July 24, 2026; Unikeys takes pre-orders until its allocation sells out. Barebone US$149, pre-built US$189.",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/PIXEL67_A.jpg?v=1781284481&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/pixtendo-pixel-67-wireless-keyboard-pre-order",
+     "p": "US$149"
+    }
+   ]
+  },
+  {
+   "id": "infinite-70",
+   "name": "Gray Studio Infinite 70",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "US$250",
+   "added": "2026-12-09",
+   "note": "Extras pre-order; the latest round ran October 16 to November 10, 2026, with shipping estimated for November 30, 2026.",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/DSC00233.jpg?v=1780937738&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/gray-studio-infinite-70-keyboard-kit-extras-pre-order",
+     "p": "US$250"
+    }
+   ]
+  },
+  {
+   "id": "dcs-soju-blue",
+   "name": "DCS Soju Blue",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "US$99",
+   "ships": "November 2026",
+   "added": "2026-12-09",
+   "note": "Group buy ran July 22 to August 16, 2026; Unikeys takes pre-orders until its allocation sells out.",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/DCS_SOJUBLUE_Float60_2.jpg?v=1784576015&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/gb-dcs-soju-blue-keycap-set",
+     "p": "US$99"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-distortion",
+   "name": "GMK CYL Distortion",
+   "type": "keycaps",
+   "kind": "preorder",
+   "price": "US$140",
+   "ships": "Q4 2026",
+   "added": "2026-12-09",
+   "note": "Pre-order ran June 24 to July 24, 2026; Unikeys takes orders until its allocation sells out.",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/image_ebba9879-ea81-4baa-b7c4-da06abdd835e.png?v=1784134749&width=700",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/gmk-cyl-distortion-keycap-set-group-buy",
+     "p": "US$140"
     }
    ]
   }

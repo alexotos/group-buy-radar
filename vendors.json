@@ -161,7 +161,11 @@
    "n": "Unikeys",
    "r": "CA",
    "d": "unikeyboards.com",
-   "tier": 1
+   "tier": 1,
+   "gb_collections": [
+    "ongoing-groupbuys-and-pre-orders",
+    "group-buy"
+   ]
   },
   {
    "n": "Minokeys",
