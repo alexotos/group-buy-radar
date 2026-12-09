@@ -32,7 +32,10 @@ TIMEOUT = 25
 
 KW = re.compile(
     r"group[\s-]?buy|\bgb\b|\[gb\]|pre[\s-]?order|\bpo\b|interest[\s-]?check|\[ic\]|\bic\b"
-    r"|coming[\s-]?soon|in[\s-]?production|extras", re.I)
+    r"|coming[\s-]?soon|in[\s-]?production", re.I)
+SOON = re.compile(r"coming[\s-]?soon|interest[\s-]?check|\[ic\]|\bic\b", re.I)
+ADDON = re.compile(r"add[\s-]?ons?\b|accessor|spare|extras?\b|\bparts?\b|\bpcbs?\b|\bplates?\b|weights?\b|foam|stabili[sz]er|cable|\bkabel|c[aâ]ble", re.I)
+NOISE = re.compile(r"keyboard|tastatur|custom|kit|barebones?|keycaps?|keycap set|\bset\b|abs|pbt|double[\s-]?shot|doubleshot|\bmx\b|\balps\b|\buk\b|\biso\b|\bansi\b|edition|\bcyl\b", re.I)
 DONE = re.compile(r"complete|ended|closed|fulfilled|shipped|in[\s-]?stock", re.I)
 MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
 DATE = re.compile(
@@ -65,6 +68,12 @@ def norm_name(s):
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
     s = re.sub(r"group[\s-]?buy|pre[\s-]?order|interest check|coming soon|keycaps?|keycap set|set|kit|\bgb\b|\bic\b", " ", s)
     return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def group_key(title):
+    t = re.sub(r"\[[^\]]*\]|\([^)]*\)|[\u2013\u2014-]\s.*$", " ", title.lower())
+    t = re.sub(r"group[\s-]?buy|pre[\s-]?order|interest check|coming soon|\bgb\b|\bic\b", " ", t)
+    return re.sub(r"[^a-z0-9]+", "", NOISE.sub(" ", t))
 
 
 def host(u):
@@ -156,6 +165,7 @@ def main():
     names = {}  # normalized name -> item id
     for it in radar["items"]:
         names[norm_name(it["name"])] = it["id"]
+        names[group_key(it["name"])] = it["id"]
         for vv in it.get("vendors", []):
             h = handle_of(vv.get("u", ""))
             if h:
@@ -195,10 +205,17 @@ def main():
             kw = bool(KW.search(blob))
             done = bool(DONE.search(" ".join(tags))) and not re.search(r"pre[\s-]?order|group[\s-]?buy\s*(live|open)", " ".join(tags), re.I)
             recent = pub >= str(since)
+            soon = bool(SOON.search(blob))
+            available = any(x.get("available") for x in p.get("variants") or [])
+            if not available and not soon:
+                continue
+            if ADDON.search(title) and not re.search(r"group[\s-]?buy|\bgb\b|pre[\s-]?order", title, re.I):
+                continue
             if done or not (kw or recent):
                 continue
-            nn = norm_name(title)
-            match = next((iid for n, iid in names.items() if n and len(n) >= 4 and (n == nn or (len(nn) >= 4 and (n in nn or nn in n)))), None)
+            match = None
+            for nn in (norm_name(title), group_key(title)):
+                match = match or next((iid for n, iid in names.items() if n and len(n) >= 5 and (n == nn or (len(nn) >= 5 and (n in nn or nn in n)))), None)
             entry = {"vendor": v["n"], "r": v.get("r"), "title": title, "url": purl,
                      "published": pub, "new": recent, "tags": tags[:12], "img": img}
             if match and v["n"] in {x["n"] for x in by_id[match].get("vendors", [])}:
@@ -222,8 +239,23 @@ def main():
                 if kh == h and kh_handle not in seen:
                     res["gone"].append({"id": iid, "vendor": v["n"], "handle": kh_handle})
 
+    # Group the same product across shops: one entry per product, many vendors.
+    groups = {}
+    for c in res["candidates"]:
+        k = group_key(c["title"]) or c["url"]
+        hit = next((g for gk, g in groups.items() if len(k) >= 5 and len(gk) >= 5 and (k in gk or gk in k)), None)
+        if hit is None:
+            hit = groups.setdefault(k, {"name": c["title"], "new": False, "published": c["published"],
+                                        "img": c["img"], "date_hints": [], "vendors": []})
+        hit["new"] = hit["new"] or c["new"]
+        hit["published"] = max(hit["published"], c["published"])
+        hit["img"] = hit["img"] or c["img"]
+        for d in c["date_hints"]:
+            if d not in hit["date_hints"] and len(hit["date_hints"]) < 4:
+                hit["date_hints"].append(d)
+        hit["vendors"].append({k2: c[k2] for k2 in ("vendor", "r", "title", "url", "price_raw", "published", "tags")})
+    res["candidates"] = sorted(groups.values(), key=lambda g: (len(g["vendors"]), g["published"]), reverse=True)
     res["keyword_since"] = str(kw_since)
-    res["candidates"].sort(key=lambda c: c["published"], reverse=True)
     res["candidates"].sort(key=lambda c: not c["new"])
     json.dump(res, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"{res['vendors_ok']}/{res['vendors_total']} vendors ok, {len(res['candidates'])} candidates, "
