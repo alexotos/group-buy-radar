@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "checked": "Full 90-day pass of 119 of Alex's 160 listed shops via their product feeds (41 shops have no readable feed). Seven group buys that had already closed were removed after their product pages were checked.",
+ "updated": "2026-12-10",
+ "checked": "Twice-weekly scan of 119 of Alex's 160 listed shops via their product feeds and product pages (41 shops have no readable feed).",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -407,6 +407,11 @@
      "n": "Ktechs",
      "r": "SG",
      "u": "https://ktechs.store/products/dcs-nights"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-dcs-nights"
     }
    ],
    "designer": "Kaptain Mike",
@@ -1627,6 +1632,25 @@
      "n": "Divinikey",
      "r": "US",
      "u": "https://divinikey.com/products/vida-do-25-keyboard"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/vida-do-25-keyboard-kit",
+     "p": "US$305",
+     "end": "2026-12-13"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/group-buy-vida-do-25-keyboard-kit"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/sensylab-do25",
+     "p": "€329",
+     "end": "2026-12-13"
     }
    ],
    "added": "2026-12-04",
@@ -1914,6 +1938,11 @@
      "n": "Divinikey",
      "r": "US",
      "u": "https://divinikey.com/products/mag-bad-rabbit-keycaps"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/mag-bad-rabbit-keycaps"
     }
    ]
   },
@@ -1972,6 +2001,11 @@
      "r": "SG",
      "u": "https://ktechs.store/products/class60-v2",
      "p": "S$312"
+    },
+    {
+     "n": "Basekeys",
+     "r": "JP",
+     "u": "https://basekeys.jp/products/class60v2"
     }
    ]
   },
@@ -2262,6 +2296,16 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/dcs-mudbeam"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/dcs-mudbeam-keycaps"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/dcs-mudbeam"
     }
    ]
   },
@@ -2288,6 +2332,16 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/gmk-cyl-arcade-keycap-set-group-buy",
      "p": "US$130"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-arcade"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/gmk-cyl-arcade-keycaps"
     }
    ]
   },
@@ -2469,6 +2523,11 @@
      "n": "Swagkeys",
      "r": "KR",
      "u": "https://swagkeys.com/products/group-buy-swg-classic-red-사본"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-swg-classic-red"
     }
    ]
   },
@@ -2505,6 +2564,11 @@
      "n": "NovelKeys",
      "r": "US",
      "u": "https://novelkeys.com/products/cyl-evil-dolch-the-split-keycaps"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gb-gmk-evil-dolch"
     }
    ]
   },
@@ -2521,6 +2585,16 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-gmk-analog-dreams-r3-keycaps"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/gmk-analog-dreams-r3-keycaps"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-analog-dreams-r3"
     }
    ]
   },
@@ -2537,6 +2611,11 @@
      "n": "iLumKB",
      "r": "SG",
      "u": "https://ilumkb.com/products/pre-order-float65-keyboard"
+    },
+    {
+     "n": "RNDKBD",
+     "r": "CA",
+     "u": "https://rndkbd.com/products/float65-keyboard-kit"
     }
    ]
   },
@@ -2577,6 +2656,11 @@
      "r": "AU",
      "u": "https://www.keebzncables.com/products/nexus60",
      "p": "A$200"
+    },
+    {
+     "n": "Kezewa",
+     "r": "CN",
+     "u": "https://kezewa.store/products/nexus"
     }
    ],
    "ships": "December 2026"
@@ -2646,6 +2730,11 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/pre-order-kkb-cross-impact"
+    },
+    {
+     "n": "Aiglatson Studio",
+     "r": "TH",
+     "u": "https://aiglatsonstudio.com/products/gb-kkb-cross-impact"
     }
    ],
    "ships": "January 2027",
@@ -2669,6 +2758,21 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/pre-order-gmk-cyl-orange-alert"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-orange-alert"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/gmk-orange-alert"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/gb-gmk-cyl-orange-alert"
     }
    ],
    "ships": "January 2027",
@@ -2692,36 +2796,15 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/pre-order-mw-virtual"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/mw-virtual-keycaps"
     }
    ],
    "ships": "November 2026",
    "note": "Group buy ran July 31 to August 31, 2026; Unikeys takes pre-orders until its allocation sells out."
-  },
-  {
-   "id": "vida-do25",
-   "name": "Vida Do.25",
-   "type": "keyboard",
-   "kind": "gb",
-   "start": "2026-11-12",
-   "end": "2026-12-13",
-   "price": "US$305",
-   "ships": "Q2 2027",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/vida-do25-anodized-black-top.png?v=1794256056&width=700",
-   "vendors": [
-    {
-     "n": "Unikeys",
-     "r": "CA",
-     "u": "https://unikeyboards.com/products/vida-do-25-keyboard-kit",
-     "p": "US$305",
-     "end": "2026-12-13"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-vida-doo-and-do-25-barebone-kit"
-    }
-   ]
   },
   {
    "id": "pixel-67",
@@ -2775,6 +2858,16 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/gb-dcs-soju-blue-keycap-set",
      "p": "US$99"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/dcs-soju-blue"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/dcs-soju-blue"
     }
    ]
   },
@@ -2794,6 +2887,72 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/gmk-cyl-distortion-keycap-set-group-buy",
      "p": "US$140"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-wavez-r2",
+   "name": "GMK CYL Wavez R2",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-10",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/WavezR2-HeavyBaseKit.webp?v=1796860919&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-wavez-r2"
+    }
+   ]
+  },
+  {
+   "id": "gmk-mtnu-moon-wake",
+   "name": "GMK MTNU Moon Wake",
+   "type": "keycaps",
+   "kind": "ic",
+   "price": "$165",
+   "added": "2026-12-10",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/MoonWake-BaseKit.webp?v=1796806918&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-mtnu-moon-wake"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-mayan-blue",
+   "name": "GMK CYL Mayan Blue",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-10",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/MayanBlue-BaseKit-CalculusMayanNumbers.webp?v=1796805734&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-mayan-blue"
+    }
+   ]
+  },
+  {
+   "id": "beacon-80",
+   "name": "Beacon 80% (WK F13)",
+   "type": "keyboard",
+   "kind": "preorder",
+   "start": "2026-12-10",
+   "end": "2026-12-20",
+   "price": "£399",
+   "added": "2026-12-10",
+   "note": "Limited pre-order at Thocc Exchange from December 10 to 20, 2026.",
+   "img": "https://cdn.shopify.com/s/files/1/0871/4849/5197/files/2_627a6ebe-0aec-42f0-ad96-3f08fa2d555d.jpg?v=1796903389&width=700",
+   "vendors": [
+    {
+     "n": "Thocc Exchange",
+     "r": "UK",
+     "u": "https://thoccexchange.com/products/beacon-80-wk-f13-mechanical-keyboard-kit",
+     "end": "2026-12-20"
     }
    ]
   }
