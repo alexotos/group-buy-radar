@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "checked": "Twice-weekly scan of 119 of Alex's 160 listed shops via their product feeds and product pages (41 shops have no readable feed).",
  "items": [
   {
@@ -2953,6 +2953,42 @@
      "r": "UK",
      "u": "https://thoccexchange.com/products/beacon-80-wk-f13-mechanical-keyboard-kit",
      "end": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "mode-encore",
+   "name": "Mode Encore",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "$299",
+   "ships": "February 2027",
+   "added": "2026-12-13",
+   "note": "Mode Designs pre-order; estimated to ship by February 28, 2027.",
+   "img": "https://cdn.shopify.com/s/files/1/0279/3426/1330/files/encore-mocha_mushroom-cacao-render.webp?v=1795500742&width=700",
+   "vendors": [
+    {
+     "n": "Mode Designs",
+     "r": "US",
+     "u": "https://modedesigns.com/products/encore"
+    }
+   ]
+  },
+  {
+   "id": "mode-prologue",
+   "name": "Mode Prologue",
+   "type": "keyboard",
+   "kind": "preorder",
+   "price": "$349",
+   "ships": "January 2027",
+   "added": "2026-12-13",
+   "note": "98% layout with the Crown Mounting System; Mode Designs estimates shipping by January 31, 2027.",
+   "img": "https://cdn.shopify.com/s/files/1/0279/3426/1330/files/prologue-black_sesame-obsc-front.webp?v=1789542303&width=700",
+   "vendors": [
+    {
+     "n": "Mode Designs",
+     "r": "US",
+     "u": "https://modedesigns.com/products/prologue"
     }
    ]
   }
