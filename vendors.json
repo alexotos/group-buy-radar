@@ -83,7 +83,10 @@
    "n": "Mode Designs",
    "r": "US",
    "d": "modedesigns.com",
-   "tier": 1
+   "tier": 1,
+   "gb_collections": [
+    "keyboards"
+   ]
   },
   {
    "n": "Bowl Keyboards",

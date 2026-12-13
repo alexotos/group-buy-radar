@@ -127,9 +127,14 @@ def page_hints(url):
             t = r.read().decode("utf-8", "ignore")
     except Exception:  # noqa: BLE001
         return None
+    out = []
+    # Some shops (e.g. Mode Designs) only put the ship date in a script as a Unix timestamp.
+    stamps = sorted({int(x) for x in re.findall(r'[Ee]stimatedShipDate = "(\d{9,11})"', t)})
+    if stamps:
+        days = sorted({dt.datetime.fromtimestamp(x, dt.timezone.utc).date().isoformat() for x in stamps})
+        out.append("Estimated ship date (from page data): " + ", ".join(days[:3]))
     t = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", t, flags=re.S | re.I)
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
-    out = []
     for m in DATE.finditer(t):
         s = t[max(0, m.start() - 90):m.end() + 40].strip()
         if PAGE_CTX.search(s) and not re.search(r"©|copyright|meetup|briefing|new arrival|reviews?\b", s, re.I):
