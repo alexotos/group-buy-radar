@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "checked": "Twice-weekly scan of 119 of Alex's 160 listed shops via their product feeds and product pages (41 shops have no readable feed).",
+ "updated": "2026-12-14",
+ "checked": "Scan of 119 of 160 shops (41 not Shopify); added 8 new items, 1 vendor fill-ins and removed 3 Geon Works listings that left the feed.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -678,11 +678,6 @@
      "u": "https://oblotzky.industries/products/gmk-cyl-skidolcha"
     },
     {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-skidolcha-r2"
-    },
-    {
      "n": "KeebzNCables",
      "r": "AU",
      "u": "https://www.keebzncables.com/products/gmk-cyl-skidolcha"
@@ -721,11 +716,6 @@
      "r": "UK",
      "u": "https://prototypist.net/products/84-wrist-rests-group-buy",
      "p": "£45.83"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-nuxros-84-wrist-rest"
     },
     {
      "n": "Aiglatson Studio",
@@ -1381,11 +1371,6 @@
      "r": "CA",
      "u": "https://unikeyboards.com/products/vida-doo-keyboard-kit",
      "end": "2026-12-13"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-vida-doo-and-do-25-barebone-kit"
     }
    ],
    "added": "2026-12-04",
@@ -2006,6 +1991,11 @@
      "n": "Basekeys",
      "r": "JP",
      "u": "https://basekeys.jp/products/class60v2"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/class60-v2"
     }
    ]
   },
@@ -2954,6 +2944,12 @@
      "r": "UK",
      "u": "https://thoccexchange.com/products/beacon-80-wk-f13-mechanical-keyboard-kit",
      "end": "2026-12-20"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/beacon-80-wk-f13-mechanical-keyboard-kit-pre-order",
+     "p": "C$399.00"
     }
    ]
   },
@@ -2992,6 +2988,206 @@
      "u": "https://modedesigns.com/products/prologue"
     }
    ]
+  },
+  {
+   "id": "keycult-wrist-r2",
+   "name": "Keycult Wrist Rests R2",
+   "type": "accessory",
+   "kind": "gb",
+   "start": "2026-12-11",
+   "end": "2027-01-01",
+   "price": "£54.17",
+   "note": "Prototypist group buy Dec 11 – Jan 1; Geon Works also lists it.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/keycult-wrist-rests-r2group-buy",
+     "end": "2027-01-01",
+     "p": "£54.17"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-keycult-wrist-rests-r2",
+     "p": "$70.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Keycult_Wrist_Rest_Main_Image_New.png?v=1796986324&width=700",
+   "ships": "Jun 2027"
+  },
+  {
+   "id": "rien-nex40",
+   "name": "Rien NEX40 Keyboard Kit",
+   "type": "keyboard",
+   "kind": "gb",
+   "end": "2027-01-10",
+   "price": "S$380.00",
+   "note": "Qwertypop group buy closes Jan 10, 2027.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/rien-nex40-keyboard-kit",
+     "end": "2027-01-10",
+     "p": "S$380.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/FtZLGORnNjanlCxEEu1N7H8WZ8Q9.jpg-large5000.webp?v=1797059614&width=700",
+   "ships": "Q2 2027"
+  },
+  {
+   "id": "dynapak-60-65",
+   "name": "Integrated 60/65% DynaPak",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-02",
+   "end": "2026-12-28",
+   "price": "A$175.00",
+   "note": "Group buy Dec 2 – 28; KeebzNCables and Ktechs.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/integrated-60-65-dynapak",
+     "end": "2026-12-28",
+     "p": "A$175.00"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/integrated-60-65-dynapak",
+     "end": "2026-12-28",
+     "p": "S$123.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0602/3639/8777/files/DynaPak_Label_6065_Integrated_1100x_cb411580-549b-4f62-bafe-5bd43409377d.avif?v=1796384460&width=700",
+   "ships": "Q2 2027"
+  },
+  {
+   "id": "vortex-hakos-combo",
+   "name": "Vortex x Hololive Hakos Baelz Keyboard and Numpad Combo",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-11",
+   "end": "2027-01-11",
+   "price": "S$177.00",
+   "note": "Pantheon Keys group buy Dec 11 – Jan 11.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-vortex-x-hololive-hakos-baelz-keyboard-and-numpad-combo",
+     "end": "2027-01-11",
+     "p": "S$177.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/169-01-ezgif.com-jpg-to-webp-converter.webp?v=1796968386&width=700"
+  },
+  {
+   "id": "russ-rin60-r2",
+   "name": "Russ.Works Rin60 R2 Keyboard Kit",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-12",
+   "end": "2027-01-02",
+   "price": "C$265.00",
+   "note": "Unikeys group buy Dec 12 – Jan 2.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/russ-work-rin60-r2-keyboard-kit",
+     "end": "2027-01-02",
+     "p": "C$265.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/4B77A48B5676B079879CC497FB0D6F85.jpg?v=1796937915&width=700"
+  },
+  {
+   "id": "neo108-kit",
+   "name": "Neo108 Keyboard Kit",
+   "type": "keyboard",
+   "kind": "preorder",
+   "start": "2026-12-10",
+   "price": "A$290.00",
+   "note": "Switchkeys pre-orders opened Dec 10.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Switchkeys",
+     "r": "AU",
+     "u": "https://www.switchkeys.com.au/products/neo108-keyboard-kit-pre-order",
+     "p": "A$290.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/Neo108-silver-layout.jpg?v=1796857845&width=700"
+  },
+  {
+   "id": "neo80v2-kit",
+   "name": "Neo80v2 Keyboard Kit",
+   "type": "keyboard",
+   "kind": "preorder",
+   "start": "2026-12-10",
+   "price": "A$275.00",
+   "note": "Switchkeys pre-orders opened Dec 10.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Switchkeys",
+     "r": "AU",
+     "u": "https://www.switchkeys.com.au/products/neo80v2-keyboard-kit-pre-order",
+     "p": "A$275.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/Neo80v2-silver-layout.jpg?v=1796857845&width=700"
+  },
+  {
+   "id": "koyo-pangea-mini",
+   "name": "Koyo Pangea Mini IM Case",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-11-30",
+   "end": "2026-12-21",
+   "price": "$30.00",
+   "note": "Bowl Keyboards group buy Nov 30 – Dec 21.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/gb-koyo-pangea-mini-im-case",
+     "end": "2026-12-21",
+     "p": "$30.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0806/7265/3633/files/SWGKoyo_PangeaMiniIM_Render1_MikeyDigit_png_13dda3b2-6e31-4178-a4f3-51b170ab1161.webp?v=1796054991&width=700"
+  },
+  {
+   "id": "cat60-deskmat",
+   "name": "Cat60 Deskmat",
+   "type": "accessory",
+   "kind": "gb",
+   "start": "2026-11-17",
+   "end": "2026-12-17",
+   "price": "S$20.00",
+   "note": "Ktechs group buy Nov 17 – Dec 17.",
+   "added": "2026-12-14",
+   "vendors": [
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/cat60-deskmat",
+     "end": "2026-12-17",
+     "p": "S$20.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0549/9142/1670/files/Deskmat_-_Neon.webp?v=1796223963&width=700"
   }
  ]
 }
