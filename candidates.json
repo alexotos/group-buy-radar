@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14T12:42:13+00:00",
- "since": "2026-12-12",
- "keyword_since": "2026-11-30",
+ "generated": "2026-12-15T08:55:30+00:00",
+ "since": "2026-12-14",
+ "keyword_since": "2026-12-01",
  "vendors_total": 160,
  "vendors_ok": 119,
  "failed": [
@@ -68,7 +68,7 @@
   {
    "n": "Thockpop",
    "d": "thockpop.com",
-   "error": "HTTP 502"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "n": "Teal Technik",
@@ -183,7 +183,7 @@
   {
    "n": "BerserKeys",
    "d": "berserkeys.com.au",
-   "error": "HTTP 502"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "n": "All Caps",
@@ -213,86 +213,126 @@
  ],
  "candidates": [
   {
-   "name": "Keycult Wrist Rests R2 (Group Buy)",
+   "name": "[Group Buy] Lilith Idol Artisan Keycap",
    "new": true,
-   "published": "2026-12-14",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Keycult_Wrist_Rest_Main_Image_New.png?v=1796986324&width=700",
+   "published": "2026-12-15",
+   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_46f1c8c8-2ff0-4f9c-855a-0777ddfce871.png?v=1797300994&width=700",
+   "date_hints": [
+    "Groupbuy Ends: December 20, 2026"
+   ],
+   "vendors": [
+    {
+     "vendor": "Geon Works",
+     "r": "KR",
+     "title": "[Group Buy] Lilith Idol Artisan Keycap",
+     "url": "https://geon.works/products/group-buy-lilith-idol-artisan-keycap",
+     "price_raw": "65.00",
+     "published": "2026-12-15",
+     "tags": []
+    },
+    {
+     "vendor": "Divinikey",
+     "r": "US",
+     "title": "Nuxroskb Lilith Idol Artisan Keycap",
+     "url": "https://divinikey.com/products/nuxroskb-lilith-idol-artisan-keycap",
+     "price_raw": "65.00",
+     "published": "2026-12-14",
+     "tags": [
+      "Artisan Keycaps",
+      "Discountable",
+      "GB Preorder",
+      "Global-e Preorder",
+      "In-Stock",
+      "Live",
+      "New Arrival",
+      "Nuxroskb"
+     ],
+     "page_hints": [
+      "ide the darkness within. Every devil has her own way of stealing the show. Groupbuy Ends: December 20, 2026 Estimated Ship Date: February 202"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group Buy] MERISI Longhi Add-ons",
+   "new": true,
+   "published": "2026-12-15",
+   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_738153db-37d8-4502-8a0c-9c0bdabd9381.png?v=1797300355&width=700",
    "date_hints": [],
    "vendors": [
     {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "Keycult Wrist Rests R2 (Group Buy)",
-     "url": "https://prototypist.net/products/keycult-wrist-rests-r2group-buy",
-     "price_raw": "54.17",
-     "published": "2026-12-11",
-     "tags": [
-      "Live GB"
-     ],
-     "page_hints": [
-      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 11, 2026, 12:00 am Group Buy end date: Jan",
-      "up Buy end date: Jan 1, 2027, 11:59 pm Expected shipping date to customers, on or before: June 30, 2027 Please read our guidance on Group"
-     ]
+     "vendor": "Geon Works",
+     "r": "KR",
+     "title": "[Group Buy] MERISI Longhi Add-ons",
+     "url": "https://geon.works/products/group-buy-merisi-longhi-add-ons",
+     "price_raw": "62.00",
+     "published": "2026-12-15",
+     "tags": []
     },
     {
      "vendor": "Geon Works",
      "r": "KR",
-     "title": "[Group Buy] Keycult Wrist Rests R2",
-     "url": "https://geon.works/products/group-buy-keycult-wrist-rests-r2",
-     "price_raw": "70.00",
-     "published": "2026-12-14",
-     "tags": [],
-     "page_hints": [
-      "a 10 in modal Open media 11 in modal Open media 12 in modal Open media 13 in modal 1 / of 13 NovelKeys Preorder [Group Buy] Keycult Wrist Rest"
-     ]
+     "title": "[Group Buy] MERISI Longhi Barebone Kit",
+     "url": "https://geon.works/products/group-buy-merisi-longhi-barebone-kit",
+     "price_raw": "675.00",
+     "published": "2026-12-15",
+     "tags": []
     }
    ]
   },
   {
-   "name": "[Group Buy] Rein NEX40 Keyboard Kit",
+   "name": "[GB] KO Onibi 60%",
    "new": true,
-   "published": "2026-12-12",
-   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/Fl4aDSw3fAs3S23P2KihVIHDLR8A.jpg-large1400.webp?v=1797056773&width=700",
+   "published": "2026-12-15",
+   "img": "https://cdn.shopify.com/s/files/1/0715/3949/1091/files/KO-Onibi-_B_02.png?v=1797307827&width=700",
    "date_hints": [],
    "vendors": [
     {
-     "vendor": "Qwertypop",
-     "r": "SG",
-     "title": "[Group Buy] Rein NEX40 Keyboard Kit",
-     "url": "https://qwertyqop.com/products/rein-nex40-keyboard-kit",
-     "price_raw": "42.00",
-     "published": "2026-12-12",
+     "vendor": "Keybay",
+     "r": "CA",
+     "title": "[GB] KO Onibi 60%",
+     "url": "https://keybay.tech/products/gb-ko-onibi-60",
+     "price_raw": "255.00",
+     "published": "2026-12-15",
      "tags": [
-      "PCB and Plate",
-      "qq-category-accessories",
-      "qq-subcategory-keyboard-parts"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] Rien NEX40 Keyboard Kit",
-   "new": true,
-   "published": "2026-12-12",
-   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/FtZLGORnNjanlCxEEu1N7H8WZ8Q9.jpg-large5000.webp?v=1797059614&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Qwertypop",
-     "r": "SG",
-     "title": "[Group Buy] Rien NEX40 Keyboard Kit",
-     "url": "https://qwertyqop.com/products/rien-nex40-keyboard-kit",
-     "price_raw": "380.00",
-     "published": "2026-12-12",
-     "tags": [
-      "keyboard",
-      "keyboards",
-      "qq-category-keyboards",
-      "qq-subcategory-custom-keyboard-kits"
+      "Group buy Keyboards"
      ],
      "page_hints": [
-      "40 Keyboard Kit $380.00 SGD Unit price / Shipping calculated at checkout Group buy closes January 10, 2027 Estimated arrival Q2 2027 Paid Pr",
-      "caps and switches!!! Group Buy Details Estimated Date of Arrival: Q2 2027 Group Buy Ends: January 10, 2027 Group Buy and Refund Policy GB an"
+      "spired by Japanese shrine architecture, sharing the Onibi TKL's design language. GB Date: Dec 15th 2026 - Jan 15 th 2027. Estimated Shippi"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FiiO DT11 Portable High-Resolution Music Transport",
+   "new": true,
+   "published": "2026-12-14",
+   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/DT11_1afc1bdc-64aa-4b8b-aac1-9f93b1c953c4.jpg?v=1797272672&width=700",
+   "date_hints": [
+    "Fulfillment expected December 23, 2026"
+   ],
+   "vendors": [
+    {
+     "vendor": "Apos Audio",
+     "r": "US",
+     "title": "FiiO DT11 Portable High-Resolution Music Transport",
+     "url": "https://apos.audio/products/fiio-dt11-portable-high-resolution-music-transport",
+     "price_raw": "339.99",
+     "published": "2026-12-14",
+     "tags": [
+      "#_Active_Product",
+      "Bluetooth",
+      "Color Display",
+      "Desktop",
+      "Output - Coaxial",
+      "Output - Optical",
+      "Portable",
+      "Preorder",
+      "Remote Control",
+      "USB-C"
+     ],
+     "page_hints": [
+      ".99 USD RG ADDITION --> Pre-order Note: This product is a pre-order. Fulfillment expected December 23, 2026. FiiO DT11 digital transport with"
      ]
     }
    ]
@@ -368,129 +408,6 @@
    ]
   },
   {
-   "name": "Neo108 Keyboard Kit (Pre-Order)",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/Neo108-silver-layout.jpg?v=1796857845&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "Neo108 Keyboard Kit (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/neo108-keyboard-kit-pre-order",
-     "price_raw": "290.00",
-     "published": "2026-12-10",
-     "tags": [
-      "kits",
-      "pre-order-keyboards"
-     ],
-     "page_hints": [
-      "luminium case. Includes your case, bottom weight, hot-swap PCB and plate. Pre-orders open 10 December 2026 What you’ll need ↓ View specificat"
-     ]
-    },
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "Neo108 – 100% Full-Size Custom Tastatur-Kit",
-     "url": "https://monacokeys.de/products/neo108",
-     "price_raw": "104.00",
-     "published": "2026-12-09",
-     "tags": [
-      "100% Keyboard",
-      "Coming Soon",
-      "Keyboard",
-      "Keyboard Kit",
-      "Neo",
-      "QwertyKeys"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Neo80v2 Keyboard Kit (Pre-Order)",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/Neo80v2-silver-layout.jpg?v=1796857845&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "Neo80v2 Keyboard Kit (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/neo80v2-keyboard-kit-pre-order",
-     "price_raw": "275.00",
-     "published": "2026-12-10",
-     "tags": [
-      "kits",
-      "pre-order-keyboards"
-     ],
-     "page_hints": [
-      "or your mouse. Includes your case, bottom weight, hot-swap PCB and plate. Pre-orders open 10 December 2026 What you’ll need ↓ View specificat"
-     ]
-    },
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "Neo80v2 – 80% TKL Custom Tastatur-Kit",
-     "url": "https://monacokeys.de/products/neo80v2",
-     "price_raw": "90.00",
-     "published": "2026-12-09",
-     "tags": [
-      "80% Keyboard",
-      "Coming Soon",
-      "Keyboard",
-      "Keyboard Kit",
-      "Neo",
-      "QwertyKeys"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Pre-order] Integrated 60/65% DynaPak",
-   "new": false,
-   "published": "2026-12-04",
-   "img": "https://cdn.shopify.com/s/files/1/0602/3639/8777/files/DynaPak_Label_6065_Integrated_1100x_cb411580-549b-4f62-bafe-5bd43409377d.avif?v=1796384460&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "KeebzNCables",
-     "r": "AU",
-     "title": "[Pre-order] Integrated 60/65% DynaPak",
-     "url": "https://www.keebzncables.com/products/integrated-60-65-dynapak",
-     "price_raw": "175.00",
-     "published": "2026-12-04",
-     "tags": [
-      "new"
-     ],
-     "page_hints": [
-      "[Pre-order] Integrated 60/65% DynaPak Keebz N Cables Skip to content",
-      "Search 0% Close (esc) Close (esc) Close (esc) Close (esc) Dynacap [Pre-order] Integrated 60/65% DynaPak Regular price $175.00 / GST in",
-      "he Group Buy and Pre-order policy Add to cart 7U Spacebar - $175.00 AUD Group-Buy Period: December 2nd to December 28th, 2026 Estimated Fulfil",
-      "ew 0% (0) 0% (0) 0% (0) 0% (0) 0% (0) You may also like Quick view [Pre-order] Integrated 60/65% DynaPak Dynacap $175.00 \"Close (esc)\""
-     ]
-    },
-    {
-     "vendor": "Ktechs",
-     "r": "SG",
-     "title": "Integrated 60/65% DynaPak",
-     "url": "https://ktechs.store/products/integrated-60-65-dynapak",
-     "price_raw": "123.00",
-     "published": "2026-12-04",
-     "tags": [
-      "EC Kohaku",
-      "group buy"
-     ],
-     "page_hints": [
-      "ers Upcoming Group Buys Pre-orders Trivium Workshops Home / Shop / EC Kohaku / Integrated 60/65% DynaPak Status / Group Buy DynaCap™ In",
-      "tings and capabilities of monitors. Read more Read less Group Buy Details Group buy: 02 - 28 Dec 2026 Estimated Fulfilment: Q2 2027 Plea",
-      "our Group Buy Policy before ordering. Read more Read less Copied to clipboard Integrated 60/65% DynaPak $123.00 SGD / Join the Group B"
-     ]
-    }
-   ]
-  },
-  {
    "name": "Kohaku Dynacap EC Plate Kit (Group Buy)",
    "new": false,
    "published": "2026-12-02",
@@ -543,24 +460,73 @@
    ]
   },
   {
-   "name": "[GB] Vortex x Hololive Hakos Baelz Keyboard and Numpad Combo",
+   "name": "[Group Buy] Rein NEX40 Keyboard Kit",
    "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/169-01-ezgif.com-jpg-to-webp-converter.webp?v=1796968386&width=700",
+   "published": "2026-12-12",
+   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/Fl4aDSw3fAs3S23P2KihVIHDLR8A.jpg-large1400.webp?v=1797056773&width=700",
    "date_hints": [],
    "vendors": [
     {
-     "vendor": "Pantheon Keys",
+     "vendor": "Qwertypop",
      "r": "SG",
-     "title": "[GB] Vortex x Hololive Hakos Baelz Keyboard and Numpad Combo",
-     "url": "https://pantheonkeys.com/products/gb-vortex-x-hololive-hakos-baelz-keyboard-and-numpad-combo",
-     "price_raw": "177.00",
+     "title": "[Group Buy] Rein NEX40 Keyboard Kit",
+     "url": "https://qwertyqop.com/products/rein-nex40-keyboard-kit",
+     "price_raw": "42.00",
+     "published": "2026-12-12",
+     "tags": [
+      "PCB and Plate",
+      "qq-category-accessories",
+      "qq-subcategory-keyboard-parts"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group-Buy] KBDfans Ko-Onibi Parts",
+   "new": false,
+   "published": "2026-12-11",
+   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/Ko_Onibi_-_Solder_PCB_-_Thumbnail.webp?v=1796878292&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Swagkeys",
+     "r": "KR",
+     "title": "[Group-Buy] KBDfans Ko-Onibi Parts",
+     "url": "https://swagkeys.com/products/group-buy-kbdfans-ko-onibi-parts",
+     "price_raw": "11.00",
      "published": "2026-12-11",
      "tags": [
-      "hololive"
+      "mechanicalkeyboard",
+      "NEW",
+      "Shop Item"
      ],
      "page_hints": [
-      "tsApp Share on WhatsApp E-mail Share by Email Need help? Pairs well with Groupbuy Period: 11th December to 11th January 2027 Estimated Fulfilme"
+      "nd foam kits for the [Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit . Timeline: GB Period: December 15th 2026 - January 17th 2027 (23:59 KST) ET"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit",
+   "new": false,
+   "published": "2026-12-11",
+   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1796876470&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Swagkeys",
+     "r": "KR",
+     "title": "[Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit",
+     "url": "https://swagkeys.com/products/group-buy-kbdfans-ko-onibi-60-keyboard-kit",
+     "price_raw": "92.00",
+     "published": "2026-12-11",
+     "tags": [
+      "mechanicalkeyboard",
+      "NEW",
+      "Shop Item"
+     ],
+     "page_hints": [
+      "iginal it draws inspiration from Japanese folklore and architecture. Timeline: GB Period: December 15th 2026 - January 17th 2027 (23:59 KST) ET"
      ]
     }
    ]
@@ -662,50 +628,6 @@
      "tags": [],
      "page_hints": [
       "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates December 12, 2026 to January 2, 2027 Pre-order ends"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Russ.Works Rin60 R2 Keyboard Kit – Group Buy",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/4B77A48B5676B079879CC497FB0D6F85.jpg?v=1796937915&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "Russ.Works Rin60 R2 Keyboard Kit – Group Buy",
-     "url": "https://unikeyboards.com/products/russ-work-rin60-r2-keyboard-kit",
-     "price_raw": "265.00",
-     "published": "2026-12-10",
-     "tags": [
-      "Custom Keyboard"
-     ],
-     "page_hints": [
-      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates December 12, 2026 to January 2, 2027 Pre-order ends"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Rien NEX40 Keyboard Kit Accessories – Group Buy",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/rien-nex40-strip-aluminum-weight.jpg?v=1796856797&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "Rien NEX40 Keyboard Kit Accessories – Group Buy",
-     "url": "https://unikeyboards.com/products/rien-nex40-accessories",
-     "price_raw": "15.00",
-     "published": "2026-12-10",
-     "tags": [],
-     "page_hints": [
-      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates December 15, 2026 to January 10, 2027 Pre-order end"
      ]
     }
    ]
@@ -927,29 +849,6 @@
      ],
      "page_hints": [
       "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 8, 2026, 9:00 am Group Buy end date: Jan"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "BEACON 80% WK F13 Mechanical Keyboard Kit Pre-Order",
-   "new": false,
-   "published": "2026-12-08",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/kezewa-beacon-tkl-grey-studio.jpg?v=1796761977&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "BEACON 80% WK F13 Mechanical Keyboard Kit Pre-Order",
-     "url": "https://unikeyboards.com/products/beacon-80-wk-f13-mechanical-keyboard-kit-pre-order",
-     "price_raw": "399.00",
-     "published": "2026-12-08",
-     "tags": [
-      "Custom Keyboard"
-     ],
-     "page_hints": [
-      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates December 10, 2026 to December 20, 2027 Pre-order en"
      ]
     }
    ]
@@ -1407,30 +1306,6 @@
    ]
   },
   {
-   "name": "Cat60 Deskmat",
-   "new": false,
-   "published": "2026-12-02",
-   "img": "https://cdn.shopify.com/s/files/1/0549/9142/1670/files/Deskmat_-_Neon.webp?v=1796223963&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Ktechs",
-     "r": "SG",
-     "title": "Cat60 Deskmat",
-     "url": "https://ktechs.store/products/cat60-deskmat",
-     "price_raw": "20.00",
-     "published": "2026-12-02",
-     "tags": [
-      "deskmat",
-      "group buy"
-     ],
-     "page_hints": [
-      "ugh Cloth Top, Light Grey Stitched Edges Read more Read less Group Buy Details Group Buy: 17 Nov - 17 Dec, 2026 Estimated Fulfilment: Q2"
-     ]
-    }
-   ]
-  },
-  {
    "name": "[FEMO] Evil Lime [PREORDER]",
    "new": false,
    "published": "2026-12-01",
@@ -1459,28 +1334,8 @@
       "made-in-italy"
      ],
      "page_hints": [
+      "ime | GMK Evil Lime cable – Khor Skip to content ALL IN-STOCK ORDERS WILL BE SHIPPED FROM DEC 17th FREE Shipping within EU for orders over",
       "USB-A to USB-C, 150cm tail 12cm device. Official cable for GMK Evil Lime. Preorder dates: November 1st - December 15th Shipping ETA: Q1 2027 M"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[GB] Koyo Pangea Mini IM Case",
-   "new": false,
-   "published": "2026-11-30",
-   "img": "https://cdn.shopify.com/s/files/1/0806/7265/3633/files/SWGKoyo_PangeaMiniIM_Render1_MikeyDigit_png_13dda3b2-6e31-4178-a4f3-51b170ab1161.webp?v=1796054991&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Bowl Keyboards",
-     "r": "US",
-     "title": "[GB] Koyo Pangea Mini IM Case",
-     "url": "https://bowlkeyboards.com/products/gb-koyo-pangea-mini-im-case",
-     "price_raw": "30.00",
-     "published": "2026-11-30",
-     "tags": [],
-     "page_hints": [
-      "den no-js-hidden relative hidden\" > Add to cart - 3000 $30.00 Description Pre-Order Date: November 30th - December 21st Esimated Shipping Date:"
      ]
     }
    ]
@@ -1692,29 +1547,15 @@
   {
    "vendor": "Delta Key Co",
    "r": "EU",
-   "title": "Class60 V2 - Extra Parts (Pre-Order)",
-   "url": "https://deltakeyco.com/products/class60-v2-extra-parts",
-   "published": "2026-12-12",
-   "new": true,
+   "title": "Koyo Pangea Mini IM Case (Pre-Order)",
+   "url": "https://deltakeyco.com/products/koyo-pangea-mini-im-case-pre-order",
+   "published": "2026-11-16",
+   "new": false,
    "tags": [
     "Pre-Order"
    ],
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/plate1.jpg?v=1796650859&width=700",
-   "item_id": "class60-v2"
-  },
-  {
-   "vendor": "Delta Key Co",
-   "r": "EU",
-   "title": "Class60 V2 Barebone Kit (Pre-Order)",
-   "url": "https://deltakeyco.com/products/class60-v2",
-   "published": "2026-12-12",
-   "new": true,
-   "tags": [
-    "Keyboard Kit",
-    "Pre-Order"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/JUN_5929.jpg?v=1796650984&width=700",
-   "item_id": "class60-v2"
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/SWGKoyo_PangeaMiniIM_Render2_MikeyDigit_89d9f484-b4c0-436a-b98c-3ee9c01041bc.jpg?v=1794447898&width=700",
+   "item_id": "koyo-pangea-mini"
   },
   {
    "vendor": "Omnitype",
@@ -1741,6 +1582,26 @@
    "item_id": "gmk-spacekeys-ec"
   },
   {
+   "vendor": "Omnitype",
+   "r": "US",
+   "title": "Integrated 60/65% DynaPak",
+   "url": "https://omnitype.com/products/integrated-60-65-dynapak",
+   "published": "2026-03-03",
+   "new": false,
+   "tags": [
+    "conversion-kit",
+    "derivative",
+    "dynacap",
+    "dynapak",
+    "hidesoldout",
+    "kohaku",
+    "pgroup-integrated_plate",
+    "preorder"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/DynaPak_Label_6065_Integrated_d5eae480-2a29-4972-863e-cc9b12e7e197.jpg?v=1796177717&width=700",
+   "item_id": "dynapak-60-65"
+  },
+  {
    "vendor": "Divinikey",
    "r": "US",
    "title": "SWG Classic Red Keycaps",
@@ -1761,6 +1622,30 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/swg-classic-red-keycaps-4189410.webp?v=1775505429&width=700",
    "item_id": "swg-classic-red"
+  },
+  {
+   "vendor": "Unikeys",
+   "r": "CA",
+   "title": "Rien NEX40 Keyboard Kit Accessories – Group Buy",
+   "url": "https://unikeyboards.com/products/rien-nex40-accessories",
+   "published": "2026-12-10",
+   "new": false,
+   "tags": [],
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/rien-nex40-strip-aluminum-weight.jpg?v=1796856797&width=700",
+   "item_id": "rien-nex40"
+  },
+  {
+   "vendor": "Unikeys",
+   "r": "CA",
+   "title": "Rien NEX40 Keyboard Kit – Group Buy",
+   "url": "https://unikeyboards.com/products/rien-nex40-keyboard-kit",
+   "published": "2026-12-09",
+   "new": false,
+   "tags": [
+    "Custom Keyboard"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/rien-nex40-casio-built.jpg?v=1796855804&width=700",
+   "item_id": "rien-nex40"
   },
   {
    "vendor": "KeebzNCables",
@@ -1795,6 +1680,42 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0618/5310/6330/files/Mode_Sonnet_Straight_Render_MiKeyDigit.png?v=1769279358&width=700",
    "item_id": "mode-sonnet"
+  },
+  {
+   "vendor": "MonacoKeys",
+   "r": "EU",
+   "title": "Neo108 – 100% Full-Size Custom Tastatur-Kit",
+   "url": "https://monacokeys.de/products/neo108",
+   "published": "2026-12-09",
+   "new": false,
+   "tags": [
+    "100% Keyboard",
+    "Coming Soon",
+    "Keyboard",
+    "Keyboard Kit",
+    "Neo",
+    "QwertyKeys"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/neo80v2-neo108-silver-sand.jpg?v=1796813697&width=700",
+   "item_id": "neo108-kit"
+  },
+  {
+   "vendor": "MonacoKeys",
+   "r": "EU",
+   "title": "Neo80v2 – 80% TKL Custom Tastatur-Kit",
+   "url": "https://monacokeys.de/products/neo80v2",
+   "published": "2026-12-09",
+   "new": false,
+   "tags": [
+    "80% Keyboard",
+    "Coming Soon",
+    "Keyboard",
+    "Keyboard Kit",
+    "Neo",
+    "QwertyKeys"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/neo80v2-neo108-silver-sand.jpg?v=1796813697&width=700",
+   "item_id": "neo80v2-kit"
   },
   {
    "vendor": "KHOR",
@@ -1859,65 +1780,139 @@
    "published": "2026-12-14"
   },
   {
-   "vendor": "Unikeys",
-   "title": "HMX Sunset Gleam V2 Linear Switch Factory Lubed (10PCS)",
-   "url": "https://unikeyboards.com/products/hmx-sunset-gleam-v2-linear-switch-factory-lubed-10pcs",
-   "published": "2026-12-13"
+   "vendor": "Swagkeys",
+   "title": "QwertyQop x HMX PEI (Bumblebee)",
+   "url": "https://swagkeys.com/products/qwertyqop-x-hmx-pei-bumblebee",
+   "published": "2026-12-14"
   },
   {
-   "vendor": "ClickClack",
-   "title": "Meirro Instant",
-   "url": "https://clickclack.io/products/meirro-instant",
-   "published": "2026-12-12"
+   "vendor": "Mechanical Keyboards",
+   "title": "Pop and Click Keyboard Bundle",
+   "url": "https://mechanicalkeyboards.com/products/keychron-q4-grey-keyboard-bundle",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "TOPPING Groove MM/MC Phono Pre-Amplifier",
+   "url": "https://apos.audio/products/topping-groove-mm-mc-phono-pre-amplifier",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "1MORE SonoFlow HC905 Wireless ANC Over-Ear Headphones Black - Open Box",
+   "url": "https://apos.audio/products/1more-sonoflow-hc905-wireless-anc-over-ear-headphones-black-open-box",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL AL200 Class D Integrated Stereo Amplifier USB DAC Bluetooth Remote Open Box",
+   "url": "https://apos.audio/products/smsl-al200-class-d-integrated-stereo-amplifier-usb-dac-bluetooth-remote-open-box",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL NANO ONE USB Gaming External Sound Card 3.5mm Black with Base Open Box",
+   "url": "https://apos.audio/products/smsl-nano-one-usb-gaming-external-sound-card-3-5mm-black-with-base-open-box",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "Loxjie D60 Fully Balanced Dac/Da Converter & Headphone Amplifier Integrated Unit",
+   "url": "https://apos.audio/products/loxjie-d60-fully-balanced-dac-da-converter-headphone-amplifier-integrated-unit",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL RAW-MHA1 Stereo Power Amplifier MA5332MS Bridgeable XLR RCA Black Open Box",
+   "url": "https://apos.audio/products/smsl-raw-mha1-stereo-power-amplifier-ma5332ms-bridgeable-xlr-rca-black-open-box",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "LOXJIE D30 Hifi USB DAC 110MWx2 Headphone Amplifier Bluetooth 5.0 DAC DSD",
+   "url": "https://apos.audio/products/loxjie-d30-hifi-usb-dac-110mwx2-headphone-amplifier-bluetooth-5-0-dac-dsd",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL RAW-HA1 Digital Decoding Power Amplifier LDACMQA-CD XMOS XU-316 DAC CS43131",
+   "url": "https://apos.audio/products/smsl-raw-ha1-digital-decoding-power-amplifier-ldacmqa-cd-xmos-xu-316-dac-cs43131",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL M500 MKIII Bluetooth Audio DAC & Headphone Amplifier, ESS9038PRO",
+   "url": "https://apos.audio/products/smsl-m500-mkiii-bluetooth-audio-dac-headphone-amplifier-ess9038pro",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL PL200T MQA-CD Player Clock Input HiFi Lid-Open Playback Mod Transport",
+   "url": "https://apos.audio/products/smsl-pl200t-mqa-cd-player-clock-input-hifi-lid-open-playback-mod-transport",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "1MORE Quad Driver E1010 Wired In-Ear Earphones Silver Gray - Open Box",
+   "url": "https://apos.audio/products/1more-quad-driver-e1010-wired-in-ear-earphones-silver-gray-open-box",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL DP5 USB DAC Bluetooth Network Player DSD Decoder DAC Headphone Amplifier",
+   "url": "https://apos.audio/products/smsl-dp5-usb-dac-bluetooth-network-player-dsd-decoder-dac-headphone-amplifier",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL VMV D3R Audio DAC Dual ROHM BD34302EKV Support DSD512 32Bit/768kHz Decoder",
+   "url": "https://apos.audio/products/smsl-vmv-d3r-audio-dac-dual-rohm-bd34302ekv-support-dsd512-32bit-768khz-decoder",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL D400EX USB DAC Fully Balanced Hifi Decoder Dual AK4499EX DSD512 w/Control",
+   "url": "https://apos.audio/products/smsl-d400ex-usb-dac-fully-balanced-hifi-decoder-dual-ak4499ex-dsd512-w-control",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Apos Audio",
+   "title": "SMSL PL200 Audio Decoder MQA CD Player AK4499EX XMOS Bluetooth 5.1 DAC",
+   "url": "https://apos.audio/products/smsl-pl200-audio-decoder-mqa-cd-player-ak4499ex-xmos-bluetooth-5-1-dac",
+   "published": "2026-12-14"
+  },
+  {
+   "vendor": "Thocc Exchange",
+   "title": "HMX Moonlight Silent Tactile",
+   "url": "https://thoccexchange.com/products/hmx-moonlight-silent-tactile",
+   "published": "2026-12-14"
   },
   {
    "vendor": "OZO Keyboards",
-   "title": "Blue Star Silent Tactile Switches",
-   "url": "https://ozokeyboards.com/products/hmx-blue-star-silent-tactile-switches",
-   "published": "2026-12-13"
+   "title": "Reze Tactile Switches",
+   "url": "https://ozokeyboards.com/products/hmx-reze-tactile-switches",
+   "published": "2026-12-14"
   },
   {
    "vendor": "OZO Keyboards",
-   "title": "Four Seasons Series Mini Low-Profile Switches",
-   "url": "https://ozokeyboards.com/products/kailh-four-seasons-series-mini-low-profile-switches",
-   "published": "2026-12-13"
+   "title": "Jarvis JJ Silent Linear Switches",
+   "url": "https://ozokeyboards.com/products/huano-jarvis-jj-silent-linear-switches",
+   "published": "2026-12-14"
   },
   {
-   "vendor": "KHOR",
-   "title": "Lily58 Pro",
-   "url": "https://khor.store/products/lily58-pro-1",
-   "published": "2026-12-13"
+   "vendor": "OZO Keyboards",
+   "title": "K Pro Silent Red Linear Switches",
+   "url": "https://ozokeyboards.com/products/keychron-k-pro-silent-red-linear-switches",
+   "published": "2026-12-14"
   },
   {
-   "vendor": "Ktechs",
-   "title": "Beacon TKL",
-   "url": "https://ktechs.store/products/beacon-tkl",
-   "published": "2026-12-13"
-  },
-  {
-   "vendor": "LuminKey",
-   "title": "Titan Signature— 75% Hall Effect Magnetic Gaming Keyboard (TEKKUSAI X LUMINKEY)",
-   "url": "https://www.luminkey.com/products/titan-signature",
-   "published": "2026-12-12"
+   "vendor": "OZO Keyboards",
+   "title": "YG Purple Bud Tea Tactile Switches",
+   "url": "https://ozokeyboards.com/products/wingtree-yg-purple-bud-tea-tactile-switches",
+   "published": "2026-12-14"
   }
  ],
- "gone": [
-  {
-   "id": "gmk-skidolcha",
-   "vendor": "Geon Works",
-   "handle": "group-buy-gmk-cyl-skidolcha-r2"
-  },
-  {
-   "id": "plus84-wrist",
-   "vendor": "Geon Works",
-   "handle": "group-buy-nuxros-84-wrist-rest"
-  },
-  {
-   "id": "vida-doo",
-   "vendor": "Geon Works",
-   "handle": "group-buy-vida-doo-and-do-25-barebone-kit"
-  }
- ],
+ "gone": [],
  "no_end_dates": [
   {
    "id": "gmk-varenye",
@@ -2707,6 +2702,7 @@
      "url": "https://unikeyboards.com/products/gb-dcs-soju-blue-keycap-set",
      "page_hints": [
       "Timelines are estimates and may change due to unexpected events. Group Buy dates GB Date: July 22 – August 16, 2026 Pre-order ends once a",
+      "26 Pre-order ends once allocated units sell out. Shipping update Estimated Shipping Date: January 20, 2027 Cancellation, refund & return pol",
       "a pre-order / not in stock and have read the estimated timeline below. Timeline: GB Date: July 22 – August 16, 2026 Estimated Shipping Da"
      ]
     }
@@ -2745,6 +2741,30 @@
      "url": "https://modedesigns.com/products/prologue",
      "page_hints": [
       "Estimated ship date (from page data): 2027-01-31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neo108-kit",
+   "vendors": [
+    {
+     "vendor": "Switchkeys",
+     "url": "https://www.switchkeys.com.au/products/neo108-keyboard-kit-pre-order",
+     "page_hints": [
+      "luminium case. Includes your case, bottom weight, hot-swap PCB and plate. Pre-orders open 10 December 2026 What you’ll need ↓ View specificat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neo80v2-kit",
+   "vendors": [
+    {
+     "vendor": "Switchkeys",
+     "url": "https://www.switchkeys.com.au/products/neo80v2-keyboard-kit-pre-order",
+     "page_hints": [
+      "or your mouse. Includes your case, bottom weight, hot-swap PCB and plate. Pre-orders open 10 December 2026 What you’ll need ↓ View specificat"
      ]
     }
    ]
