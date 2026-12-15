@@ -243,7 +243,7 @@
    "name": "GMK CYL Liminal",
    "type": "keycaps",
    "kind": "gb",
-   "end": "2026-12-16",
+   "end": "2026-12-22",
    "price": "€89 base",
    "added": "2026-12-04",
    "vendors": [
@@ -262,7 +262,8 @@
     {
      "n": "Keybay",
      "r": "CA",
-     "u": "https://keybay.tech/products/gb-gmk-cyl-liminal"
+     "u": "https://keybay.tech/products/gb-gmk-cyl-liminal",
+     "end": "2026-12-22"
     },
     {
      "n": "Bowl Keyboards",
@@ -274,7 +275,7 @@
      "n": "Pantheon Keys",
      "r": "SG",
      "u": "https://pantheonkeys.com/products/gb-gmk-cyl-liminal-abs-keycap-set",
-     "end": "2026-12-16"
+     "end": "2026-12-22"
     },
     {
      "n": "Prototypist",
@@ -285,14 +286,15 @@
     {
      "n": "Aiglatson Studio",
      "r": "TH",
-     "u": "https://aiglatsonstudio.com/products/gmk-luminal"
+     "u": "https://aiglatsonstudio.com/products/gmk-luminal",
+     "end": "2026-12-22"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/render-6-large.webp?v=1792676883&width=700",
    "start": "2026-11-16",
    "ships": "Q3 2027",
    "designer": "Delta Key Co",
-   "note": "Group buy extended: Delta Key Co closes December 21, Bowl, Swagkeys and Prototypist December 22; Pantheon still lists December 16."
+   "note": "Group buy extended to December 22 (Delta Key Co closes a day earlier, on December 21)."
   },
   {
    "id": "gmk-mtnu-dasher",
