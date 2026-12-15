@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "checked": "Scan of 119 of 160 shops (41 not Shopify); added 8 new items, 1 vendor fill-ins and removed 3 Geon Works listings that left the feed.",
  "items": [
   {
@@ -243,7 +243,7 @@
    "name": "GMK CYL Liminal",
    "type": "keycaps",
    "kind": "gb",
-   "end": "2026-12-15",
+   "end": "2026-12-16",
    "price": "€89 base",
    "added": "2026-12-04",
    "vendors": [
@@ -251,12 +251,13 @@
      "n": "Delta Key Co",
      "r": "EU",
      "u": "https://deltakeyco.com/products/gmk-cyl-liminal-group-buy",
-     "end": "2026-12-15"
+     "end": "2026-12-21"
     },
     {
      "n": "Swagkeys",
      "r": "KR",
-     "u": "https://swagkeys.com/products/group-buy-gmk-cyl-liminal"
+     "u": "https://swagkeys.com/products/group-buy-gmk-cyl-liminal",
+     "end": "2026-12-22"
     },
     {
      "n": "Keybay",
@@ -266,17 +267,20 @@
     {
      "n": "Bowl Keyboards",
      "r": "US",
-     "u": "https://bowlkeyboards.com/products/gb-gmk-liminal"
+     "u": "https://bowlkeyboards.com/products/gb-gmk-liminal",
+     "end": "2026-12-22"
     },
     {
      "n": "Pantheon Keys",
      "r": "SG",
-     "u": "https://pantheonkeys.com/products/gb-gmk-cyl-liminal-abs-keycap-set"
+     "u": "https://pantheonkeys.com/products/gb-gmk-cyl-liminal-abs-keycap-set",
+     "end": "2026-12-16"
     },
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/gmk-cyl-liminal-keycap-set-group-buy"
+     "u": "https://prototypist.net/products/gmk-cyl-liminal-keycap-set-group-buy",
+     "end": "2026-12-22"
     },
     {
      "n": "Aiglatson Studio",
@@ -284,7 +288,11 @@
      "u": "https://aiglatsonstudio.com/products/gmk-luminal"
     }
    ],
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/render-6-large.webp?v=1792676883&width=700"
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/render-6-large.webp?v=1792676883&width=700",
+   "start": "2026-11-16",
+   "ships": "Q3 2027",
+   "designer": "Delta Key Co",
+   "note": "Group buy extended: Delta Key Co closes December 21, Bowl, Swagkeys and Prototypist December 22; Pantheon still lists December 16."
   },
   {
    "id": "gmk-mtnu-dasher",
