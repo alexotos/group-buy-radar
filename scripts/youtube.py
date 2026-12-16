@@ -2,8 +2,8 @@
 """Match Alex's YouTube videos to Group Buy Radar items and write media.json.
 
 Runs in GitHub Actions. No API key needed: it reads the channel's public RSS
-feed (latest ~15 uploads). Add a YT_API_KEY repository secret to also scan the
-full upload history (recommended once, then the RSS feed keeps it current).
+feed (latest ~15 uploads) and searches the channel for every radar item, so
+older reviews are found too. A YT_API_KEY repository secret is optional.
 
 Files it uses:
   data.json          Radar items (read only)
@@ -15,7 +15,8 @@ import json, os, re, sys, urllib.request, urllib.parse, datetime, xml.etree.Elem
 
 HANDLE = os.environ.get('YT_HANDLE', '@alexotos')
 KEY = os.environ.get('YT_API_KEY', '').strip()
-UA = {'User-Agent': 'Mozilla/5.0 (GroupBuyRadar media matcher)', 'Accept-Language': 'en'}
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+      'Accept-Language': 'en-US,en;q=0.9', 'Cookie': 'CONSENT=YES+1; SOCS=CAI'}
 
 def get(url):
     req = urllib.request.Request(url, headers=UA)
@@ -39,6 +40,37 @@ def from_rss(cid):
         out.append({'id': vid, 'title': e.findtext('a:title', '', ns),
                     'desc': (e.find('media:group', ns).findtext('media:description', '', ns) if e.find('media:group', ns) is not None else ''),
                     'date': e.findtext('a:published', '', ns)[:10], 'url': 'https://www.youtube.com/watch?v=' + vid})
+    return out
+
+def _ago(txt):
+    # "3 weeks ago" / "Streamed 2 days ago" -> approximate date
+    m = re.search(r'(\d+)\s*(second|minute|hour|day|week|month|year)', txt or '')
+    if not m: return datetime.date.today().isoformat()
+    n, u = int(m.group(1)), m.group(2)
+    days = {'second': 0, 'minute': 0, 'hour': 0, 'day': 1, 'week': 7, 'month': 30, 'year': 365}[u] * n
+    return (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+
+def _renderers(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == 'videoRenderer' and isinstance(v, dict) and v.get('videoId'): yield v
+            else: yield from _renderers(v)
+    elif isinstance(o, list):
+        for v in o: yield from _renderers(v)
+
+def _txt(x):
+    if not x: return ''
+    return x.get('simpleText') or ''.join(r.get('text', '') for r in x.get('runs', []))
+
+def from_search(query):
+    html = get('https://www.youtube.com/' + HANDLE + '/search?query=' + urllib.parse.quote(query))
+    m = re.search(r'ytInitialData\s*=\s*(\{.+?\});\s*</script>', html, re.S)
+    if not m: return []
+    out = []
+    for r in _renderers(json.loads(m.group(1))):
+        vid = r['videoId']
+        out.append({'id': vid, 'title': _txt(r.get('title')), 'desc': _txt(r.get('descriptionSnippet')),
+                    'date': _ago(_txt(r.get('publishedTimeText'))), 'url': 'https://www.youtube.com/watch?v=' + vid})
     return out
 
 def from_api(cid):
@@ -65,8 +97,9 @@ def key_tokens(name):
     t = [w for w in toks(name) if w not in GENERIC and len(w) >= 2]
     return t or [w for w in toks(name) if len(w) >= 2]
 
-def kind(title):
+def kind(title, desc=''):
     t = title.lower()
+    d = (desc or '').lower()
     # a red dot or "live" in the title marks a live stream
     if '\U0001f534' in title or re.search(r'\blive\b|\bstream', t): return 'stream'
     if 'sound test' in t or 'typing test' in t or 'sound' in t and 'test' in t: return 'sound'
@@ -74,6 +107,7 @@ def kind(title):
     if re.search(r'\breview(ed|ing)?\b', t) or ' vs ' in t or 'thoughts' in t \
             or 'is it good' in t or 'worth it' in t or 'impressions' in t: return 'review'
     if re.search(r'\bbuild(ing)?\b|\bassembl', t): return 'build'
+    if 'review' in d: return 'review'   # "This is a sponsored review..." in the description
     return 'video'
 
 ACCESSORY = {'deskmat', 'deskmats', 'deskpad', 'deskpads', 'artisan', 'artisans', 'novelties', 'wrist', 'rest', 'cable', 'case'}
@@ -83,20 +117,30 @@ def accessory_ok(item, title):
     t = ' ' + norm(title) + ' '
     return all((' ' + w.rstrip('s') + ' ') in t or (' ' + w + ' ') in t or (' ' + w + 's ') in t for w in need)
 
+def _split(w): return re.sub(r'(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])', ' ', w)
+def has(phrase, title):
+    # title is ' normalised title '; match "class60" with "class 60" and the other way round
+    joined = ' ' + re.sub(r'(?<=[a-z]) (?=\d)', '', title.strip()) + ' '
+    return (' ' + phrase + ' ') in title or (' ' + phrase + ' ') in joined or (' ' + _split(phrase) + ' ') in title
+
 def matches(item, v):
     title = ' ' + norm(v['title']) + ' '
     if not accessory_ok(item, v['title']): return False
     kt = key_tokens(item['name'])
     # every distinctive word of the product name must appear as a whole word in the title
-    if kt and all((' ' + w + ' ') in title for w in kt):
+    if kt and all(has(w, title) for w in kt):
         # a lone short/numeric token is too weak on its own
         if not (len(kt) == 1 and (len(kt[0]) < 4 or kt[0].isdigit())): return True
     # short names like "CAT 60": the whole name must appear as a phrase
     full = norm(item['name'])
-    if len(full) >= 5 and (' ' + full + ' ') in title: return True
+    if len(full) >= 5 and has(full, title): return True
     # or the full product name appears in the first lines of the description (skips long affiliate link lists)
     head = norm('\n'.join(v.get('desc', '').splitlines()[:4]))
     return len(full) >= 8 and len(kt) >= 2 and (' ' + full + ' ') in (' ' + head + ' ')
+
+def retype(l, vmap):
+    k = kind(l.get('title', ''), vmap.get(l['u'].split('v=')[-1], {}).get('desc', ''))
+    return k if k != 'video' else l.get('t', 'video')
 
 def main():
     data = json.load(open('data.json'))
@@ -110,8 +154,15 @@ def main():
     if KEY:
         try: vids += from_api(cid)
         except Exception as e: print('API failed:', e)
+    # search the channel for every item (catches reviews older than the RSS window)
+    import time
+    for it in data['items']:
+        try: vids += from_search(it['name'])
+        except Exception as e: print('search failed for', it['name'], ':', e)
+        time.sleep(0.4)
     seen = {}; [seen.setdefault(v['id'], v) for v in vids]
     vids = list(seen.values())
+    vmap = {v['id']: v for v in vids}
     print(len(vids), 'videos checked for', len(data['items']), 'items')
     links = {k: [l for l in v if l.get('auto')] for k, v in old.get('links', {}).items()}
     # per video keep only the most specific items (e.g. "Tiga 2 Grand Machina" beats "Tiga 2")
@@ -125,14 +176,14 @@ def main():
         manual = {m.get('u') for m in it.get('media', []) or []} | ({it['video']} if it.get('video') else set())
         cur = links.get(it['id'], [])
         # re-check earlier auto links: drop ones that no longer match, refresh their type
-        cur = [dict(l, t=kind(l.get('title', ''))) for l in cur
+        cur = [dict(l, t=retype(l, vmap)) for l in cur
                if accessory_ok(it, l.get('title', '')) and not (l['u'].split('v=')[-1] in best and it['id'] not in best[l['u'].split('v=')[-1]])]
         have = {l['u'] for l in cur}
         for v in vids:
             if v['id'] in ig_v or (it['id'] + ':' + v['id']) in ig_p: continue
             if v['url'] in manual or v['url'] in have: continue
             if it['id'] in best.get(v['id'], ()):
-                cur.append({'t': kind(v['title']), 'u': v['url'], 'title': v['title'], 'date': v['date'], 'auto': True}); added += 1
+                cur.append({'t': kind(v['title'], v.get('desc', '')), 'u': v['url'], 'title': v['title'], 'date': v['date'], 'auto': True}); added += 1
                 print('  +', it['name'], '<-', v['title'])
         cur = [l for l in cur if l['u'].split('v=')[-1] not in ig_v and (it['id'] + ':' + l['u'].split('v=')[-1]) not in ig_p]
         if cur: links[it['id']] = sorted(cur, key=lambda l: l.get('date', ''), reverse=True)
