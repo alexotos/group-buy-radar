@@ -4,7 +4,7 @@
  "links": {
   "pandora-60": [
    {
-    "t": "video",
+    "t": "review",
     "u": "https://www.youtube.com/watch?v=1ZdKxPALmvE",
     "title": "The XVX Pandora — Fantasy Inspired HE Custom, But Is It Good?",
     "date": "2026-12-08",
@@ -13,7 +13,7 @@
   ],
   "onibi-r2": [
    {
-    "t": "video",
+    "t": "stream",
     "u": "https://www.youtube.com/watch?v=GOCUt6FzTow",
     "title": "🔴 Ko-Onibi 60% Time :D",
     "date": "2026-12-10",
@@ -31,7 +31,7 @@
   ],
   "machina-tiga-2-grand": [
    {
-    "t": "build",
+    "t": "stream",
     "u": "https://www.youtube.com/watch?v=ip1TPnP0o1w",
     "title": "🔴 Tiga 2 build, this thing is PREMIUM",
     "date": "2026-12-06",
@@ -40,19 +40,10 @@
   ],
   "class60-v2": [
    {
-    "t": "video",
+    "t": "stream",
     "u": "https://www.youtube.com/watch?v=FLAAdf0Sh3Q",
     "title": "🔴 CLASS60 V2, About Time.",
     "date": "2026-12-08",
-    "auto": true
-   }
-  ],
-  "onibi-deskmat": [
-   {
-    "t": "video",
-    "u": "https://www.youtube.com/watch?v=GOCUt6FzTow",
-    "title": "🔴 Ko-Onibi 60% Time :D",
-    "date": "2026-12-10",
     "auto": true
    }
   ]
