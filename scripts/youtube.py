@@ -10,6 +10,8 @@ Files it uses:
   media.json         Output: { updated, channel, links: {item_id: [ {t,u,title,date,auto} ]} }
   media-ignore.json  Optional: { "videos": ["VIDEOID"], "pairs": ["item-id:VIDEOID"] }
                      to stop a wrong match. Manual links in data.json "media" always win.
+
+Items whose id starts with one of LATEST_ONLY keep only their newest video.
 """
 import json, os, re, sys, urllib.request, urllib.parse, datetime, xml.etree.ElementTree as ET
 
@@ -17,6 +19,8 @@ HANDLE = os.environ.get('YT_HANDLE', '@alexotos')
 KEY = os.environ.get('YT_API_KEY', '').strip()
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
       'Accept-Language': 'en-US,en;q=0.9', 'Cookie': 'CONSENT=YES+1; SOCS=CAI'}
+
+LATEST_ONLY = ('mode-',)   # Mode Designs boards: just the latest video
 
 def get(url):
     req = urllib.request.Request(url, headers=UA)
@@ -151,6 +155,15 @@ def matches(item, v):
     head = norm('\n'.join(v.get('desc', '').splitlines()[:4]))
     return len(full) >= 8 and len(kt) >= 2 and (' ' + full + ' ') in (' ' + head + ' ')
 
+def watch_date(vid):
+    # upload date from the video page, for videos found by search (which has no date)
+    try:
+        h = get('https://www.youtube.com/watch?v=' + vid)
+        m = re.search(r'"(?:uploadDate|publishDate)":"(\d{4}-\d{2}-\d{2})', h) or re.search(r'itemprop="(?:uploadDate|datePublished)" content="(\d{4}-\d{2}-\d{2})', h)
+        return m.group(1) if m else ''
+    except Exception as e:
+        print('date lookup failed for', vid, ':', e); return ''
+
 def retype(l, vmap):
     k = kind(l.get('title', ''), vmap.get(l['u'].split('v=')[-1], {}).get('desc', ''))
     return k if k != 'video' else l.get('t', 'video')
@@ -181,7 +194,7 @@ def main():
     # per video keep only the most specific items (e.g. "Tiga 2 Grand Machina" beats "Tiga 2")
     best = {}
     for v in vids:
-        hit = [it for it in data['items'] if matches(it, v)]
+        hit = [it for it in data['items'] if matches(it, v) and (it['id'] + ':' + v['id']) not in ig_p]
         ks = {it['id']: set(key_tokens(it['name'])) for it in hit}
         best[v['id']] = {i for i in ks if not any(ks[i] < ks[j] for j in ks if j != i)}
     added = 0
@@ -189,7 +202,7 @@ def main():
         manual = {m.get('u') for m in it.get('media', []) or []} | ({it['video']} if it.get('video') else set())
         cur = links.get(it['id'], [])
         # re-check earlier auto links: drop ones that no longer match, refresh their type
-        cur = [dict(l, t=retype(l, vmap), date=vmap.get(l['u'].split('v=')[-1], l).get('date', '')) for l in cur
+        cur = [dict(l, t=retype(l, vmap), date=vmap.get(l['u'].split('v=')[-1], {}).get('date') or l.get('date', '')) for l in cur
                if accessory_ok(it, l.get('title', '')) and version_ok(it, l.get('title', '') + ' ' + vmap.get(l['u'].split('v=')[-1], {}).get('desc', '')) and not (l['u'].split('v=')[-1] in best and it['id'] not in best[l['u'].split('v=')[-1]])]
         have = {l['u'] for l in cur}
         for v in vids:
@@ -199,7 +212,12 @@ def main():
                 cur.append({'t': kind(v['title'], v.get('desc', '')), 'u': v['url'], 'title': v['title'], 'date': v['date'], 'auto': True}); added += 1
                 print('  +', it['name'], '<-', v['title'])
         cur = [l for l in cur if l['u'].split('v=')[-1] not in ig_v and (it['id'] + ':' + l['u'].split('v=')[-1]) not in ig_p]
-        if cur: links[it['id']] = sorted(cur, key=lambda l: l.get('date') or '0', reverse=True)
+        for l in cur:
+            if not l.get('date'):
+                l['date'] = watch_date(l['u'].split('v=')[-1]); time.sleep(0.3)
+        cur = sorted(cur, key=lambda l: l.get('date') or '0', reverse=True)
+        if it['id'].startswith(LATEST_ONLY): cur = cur[:1]
+        if cur: links[it['id']] = cur
         else: links.pop(it['id'], None)
     ids = {i['id'] for i in data['items']}
     links = {k: v for k, v in links.items() if k in ids}
