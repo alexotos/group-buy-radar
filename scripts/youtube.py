@@ -45,7 +45,7 @@ def from_rss(cid):
 def _ago(txt):
     # "3 weeks ago" / "Streamed 2 days ago" -> approximate date
     m = re.search(r'(\d+)\s*(second|minute|hour|day|week|month|year)', txt or '')
-    if not m: return datetime.date.today().isoformat()
+    if not m: return ''
     n, u = int(m.group(1)), m.group(2)
     days = {'second': 0, 'minute': 0, 'hour': 0, 'day': 1, 'week': 7, 'month': 30, 'year': 365}[u] * n
     return (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
@@ -123,9 +123,22 @@ def has(phrase, title):
     joined = ' ' + re.sub(r'(?<=[a-z]) (?=\d)', '', title.strip()) + ' '
     return (' ' + phrase + ' ') in title or (' ' + phrase + ' ') in joined or (' ' + _split(phrase) + ' ') in title
 
+VER = re.compile(r'^(?:v|r|mk)?(\d)$')
+def version_ok(item, text):
+    # "Tiga 2" / "Class60 V2" / "Onibi R2": the version must be in the video too, so a video about the
+    # first version doesn't get attached to the new one
+    t = ' ' + _split(norm(text)) + ' '
+    for w in toks(_split(norm(item['name']))):
+        m = VER.match(w)
+        if not m: continue
+        n = m.group(1)
+        if not any((' ' + x + ' ') in t for x in (w, n, 'v' + n, 'r' + n, 'mk' + n, 'v ' + n, 'r ' + n, 'mk ' + n)): return False
+    return True
+
 def matches(item, v):
     title = ' ' + norm(v['title']) + ' '
     if not accessory_ok(item, v['title']): return False
+    if not version_ok(item, v['title'] + ' ' + '\n'.join(v.get('desc', '').splitlines()[:4])): return False
     kt = key_tokens(item['name'])
     # every distinctive word of the product name must appear as a whole word in the title
     if kt and all(has(w, title) for w in kt):
@@ -176,8 +189,8 @@ def main():
         manual = {m.get('u') for m in it.get('media', []) or []} | ({it['video']} if it.get('video') else set())
         cur = links.get(it['id'], [])
         # re-check earlier auto links: drop ones that no longer match, refresh their type
-        cur = [dict(l, t=retype(l, vmap)) for l in cur
-               if accessory_ok(it, l.get('title', '')) and not (l['u'].split('v=')[-1] in best and it['id'] not in best[l['u'].split('v=')[-1]])]
+        cur = [dict(l, t=retype(l, vmap), date=vmap.get(l['u'].split('v=')[-1], l).get('date', '')) for l in cur
+               if accessory_ok(it, l.get('title', '')) and version_ok(it, l.get('title', '') + ' ' + vmap.get(l['u'].split('v=')[-1], {}).get('desc', '')) and not (l['u'].split('v=')[-1] in best and it['id'] not in best[l['u'].split('v=')[-1]])]
         have = {l['u'] for l in cur}
         for v in vids:
             if v['id'] in ig_v or (it['id'] + ':' + v['id']) in ig_p: continue
@@ -186,7 +199,7 @@ def main():
                 cur.append({'t': kind(v['title'], v.get('desc', '')), 'u': v['url'], 'title': v['title'], 'date': v['date'], 'auto': True}); added += 1
                 print('  +', it['name'], '<-', v['title'])
         cur = [l for l in cur if l['u'].split('v=')[-1] not in ig_v and (it['id'] + ':' + l['u'].split('v=')[-1]) not in ig_p]
-        if cur: links[it['id']] = sorted(cur, key=lambda l: l.get('date', ''), reverse=True)
+        if cur: links[it['id']] = sorted(cur, key=lambda l: l.get('date') or '0', reverse=True)
         else: links.pop(it['id'], None)
     ids = {i['id'] for i in data['items']}
     links = {k: v for k, v in links.items() if k in ids}
