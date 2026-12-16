@@ -29,15 +29,6 @@
     "auto": true
    }
   ],
-  "machina-tiga-2-grand": [
-   {
-    "t": "stream",
-    "u": "https://www.youtube.com/watch?v=ip1TPnP0o1w",
-    "title": "🔴 Tiga 2 build, this thing is PREMIUM",
-    "date": "2026-12-06",
-    "auto": true
-   }
-  ],
   "class60-v2": [
    {
     "t": "review",
@@ -279,7 +270,7 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=l5oKIp3zCas",
     "title": "Gray Studio Infinite 70 — A $250 FRL TKL",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
