@@ -67,15 +67,25 @@ def key_tokens(name):
 
 def kind(title):
     t = title.lower()
+    # a red dot or "live" in the title marks a live stream
+    if '\U0001f534' in title or re.search(r'\blive\b|\bstream', t): return 'stream'
     if 'sound test' in t or 'typing test' in t or 'sound' in t and 'test' in t: return 'sound'
     if 'hyperlapse' in t or re.search(r'\bvod\b', t): return 'vod'
-    if re.search(r'\breview(ed|ing)?\b', t) or ' vs ' in t or 'thoughts' in t: return 'review'
+    if re.search(r'\breview(ed|ing)?\b', t) or ' vs ' in t or 'thoughts' in t \
+            or 'is it good' in t or 'worth it' in t or 'impressions' in t: return 'review'
     if re.search(r'\bbuild(ing)?\b|\bassembl', t): return 'build'
-    if re.search(r'\blive\b|\bstream', t): return 'stream'
     return 'video'
+
+ACCESSORY = {'deskmat', 'deskmats', 'deskpad', 'deskpads', 'artisan', 'artisans', 'novelties', 'wrist', 'rest', 'cable', 'case'}
+def accessory_ok(item, title):
+    # "Onibi Deskmat" must not match a video about the Onibi keyboard
+    need = [w for w in toks(item['name']) if w in ACCESSORY]
+    t = ' ' + norm(title) + ' '
+    return all((' ' + w.rstrip('s') + ' ') in t or (' ' + w + ' ') in t or (' ' + w + 's ') in t for w in need)
 
 def matches(item, v):
     title = ' ' + norm(v['title']) + ' '
+    if not accessory_ok(item, v['title']): return False
     kt = key_tokens(item['name'])
     # every distinctive word of the product name must appear as a whole word in the title
     if kt and all((' ' + w + ' ') in title for w in kt):
@@ -114,6 +124,9 @@ def main():
     for it in data['items']:
         manual = {m.get('u') for m in it.get('media', []) or []} | ({it['video']} if it.get('video') else set())
         cur = links.get(it['id'], [])
+        # re-check earlier auto links: drop ones that no longer match, refresh their type
+        cur = [dict(l, t=kind(l.get('title', ''))) for l in cur
+               if accessory_ok(it, l.get('title', '')) and not (l['u'].split('v=')[-1] in best and it['id'] not in best[l['u'].split('v=')[-1]])]
         have = {l['u'] for l in cur}
         for v in vids:
             if v['id'] in ig_v or (it['id'] + ':' + v['id']) in ig_p: continue
