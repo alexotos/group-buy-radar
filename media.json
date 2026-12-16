@@ -16,25 +16,11 @@
     "t": "video",
     "u": "https://www.youtube.com/watch?v=XC9hn3Uk_OE",
     "title": "The Onibi Is Sweet.",
-    "date": "2026-12-16",
-    "auto": true
-   },
-   {
-    "t": "stream",
-    "u": "https://www.youtube.com/watch?v=GOCUt6FzTow",
-    "title": "🔴 Ko-Onibi 60% Time :D",
-    "date": "2026-12-10",
+    "date": "",
     "auto": true
    }
   ],
   "machina-tiga-2": [
-   {
-    "t": "video",
-    "u": "https://www.youtube.com/watch?v=MfQkbjhaLRA",
-    "title": "Tiga by Machina — A Very Sophisticated Blend of Different Materials",
-    "date": "2026-12-16",
-    "auto": true
-   },
    {
     "t": "review",
     "u": "https://www.youtube.com/watch?v=IlB_zJzyip4",
@@ -73,30 +59,14 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=lZdM4k9LYR4",
     "title": "The Cat 60, It's Back!!!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=Tzi3Llt_GhA",
     "title": "🔴 the Cat 60 :D",
-    "date": "2026-12-16",
-    "auto": true
-   }
-  ],
-  "smurve80-r2": [
-   {
-    "t": "video",
-    "u": "https://www.youtube.com/watch?v=adSSgKy4Qlk",
-    "title": "The Smurve80 — $79 kit with a retro aesthetic",
-    "date": "2026-12-16",
-    "auto": true
-   },
-   {
-    "t": "stream",
-    "u": "https://www.youtube.com/watch?v=k0iWVKTeHFI",
-    "title": "🔴SMURVE80!!  - BUILD STREAM",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -105,14 +75,14 @@
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=uz3Uy6yj-Jw",
     "title": "🔴  Touchstone Full Build",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "review",
     "u": "https://www.youtube.com/watch?v=9aGtTZUqbsU",
     "title": "Touchstone, a minimalist full size board?",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -121,7 +91,7 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=ZnQB3E0jfXM",
     "title": "An Affordable Custom Hall Effect? — Overture 2",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -130,7 +100,7 @@
     "t": "video",
     "u": "https://www.youtube.com/watch?v=6PrxSCQrwgQ",
     "title": "The Velora TKL",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -139,14 +109,14 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=c7tfBz7_9iM",
     "title": "The Chamber TKL — Finally A TKL Release!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=rnaR6xFJsog",
     "title": "🔴  Chamber TKL BUILD STREAM",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -155,28 +125,28 @@
     "t": "video",
     "u": "https://www.youtube.com/watch?v=SgO1R6qftow",
     "title": "The Neo65 Core Plus — Still one of the best.",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "video",
     "u": "https://www.youtube.com/watch?v=TbjHiX7RC3E",
     "title": "Neo65 Core Plus — My Favourite 65 Release From Neo Yet",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=N7PaSUA-vvI",
     "title": "🔴 Neo65 Core Plus Build!!!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=xhiJ4xiAiTo",
     "title": "Neo65 Core Plus Full Stream, STOKED.",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -185,14 +155,14 @@
     "t": "build",
     "u": "https://www.youtube.com/watch?v=utf3wmYr-qo",
     "title": "Building The Neo80 Cu",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "build",
     "u": "https://www.youtube.com/watch?v=UXYdPQSCaxU",
     "title": "Neo80 CU build today :D",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -201,49 +171,49 @@
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=_vqMKj0K7Ew",
     "title": "🔴  New Mode Sonnet - 2026 :D",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "video",
     "u": "https://www.youtube.com/watch?v=OjgtlmX--LI",
     "title": "The Deepest Sounding Sonnet I've Built.",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "review",
     "u": "https://www.youtube.com/watch?v=Od8OFgdsE9s",
     "title": "The Mode Sonnet Got Refreshed.",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=u2URtzV-gIk",
     "title": "🔴 new 2026 mode sonnet - part 2",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=GTh48QauCYY",
     "title": "🔴  MODE SONNET BUILD!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=3EDLwz3XTpI",
     "title": "Mode Sonnet — Thocky? Full Build Stream.",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "vod",
     "u": "https://www.youtube.com/watch?v=_K9PquVRsHw",
     "title": "Mode Sonnet Unboxing, Breakdown, and Build VOD Hyperlapse",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -252,21 +222,21 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=U_1_jR6Qdsw",
     "title": "The Float65 is BACK.",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "review",
     "u": "https://www.youtube.com/watch?v=U5UBjWIvyFw",
     "title": "The Float65 — A minimal industrial keyboard... (and it sounds good?)",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=3FIORUl_8Rc",
     "title": "🔴  THE FLOAT65 IS BACK!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -275,7 +245,7 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=UgeEidtVuic",
     "title": "The Evanthe Alice From Teahouse",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -284,14 +254,14 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=xlUzTbcas_I",
     "title": "$150 Custom Keyboard? The Nexus 60 Review",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=fJu5sTyTXhQ",
     "title": "🔴  Nexus 60 Build Stream",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -300,7 +270,7 @@
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=B5Z7pqoYUuM",
     "title": "🔴 Looking at the Keykobo x Pixtendo Lab - Pixel 67!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -318,28 +288,28 @@
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=iENUsKB4HkI",
     "title": "🔴  Mode Encore 2026 — Client Build!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "video",
     "u": "https://www.youtube.com/watch?v=yuu0754NFmk",
     "title": "Mode Encore, Series 3?",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=BRMm-cG4SQY",
     "title": "🔴  Mode Encore with tactile switches ;D",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=2wekMoe9YWM",
     "title": "Mode Encore 2026 (THE NEW VERSION) Full Stream",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ],
@@ -348,28 +318,28 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=xeGg0mraNRI",
     "title": "Looking At Mode's Newest Keyboard — The Prologue",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=cYsHWN8CTr8",
     "title": "🔴  Mode Prologue Part 2 — w/ Granite Switches",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=AtaCsaHcg94",
     "title": "🔴  Mode Prologue Full Stream!",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=yBQVEkBr3fI",
     "title": "🔴  Mode Prologue Part 2 — w/ Granite Switches",
-    "date": "2026-12-16",
+    "date": "",
     "auto": true
    }
   ]
