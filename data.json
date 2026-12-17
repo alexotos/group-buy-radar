@@ -3227,7 +3227,6 @@
    "kind": "gb",
    "start": "2026-12-15",
    "end": "2027-01-15",
-   "price": "$92.00",
    "note": "Group buys at KBDfans, Swagkeys, Pantheon Keys and Keybay run mid-December to mid-January.",
    "added": "2026-12-17",
    "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1797323693&width=700",
@@ -3242,8 +3241,7 @@
      "n": "Swagkeys",
      "r": "KR",
      "u": "https://swagkeys.com/products/group-buy-kbdfans-ko-onibi-60-keyboard-kit",
-     "end": "2027-01-17",
-     "p": "$92.00"
+     "end": "2027-01-17"
     },
     {
      "n": "Pantheon Keys",
