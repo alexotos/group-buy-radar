@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "checked": "Scan of 119 of 160 shops (41 not Shopify); added Ko-Onibi 60%, added vendors to Rien NEX40 and Rin60 R2, removed a deskpad and a Geon listing that left feeds, and filled closed group-buy end dates.",
+ "checked": "Scan of 119 of 160 shops (41 not Shopify); added Ko-Onibi 60%, added vendors to Rien NEX40 and Rin60 R2, removed a deskpad and a Geon listing that left feeds, and filled closed group-buy end dates. Added KBDfans to Ko-Onibi 60%.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -3228,10 +3228,16 @@
    "start": "2026-12-15",
    "end": "2027-01-15",
    "price": "$92.00",
-   "note": "Group buys at Swagkeys, Pantheon Keys and Keybay run mid-December to mid-January.",
+   "note": "Group buys at KBDfans, Swagkeys, Pantheon Keys and Keybay run mid-December to mid-January.",
    "added": "2026-12-17",
    "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1797323693&width=700",
    "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/ko-onibi",
+     "end": "2027-01-15"
+    },
     {
      "n": "Swagkeys",
      "r": "KR",
@@ -3253,7 +3259,8 @@
      "end": "2027-01-15",
      "p": "C$255.00"
     }
-   ]
+   ],
+   "ships": "Q2 2027"
   }
  ]
 }
