@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T12:41:56+00:00",
- "since": "2026-12-14",
+ "generated": "2026-12-17T17:19:55+00:00",
+ "since": "2026-12-16",
  "keyword_since": "2026-12-03",
  "vendors_total": 160,
  "vendors_ok": 119,
@@ -213,18 +213,37 @@
  ],
  "candidates": [
   {
-   "name": "Ko-Onibi 60% - Extra Parts (Group-Buy)",
+   "name": "Ko-Onibi 60% Keyboard Kit (Group-Buy)",
    "new": true,
    "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/Tofu40-_C2_01.jpg?v=1797328147&width=700",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1797328152&width=700",
    "date_hints": [],
    "vendors": [
     {
      "vendor": "Delta Key Co",
      "r": "EU",
+     "title": "Ko-Onibi 60% Keyboard Kit (Group-Buy)",
+     "url": "https://deltakeyco.com/products/ko-onibi",
+     "price_raw": "18.00",
+     "published": "2026-12-16",
+     "tags": [
+      "Group-Buy",
+      "KBD Dealer Sync",
+      "kbd-sync-dc243072-8cc4-4751-a55c-3db097566183",
+      "Keyboard Kit"
+     ],
+     "page_hints": [
+      "e quantity for Ko-Onibi 60% Keyboard Kit (Group-Buy) Add to cart Group-buy closes in Ends Jan 15, 2027 A CNC aluminium 60% kit with a th",
+      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 16, 2026 Group-buy opens The Ko-Onibi 60%",
+      "il January 15, 2027. Estimated shipping: Q2 2027. Full project timeline → Group-Buy Date: December 15th, 2026 - January 15th, 2027 Estimated Sh"
+     ]
+    },
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
      "title": "Ko-Onibi 60% - Extra Parts (Group-Buy)",
      "url": "https://deltakeyco.com/products/kbd-dealer-10465516978315",
-     "price_raw": "12.27",
+     "price_raw": "11.00",
      "published": "2026-12-16",
      "tags": [
       "Accessories",
@@ -239,140 +258,6 @@
       "quantity for Ko-Onibi 60% - Extra Parts (Group-Buy) Add to cart Group-buy closes in Ends Jan 15, 2027 Group-Buy open Est. shipping: Q2",
       "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 16, 2026 Group-buy opens The Ko-Onibi 60%",
       "il January 15, 2027. Estimated shipping: Q2 2027. Full project timeline → Group-Buy Date: December 15th, 2026 - January 15th, 2027 Estimated Sh"
-     ]
-    },
-    {
-     "vendor": "Keybay",
-     "r": "CA",
-     "title": "[GB] KO Onibi 60%",
-     "url": "https://keybay.tech/products/gb-ko-onibi-60",
-     "price_raw": "255.00",
-     "published": "2026-12-15",
-     "tags": [
-      "Group buy Keyboards"
-     ],
-     "page_hints": [
-      "spired by Japanese shrine architecture, sharing the Onibi TKL's design language. GB Date: Dec 15th 2026 - Jan 15 th 2027. Estimated Shippi"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] Lilith Idol Artisan Keycap",
-   "new": true,
-   "published": "2026-12-15",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_46f1c8c8-2ff0-4f9c-855a-0777ddfce871.png?v=1797300994&width=700",
-   "date_hints": [
-    "Groupbuy Ends: December 20, 2026"
-   ],
-   "vendors": [
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] Lilith Idol Artisan Keycap",
-     "url": "https://geon.works/products/group-buy-lilith-idol-artisan-keycap",
-     "price_raw": "65.00",
-     "published": "2026-12-15",
-     "tags": [
-      "GB"
-     ]
-    },
-    {
-     "vendor": "Divinikey",
-     "r": "US",
-     "title": "Nuxroskb Lilith Idol Artisan Keycap",
-     "url": "https://divinikey.com/products/nuxroskb-lilith-idol-artisan-keycap",
-     "price_raw": "65.00",
-     "published": "2026-12-14",
-     "tags": [
-      "Artisan Keycaps",
-      "Discountable",
-      "GB Preorder",
-      "Global-e Preorder",
-      "In-Stock",
-      "Live",
-      "New Arrival",
-      "Nuxroskb"
-     ],
-     "page_hints": [
-      "ide the darkness within. Every devil has her own way of stealing the show. Groupbuy Ends: December 20, 2026 Estimated Ship Date: February 202"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] MERISI Longhi Add-ons",
-   "new": true,
-   "published": "2026-12-15",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_738153db-37d8-4502-8a0c-9c0bdabd9381.png?v=1797300355&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] MERISI Longhi Add-ons",
-     "url": "https://geon.works/products/group-buy-merisi-longhi-add-ons",
-     "price_raw": "62.00",
-     "published": "2026-12-15",
-     "tags": []
-    },
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] MERISI Longhi Barebone Kit",
-     "url": "https://geon.works/products/group-buy-merisi-longhi-barebone-kit",
-     "price_raw": "675.00",
-     "published": "2026-12-15",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "[GB] Ko-Onibi 60% Keyboard kit by KBDfans",
-   "new": true,
-   "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1797323693&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Pantheon Keys",
-     "r": "SG",
-     "title": "[GB] Ko-Onibi 60% Keyboard kit by KBDfans",
-     "url": "https://pantheonkeys.com/products/ko-onibi",
-     "price_raw": "357.00",
-     "published": "2026-12-16",
-     "tags": [
-      "KBD Dealer Configurator",
-      "KBD Dealer Sync",
-      "kbd-sync-15ae9261-a65a-4da7-9390-d485adabf46d",
-      "ko-onibi"
-     ],
-     "page_hints": [
-      "tsApp Share on WhatsApp E-mail Share by Email Need help? Pairs well with Groupbuy Period: 16th December to 16th January 2027 Estimated Fulfilme"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group buy] Rin 60 R2",
-   "new": true,
-   "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0519/1965/0993/files/3_1.png?v=1797395480&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Kibou",
-     "r": "CN",
-     "title": "[Group buy] Rin 60 R2",
-     "url": "https://kibou.store/products/group-buy-rin-60-r2",
-     "price_raw": "2110.00",
-     "published": "2026-12-16",
-     "tags": [
-      "Current Group Buys",
-      "Keyboards"
-     ],
-     "page_hints": [
-      "ut Hotswap Add to Cart Add to Cart Add to Cart Sold Out Unavailable Public group buy from Dec 12, 2026 - Jan 2, 2027 Lead Time: 2027 Q1"
      ]
     }
    ]
@@ -460,63 +345,6 @@
    ]
   },
   {
-   "name": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
-   "new": true,
-   "published": "2026-12-15",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/3002148aabef8a6bbf70d1b29a5a738c.jpg?v=1797324882&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Pantheon Keys",
-     "r": "SG",
-     "title": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
-     "url": "https://pantheonkeys.com/products/po-realforce-x-gundam-gx1-keyboard",
-     "price_raw": "435.00",
-     "published": "2026-12-15",
-     "tags": [
-      "Gundam GX1"
-     ],
-     "page_hints": [
-      "tsApp Share on WhatsApp E-mail Share by Email Need help? Pairs well with Groupbuy Period: 15th December - 31st January 2027 Estimated Fulfilmen"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "FiiO DT11 Portable High-Resolution Music Transport",
-   "new": true,
-   "published": "2026-12-14",
-   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/DT11_1afc1bdc-64aa-4b8b-aac1-9f93b1c953c4.jpg?v=1797272672&width=700",
-   "date_hints": [
-    "Fulfillment expected December 23, 2026"
-   ],
-   "vendors": [
-    {
-     "vendor": "Apos Audio",
-     "r": "US",
-     "title": "FiiO DT11 Portable High-Resolution Music Transport",
-     "url": "https://apos.audio/products/fiio-dt11-portable-high-resolution-music-transport",
-     "price_raw": "339.99",
-     "published": "2026-12-14",
-     "tags": [
-      "#_Active_Product",
-      "Bluetooth",
-      "Color Display",
-      "Desktop",
-      "Output - Coaxial",
-      "Output - Optical",
-      "Portable",
-      "Preorder",
-      "Remote Control",
-      "USB-C"
-     ],
-     "page_hints": [
-      ".99 USD RG ADDITION --> Pre-order Note: This product is a pre-order. Fulfillment expected December 23, 2026. FiiO DT11 digital transport with"
-     ]
-    }
-   ]
-  },
-  {
    "name": "REALFORCE GX1 Plus × Gundam – Hyaku Shiki (Pre-Order)",
    "new": false,
    "published": "2026-12-08",
@@ -587,6 +415,133 @@
    ]
   },
   {
+   "name": "[Group Buy] Lilith Idol Artisan Keycap",
+   "new": false,
+   "published": "2026-12-15",
+   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_46f1c8c8-2ff0-4f9c-855a-0777ddfce871.png?v=1797300994&width=700",
+   "date_hints": [
+    "Groupbuy Ends: December 20, 2026"
+   ],
+   "vendors": [
+    {
+     "vendor": "Geon Works",
+     "r": "KR",
+     "title": "[Group Buy] Lilith Idol Artisan Keycap",
+     "url": "https://geon.works/products/group-buy-lilith-idol-artisan-keycap",
+     "price_raw": "65.00",
+     "published": "2026-12-15",
+     "tags": [
+      "GB"
+     ]
+    },
+    {
+     "vendor": "Divinikey",
+     "r": "US",
+     "title": "Nuxroskb Lilith Idol Artisan Keycap",
+     "url": "https://divinikey.com/products/nuxroskb-lilith-idol-artisan-keycap",
+     "price_raw": "65.00",
+     "published": "2026-12-14",
+     "tags": [
+      "Artisan Keycaps",
+      "Discountable",
+      "GB Preorder",
+      "Global-e Preorder",
+      "In-Stock",
+      "Live",
+      "New Arrival",
+      "Nuxroskb"
+     ],
+     "page_hints": [
+      "ide the darkness within. Every devil has her own way of stealing the show. Groupbuy Ends: December 20, 2026 Estimated Ship Date: February 202"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group Buy] MERISI Longhi Add-ons",
+   "new": false,
+   "published": "2026-12-15",
+   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_738153db-37d8-4502-8a0c-9c0bdabd9381.png?v=1797300355&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Geon Works",
+     "r": "KR",
+     "title": "[Group Buy] MERISI Longhi Add-ons",
+     "url": "https://geon.works/products/group-buy-merisi-longhi-add-ons",
+     "price_raw": "62.00",
+     "published": "2026-12-15",
+     "tags": []
+    },
+    {
+     "vendor": "Geon Works",
+     "r": "KR",
+     "title": "[Group Buy] MERISI Longhi Barebone Kit",
+     "url": "https://geon.works/products/group-buy-merisi-longhi-barebone-kit",
+     "price_raw": "675.00",
+     "published": "2026-12-15",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
+   "new": false,
+   "published": "2026-12-15",
+   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/3002148aabef8a6bbf70d1b29a5a738c.jpg?v=1797324882&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Pantheon Keys",
+     "r": "SG",
+     "title": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
+     "url": "https://pantheonkeys.com/products/po-realforce-x-gundam-gx1-keyboard",
+     "price_raw": "435.00",
+     "published": "2026-12-15",
+     "tags": [
+      "Gundam GX1"
+     ],
+     "page_hints": [
+      "tsApp Share on WhatsApp E-mail Share by Email Need help? Pairs well with Groupbuy Period: 15th December - 31st January 2027 Estimated Fulfilmen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FiiO DT11 Portable High-Resolution Music Transport",
+   "new": false,
+   "published": "2026-12-14",
+   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/DT11_1afc1bdc-64aa-4b8b-aac1-9f93b1c953c4.jpg?v=1797272672&width=700",
+   "date_hints": [
+    "Fulfillment expected December 23, 2026"
+   ],
+   "vendors": [
+    {
+     "vendor": "Apos Audio",
+     "r": "US",
+     "title": "FiiO DT11 Portable High-Resolution Music Transport",
+     "url": "https://apos.audio/products/fiio-dt11-portable-high-resolution-music-transport",
+     "price_raw": "339.99",
+     "published": "2026-12-14",
+     "tags": [
+      "#_Active_Product",
+      "Bluetooth",
+      "Color Display",
+      "Desktop",
+      "Output - Coaxial",
+      "Output - Optical",
+      "Portable",
+      "Preorder",
+      "Remote Control",
+      "USB-C"
+     ],
+     "page_hints": [
+      ".99 USD RG ADDITION --> Pre-order Note: This product is a pre-order. Fulfillment expected December 23, 2026. FiiO DT11 digital transport with"
+     ]
+    }
+   ]
+  },
+  {
    "name": "[Group Buy] Rein NEX40 Keyboard Kit",
    "new": false,
    "published": "2026-12-12",
@@ -629,31 +584,6 @@
      ],
      "page_hints": [
       "nd foam kits for the [Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit . Timeline: GB Period: December 15th 2026 - January 17th 2027 (23:59 KST) ET"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit",
-   "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1796876470&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Swagkeys",
-     "r": "KR",
-     "title": "[Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit",
-     "url": "https://swagkeys.com/products/group-buy-kbdfans-ko-onibi-60-keyboard-kit",
-     "price_raw": "92.00",
-     "published": "2026-12-11",
-     "tags": [
-      "mechanicalkeyboard",
-      "NEW",
-      "Shop Item"
-     ],
-     "page_hints": [
-      "iginal it draws inspiration from Japanese folklore and architecture. Timeline: GB Period: December 15th 2026 - January 17th 2027 (23:59 KST) ET"
      ]
     }
    ]
@@ -1667,7 +1597,7 @@
    "title": "NEX40 Keyboard",
    "url": "https://divinikey.com/products/nex40-keyboard",
    "published": "2026-12-15",
-   "new": true,
+   "new": false,
    "tags": [
     "40% Layout",
     "Discount Excluded",
@@ -1703,30 +1633,6 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/swg-classic-red-keycaps-4189410.webp?v=1775505429&width=700",
    "item_id": "swg-classic-red"
-  },
-  {
-   "vendor": "Unikeys",
-   "r": "CA",
-   "title": "Rien NEX40 Keyboard Kit Accessories – Group Buy",
-   "url": "https://unikeyboards.com/products/rien-nex40-accessories",
-   "published": "2026-12-10",
-   "new": false,
-   "tags": [],
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/rien-nex40-strip-aluminum-weight.jpg?v=1796856797&width=700",
-   "item_id": "rien-nex40"
-  },
-  {
-   "vendor": "Unikeys",
-   "r": "CA",
-   "title": "Rien NEX40 Keyboard Kit – Group Buy",
-   "url": "https://unikeyboards.com/products/rien-nex40-keyboard-kit",
-   "published": "2026-12-09",
-   "new": false,
-   "tags": [
-    "Custom Keyboard"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/rien-nex40-casio-built.jpg?v=1796855804&width=700",
-   "item_id": "rien-nex40"
   },
   {
    "vendor": "KeebzNCables",
@@ -1797,6 +1703,24 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/neo80v2-neo108-silver-sand.jpg?v=1796813697&width=700",
    "item_id": "neo80v2-kit"
+  },
+  {
+   "vendor": "MonacoKeys",
+   "r": "EU",
+   "title": "KBDFans KO-Onibi – 60% Custom Tastatur-Kit",
+   "url": "https://monacokeys.de/products/kbdfans-ko-onibi",
+   "published": "2026-10-28",
+   "new": false,
+   "tags": [
+    "60% Keyboard",
+    "Group Buy",
+    "KBDFans",
+    "Keyboard",
+    "Keyboard Kit",
+    "Preorder"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/kbdfans-ko-onibi-silber-draufsicht.jpg?v=1796807547&width=700",
+   "item_id": "ko-onibi-60"
   },
   {
    "vendor": "KHOR",
@@ -1873,34 +1797,28 @@
    "published": "2026-12-17"
   },
   {
-   "vendor": "Swagkeys",
-   "title": "Cherry MX2A RGB Silver Switches",
-   "url": "https://swagkeys.com/products/cherry-mx2a-rgb-silver-switches",
-   "published": "2026-12-14"
-  },
-  {
-   "vendor": "Swagkeys",
-   "title": "QwertyQop x HMX PEI (Bumblebee)",
-   "url": "https://swagkeys.com/products/qwertyqop-x-hmx-pei-bumblebee",
-   "published": "2026-12-14"
-  },
-  {
    "vendor": "Pantheon Keys",
    "title": "XVX Horizon Highland PBT Keycap Set",
    "url": "https://pantheonkeys.com/products/xvx-horizon-highland-pbt-keycap-set",
    "published": "2026-12-17"
   },
   {
-   "vendor": "Minokeys",
-   "title": "Holiday Mystery Switches",
-   "url": "https://minokeys.com/products/holiday-mystery-switches",
-   "published": "2026-12-15"
-  },
-  {
    "vendor": "Toronto Keyboard Man",
    "title": "XVX Eternity Ceramic Keycaps",
    "url": "https://torontokeyboardman.ca/products/xvx-eternity-ceramic-keycaps",
    "published": "2026-12-16"
+  },
+  {
+   "vendor": "Mechanical Keyboards",
+   "title": "Kill Team Armageddon",
+   "url": "https://mechanicalkeyboards.com/products/kill-team-armageddon",
+   "published": "2026-12-17"
+  },
+  {
+   "vendor": "Mechanical Keyboards",
+   "title": "Tinker Llama Keyboard Bundle",
+   "url": "https://mechanicalkeyboards.com/products/tinker-llama-keycap-bundle",
+   "published": "2026-12-17"
   },
   {
    "vendor": "Mechanical Keyboards",
@@ -1915,124 +1833,16 @@
    "published": "2026-12-16"
   },
   {
-   "vendor": "Mechanical Keyboards",
-   "title": "LowKey Fabulous Keyboard Bundle",
-   "url": "https://mechanicalkeyboards.com/products/lowkey-fabulous-keyboard-bundle",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Pop and Click Keyboard Bundle",
-   "url": "https://mechanicalkeyboards.com/products/keychron-q4-grey-keyboard-bundle",
-   "published": "2026-12-14"
-  },
-  {
-   "vendor": "Upgrade Keyboards",
-   "title": "HMX Retro R Linear Switch",
-   "url": "https://upgradekeyboards.com/products/hmx-retro-r-linear-switch",
-   "published": "2026-12-15"
-  },
-  {
    "vendor": "Apos Audio",
-   "title": "1MORE Aero Black ANC Spatial Audio True Wireless Earbuds Open Box",
-   "url": "https://apos.audio/products/1more-aero-black-anc-spatial-audio-true-wireless-earbuds-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Stormbreaker Max CF Wireless Gaming Mouse",
-   "url": "https://apos.audio/products/pwnage-stormbreaker-max-cf-wireless-gaming-mouse-4",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Stormbreaker Wireless Magnesium Gaming Mouse 4kHz - 50grams （BLG)",
-   "url": "https://apos.audio/products/pwnage-stormbreaker-wireless-magnesium-gaming-mouse-4khz-50grams-blg",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "MOONDROP x Wuthering Waves U.C.T.S. Wireless Open-Ear Earbuds Open Box",
-   "url": "https://apos.audio/products/moondrop-x-wuthering-waves-u-c-t-s-wireless-open-ear-earbuds-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Stormbreaker Max CF Wireless Gaming Mouse",
-   "url": "https://apos.audio/products/pwnage-stormbreaker-max-cf-wireless-gaming-mouse-3",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "1MORE ComfoBuds Pro Black ANC True Wireless Earbuds ES901 Open Box",
-   "url": "https://apos.audio/products/1more-comfobuds-pro-black-anc-true-wireless-earbuds-es901-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "MOONDROP Gravity GM-01 Pro Wireless Gaming Headset Black Gold Open Box",
-   "url": "https://apos.audio/products/moondrop-gravity-gm-01-pro-wireless-gaming-headset-black-gold-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "SIVGA Lyrebird Wooden Faceplate Wired In-Ear Monitors Open Box",
-   "url": "https://apos.audio/products/sivga-lyrebird-wooden-faceplate-wired-in-ear-monitors-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Trinity Wireless Gaming Mouse 8kHz - 39 Grams Midnight Eclipse",
-   "url": "https://apos.audio/products/pwnage-trinity-wireless-gaming-mouse-8khz-39-grams-midnight-eclipse",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Stormbreaker Max CF Wireless Gaming Mouse",
-   "url": "https://apos.audio/products/pwnage-stormbreaker-max-cf-wireless-gaming-mouse-2",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Trinity Wireless Gaming Mouse 8kHz - 39 Grams Sakura Samurai",
-   "url": "https://apos.audio/products/pwnage-trinity-wireless-gaming-mouse-8khz-39-grams-sakura-samurai",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "Kinera Celest PhoenixCall Pink Blue 4.4mm Balanced Wired IEMs Open Box",
-   "url": "https://apos.audio/products/kinera-celest-phoenixcall-pink-blue-4-4mm-balanced-wired-iems-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "PWNAGE Stormbreaker Max CF Wireless Gaming Mouse",
-   "url": "https://apos.audio/products/pwnage-stormbreaker-max-cf-wireless-gaming-mouse-1",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "MOONDROP Gravity Position 10mm Wired Gaming In-Ear Monitors Open Box",
-   "url": "https://apos.audio/products/moondrop-gravity-position-10mm-wired-gaming-in-ear-monitors-open-box",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "I/O Audio Volare 1DD 4BA 4EST Tribrid In-Ear Monitors Open Box",
-   "url": "https://apos.audio/products/i-o-audio-volare-1dd-4ba-4est-tribrid-in-ear-monitors-open-box",
-   "published": "2026-12-15"
+   "title": "Audalytic DR80/DR80n Discrete R2R Streamer DAC (Apos Certified)",
+   "url": "https://apos.audio/products/apos-certified-audalytic-dr80-dr80n-discrete-r2r-streamer-dac",
+   "published": "2026-12-17"
   },
   {
    "vendor": "Thocc Exchange",
    "title": "HHKB 30th Anniversary Artisan Keycaps",
    "url": "https://thoccexchange.com/products/hhkb-30th-anniversary-artisan-keycaps",
    "published": "2026-12-17"
-  },
-  {
-   "vendor": "Thocc Exchange",
-   "title": "HMX Moonlight Silent Tactile",
-   "url": "https://thoccexchange.com/products/hmx-moonlight-silent-tactile",
-   "published": "2026-12-14"
   },
   {
    "vendor": "OZO Keyboards",
@@ -2045,36 +1855,6 @@
    "title": "MX Hyperglide Switches (Hand Lubed)",
    "url": "https://ozokeyboards.com/products/cherry-mx-hyperglide-switches-hand-lubed",
    "published": "2026-12-16"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "MX2A Tactile Brown Switches (Hand Lubed)",
-   "url": "https://ozokeyboards.com/products/cherry-mx2a-tactile-brown-switches-hand-lubed",
-   "published": "2026-12-15"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Reze Tactile Switches (Hand Lubed)",
-   "url": "https://ozokeyboards.com/products/hmx-reze-tactile-switches",
-   "published": "2026-12-14"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Jarvis JJ Silent Linear Switches (Hand Lubed)",
-   "url": "https://ozokeyboards.com/products/huano-jarvis-jj-silent-linear-switches",
-   "published": "2026-12-14"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "K Pro Silent Red Linear Switches (Hand Lubed)",
-   "url": "https://ozokeyboards.com/products/keychron-k-pro-silent-red-linear-switches",
-   "published": "2026-12-14"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "YG Purple Bud Tea Tactile Switches",
-   "url": "https://ozokeyboards.com/products/wingtree-yg-purple-bud-tea-tactile-switches",
-   "published": "2026-12-14"
   },
   {
    "vendor": "Eloquent Clicks",
@@ -2093,39 +1873,10 @@
    "title": "HMX Rosa Centifolia Linear Switches (10 Stück)",
    "url": "https://monacokeys.de/products/hmx-rosa-centifolia",
    "published": "2026-12-16"
-  },
-  {
-   "vendor": "MonacoKeys",
-   "title": "HMX Cthulhu Linear Switches (10 Stück)",
-   "url": "https://monacokeys.de/products/hmx-cthulhu-linear-switches",
-   "published": "2026-12-15"
   }
  ],
- "gone": [
-  {
-   "id": "highlighted-deskpad",
-   "vendor": "Omnitype",
-   "handle": "highlighted-deskpad"
-  },
-  {
-   "id": "gmk-neon-vice",
-   "vendor": "Geon Works",
-   "handle": "group-buy-gmk-cyl-neon-vice"
-  }
- ],
+ "gone": [],
  "no_end_dates": [
-  {
-   "id": "kch-spellbook",
-   "vendors": [
-    {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/collections/top-dogs/products/kch-spellbook-keycaps",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
-     ]
-    }
-   ]
-  },
   {
    "id": "gmk-varenye",
    "vendors": [
@@ -2134,13 +1885,6 @@
      "url": "https://deltakeyco.com/products/gmk-cyl-varenye",
      "page_hints": [
       "ered Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Oct 12, 2026 Order list sent to GMK We sent ou"
-     ]
-    },
-    {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/products/gmk-cyl-varenye",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
      ]
     },
     {
@@ -2263,13 +2007,6 @@
    "id": "gmk-cyl-beige-boogaloo",
    "vendors": [
     {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/products/gmk-cyl-beige-boogaloo",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
-     ]
-    },
-    {
      "vendor": "Oblotzky Industries",
      "url": "https://oblotzky.industries/products/gmk-cyl-beige-boogaloo",
      "page_hints": [
@@ -2372,13 +2109,6 @@
   {
    "id": "gmk-cyl-motif",
    "vendors": [
-    {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/products/gmk-cyl-motif-keycaps",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
-     ]
-    },
     {
      "vendor": "Oblotzky Industries",
      "url": "https://oblotzky.industries/products/gmk-cyl-motif",
@@ -2645,13 +2375,6 @@
      ]
     },
     {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/products/dcs-mudbeam-keycaps",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
-     ]
-    },
-    {
      "vendor": "Oblotzky Industries",
      "url": "https://oblotzky.industries/products/dcs-mudbeam",
      "page_hints": [
@@ -2741,26 +2464,12 @@
      "page_hints": [
       "a Pre-Order Limited number of units remaining Expected to ship from Germany on or before March 31st, 2027 For more information, please visi"
      ]
-    },
-    {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/products/cyl-evil-dolch-the-split-keycaps",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
-     ]
     }
    ]
   },
   {
    "id": "gmk-analog-dreams-r3",
    "vendors": [
-    {
-     "vendor": "NovelKeys",
-     "url": "https://novelkeys.com/products/gmk-analog-dreams-r3-keycaps",
-     "page_hints": [
-      "mit Close search TODAY ONLY: FREE GMK ADVENT CALENDAR WITH $199+ OF IN-STOCK ITEMS | ENDS 12/17 10AM ET Keyboards Keycaps All GMK Doubl"
-     ]
-    },
     {
      "vendor": "Oblotzky Industries",
      "url": "https://oblotzky.industries/products/gmk-cyl-analog-dreams-r3",
