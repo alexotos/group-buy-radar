@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "checked": "Scan of 119 of 160 shops (41 not Shopify); added 8 new items, 1 vendor fill-ins and removed 3 Geon Works listings that left the feed.",
+ "updated": "2026-12-17",
+ "checked": "Scan of 119 of 160 shops (41 not Shopify); added Ko-Onibi 60%, added vendors to Rien NEX40 and Rin60 R2, removed a deskpad and a Geon listing that left feeds, and filled closed group-buy end dates.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -116,11 +116,6 @@
      "n": "zFrontier",
      "r": "CN",
      "u": "https://en.zfrontier.com/products/pre-order-gmk-cyl-neon-vice"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-neon-vice"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/60_CloseUp_NeonVice-withNovelties_Edited_a6cf790e-812f-441b-a02d-a6f260e06d24.png?v=1794849334&width=700"
@@ -860,7 +855,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gb-keykobo-cobalt-abs-double-shot-keycap-set",
-     "p": "From US$17"
+     "p": "From US$17",
+     "end": "2026-10-06"
     },
     {
      "n": "Prototypist",
@@ -881,7 +877,8 @@
     {
      "n": "Delta Key Co",
      "r": "EU",
-     "u": "https://deltakeyco.com/products/swg-nightshift"
+     "u": "https://deltakeyco.com/products/swg-nightshift",
+     "end": "2026-11-13"
     },
     {
      "n": "Prototypist",
@@ -1075,22 +1072,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Redaction-Deskpad-Mockup.png?v=1790962915&width=700"
   },
   {
-   "id": "highlighted-deskpad",
-   "name": "Highlighted Deskpad",
-   "type": "accessory",
-   "kind": "ic",
-   "price": "$25",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Omnitype",
-     "r": "US",
-     "u": "https://omnitype.com/products/highlighted-deskpad"
-    }
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Highlighted-Circles-Cropped-Deskpad-Mockup.png?v=1790962915&width=700"
-  },
-  {
    "id": "chamber-tkl",
    "name": "Chamber TKL",
    "type": "keyboard",
@@ -1150,7 +1131,8 @@
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/gmk-cyl-beige-boogaloo"
+     "u": "https://prototypist.net/products/gmk-cyl-beige-boogaloo",
+     "end": "2026-11-27"
     }
    ],
    "note": "NovelKeys closed Nov 27; still open at Oblotzky and iLumkb.",
@@ -1343,12 +1325,14 @@
     {
      "n": "KBDfans",
      "r": "CN",
-     "u": "https://kbdfans.com/products/gmk-cyl-rainy-day-r3"
+     "u": "https://kbdfans.com/products/gmk-cyl-rainy-day-r3",
+     "end": "2026-11-02"
     },
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-gmk-cyl-rainy-day-r3"
+     "u": "https://prototypist.net/products/coming-soon-gmk-cyl-rainy-day-r3",
+     "end": "2026-11-02"
     },
     {
      "n": "KeebzNCables",
@@ -1702,12 +1686,14 @@
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-gmk-cyl-purple"
+     "u": "https://prototypist.net/products/coming-soon-gmk-cyl-purple",
+     "end": "2026-11-10"
     },
     {
      "n": "KeebzNCables",
      "r": "AU",
-     "u": "https://www.keebzncables.com/products/gmk-cyl-purple"
+     "u": "https://www.keebzncables.com/products/gmk-cyl-purple",
+     "end": "2026-11-10"
     }
    ],
    "added": "2026-12-04",
@@ -1729,12 +1715,14 @@
     {
      "n": "KeebzNCables",
      "r": "AU",
-     "u": "https://www.keebzncables.com/products/gmk-cyl-salamander"
+     "u": "https://www.keebzncables.com/products/gmk-cyl-salamander",
+     "end": "2026-11-24"
     },
     {
      "n": "Thocc Exchange",
      "r": "UK",
-     "u": "https://thoccexchange.com/products/gmk-cyl-salamander-group-buy"
+     "u": "https://thoccexchange.com/products/gmk-cyl-salamander-group-buy",
+     "end": "2026-11-09"
     }
    ],
    "added": "2026-12-04",
@@ -2048,7 +2036,8 @@
     {
      "n": "Keybay",
      "r": "CA",
-     "u": "https://keybay.tech/products/gb-swg-crimson-cadet"
+     "u": "https://keybay.tech/products/gb-swg-crimson-cadet",
+     "end": "2026-11-12"
     },
     {
      "n": "Aiglatson Studio",
@@ -2058,7 +2047,8 @@
     {
      "n": "KeebzNCables",
      "r": "AU",
-     "u": "https://www.keebzncables.com/products/swg-crimson-cadet"
+     "u": "https://www.keebzncables.com/products/swg-crimson-cadet",
+     "end": "2026-11-12"
     }
    ]
   },
@@ -2079,7 +2069,8 @@
     {
      "n": "Keybay",
      "r": "CA",
-     "u": "https://keybay.tech/products/gb-swg-space-cadet"
+     "u": "https://keybay.tech/products/gb-swg-space-cadet",
+     "end": "2026-11-12"
     },
     {
      "n": "Aiglatson Studio",
@@ -2089,7 +2080,8 @@
     {
      "n": "KeebzNCables",
      "r": "AU",
-     "u": "https://www.keebzncables.com/products/swg-space-cadet"
+     "u": "https://www.keebzncables.com/products/swg-space-cadet",
+     "end": "2026-11-12"
     }
    ]
   },
@@ -2110,12 +2102,14 @@
     {
      "n": "Keybay",
      "r": "CA",
-     "u": "https://keybay.tech/products/gb-swg-forest-cadet"
+     "u": "https://keybay.tech/products/gb-swg-forest-cadet",
+     "end": "2026-11-12"
     },
     {
      "n": "KeebzNCables",
      "r": "AU",
-     "u": "https://www.keebzncables.com/products/swg-forest-cadet"
+     "u": "https://www.keebzncables.com/products/swg-forest-cadet",
+     "end": "2026-11-12"
     }
    ]
   },
@@ -2203,7 +2197,8 @@
     {
      "n": "Mech Land",
      "r": "CA",
-     "u": "https://mech.land/products/limousine-cat-deskmat"
+     "u": "https://mech.land/products/limousine-cat-deskmat",
+     "end": "2026-11-18"
     }
    ],
    "ships": "Early January 2027",
@@ -2320,7 +2315,8 @@
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/pre-order-gmk-cyl-arcade"
+     "u": "https://prototypist.net/products/pre-order-gmk-cyl-arcade",
+     "end": "2026-09-06"
     },
     {
      "n": "Delta Key Co",
@@ -2331,12 +2327,14 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gmk-cyl-arcade-keycap-set-group-buy",
-     "p": "US$130"
+     "p": "US$130",
+     "end": "2026-08-29"
     },
     {
      "n": "KBDfans",
      "r": "CN",
-     "u": "https://kbdfans.com/products/gmk-cyl-arcade"
+     "u": "https://kbdfans.com/products/gmk-cyl-arcade",
+     "end": "2026-09-06"
     },
     {
      "n": "Divinikey",
@@ -2679,12 +2677,14 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/pbs-kids-typewriter-pbt-keycap-set",
-     "p": "US$65"
+     "p": "US$65",
+     "end": "2026-11-09"
     },
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-pbs-kids-typewriter"
+     "u": "https://prototypist.net/products/coming-soon-pbs-kids-typewriter",
+     "end": "2026-11-09"
     }
    ],
    "note": "Group buy ran October 9 to November 9, 2026; Unikeys takes pre-orders until its allocation sells out."
@@ -2702,12 +2702,14 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/mw-datenshi-pbt-dye-sub-keycap-set-group-buy",
-     "p": "US$80"
+     "p": "US$80",
+     "end": "2026-11-15"
     },
     {
      "n": "Prototypist",
      "r": "UK",
-     "u": "https://prototypist.net/products/coming-soon-mw-datenshi"
+     "u": "https://prototypist.net/products/coming-soon-mw-datenshi",
+     "end": "2026-11-16"
     }
    ],
    "ships": "Q1 2027",
@@ -2725,7 +2727,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/keykobo-cross-impact-keycap-set-group-buy",
-     "p": "US$89"
+     "p": "US$89",
+     "end": "2026-09-12"
     },
     {
      "n": "Prototypist",
@@ -2753,7 +2756,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gmk-orange-alert-keycap-set-group-buy",
-     "p": "US$125"
+     "p": "US$125",
+     "end": "2026-09-14"
     },
     {
      "n": "Prototypist",
@@ -2763,7 +2767,8 @@
     {
      "n": "KBDfans",
      "r": "CN",
-     "u": "https://kbdfans.com/products/gmk-cyl-orange-alert"
+     "u": "https://kbdfans.com/products/gmk-cyl-orange-alert",
+     "end": "2026-09-14"
     },
     {
      "n": "KeebzNCables",
@@ -2791,7 +2796,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/mw-virtual-abs-doubleshot-keycap-set-group-buy",
-     "p": "US$90"
+     "p": "US$90",
+     "end": "2026-08-31"
     },
     {
      "n": "Prototypist",
@@ -2821,7 +2827,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/pixtendo-pixel-67-wireless-keyboard-pre-order",
-     "p": "US$149"
+     "p": "US$149",
+     "end": "2026-07-24"
     }
    ]
   },
@@ -2839,7 +2846,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gray-studio-infinite-70-keyboard-kit-extras-pre-order",
-     "p": "US$250"
+     "p": "US$250",
+     "end": "2026-11-10"
     }
    ]
   },
@@ -2858,7 +2866,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gb-dcs-soju-blue-keycap-set",
-     "p": "US$99"
+     "p": "US$99",
+     "end": "2026-08-16"
     },
     {
      "n": "KeebzNCables",
@@ -2887,7 +2896,8 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gmk-cyl-distortion-keycap-set-group-buy",
-     "p": "US$140"
+     "p": "US$140",
+     "end": "2026-07-24"
     }
    ]
   },
@@ -3043,6 +3053,11 @@
      "u": "https://qwertyqop.com/products/rien-nex40-keyboard-kit",
      "end": "2027-01-10",
      "p": "S$380.00"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/rien-nex40-keyboard-kit"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/FtZLGORnNjanlCxEEu1N7H8WZ8Q9.jpg-large5000.webp?v=1797059614&width=700",
@@ -3115,6 +3130,12 @@
      "u": "https://unikeyboards.com/products/russ-work-rin60-r2-keyboard-kit",
      "end": "2027-01-02",
      "p": "C$265.00"
+    },
+    {
+     "n": "Kibou",
+     "r": "CN",
+     "u": "https://kibou.store/products/group-buy-rin-60-r2",
+     "end": "2027-01-02"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/4B77A48B5676B079879CC497FB0D6F85.jpg?v=1796937915&width=700"
@@ -3198,6 +3219,41 @@
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0549/9142/1670/files/Deskmat_-_Neon.webp?v=1796223963&width=700"
+  },
+  {
+   "id": "ko-onibi-60",
+   "name": "KBDfans Ko-Onibi 60%",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-15",
+   "end": "2027-01-15",
+   "price": "$92.00",
+   "note": "Group buys at Swagkeys, Pantheon Keys and Keybay run mid-December to mid-January.",
+   "added": "2026-12-17",
+   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1797323693&width=700",
+   "vendors": [
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-kbdfans-ko-onibi-60-keyboard-kit",
+     "end": "2027-01-17",
+     "p": "$92.00"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/ko-onibi",
+     "end": "2027-01-16",
+     "p": "S$357.00"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-ko-onibi-60",
+     "end": "2027-01-15",
+     "p": "C$255.00"
+    }
+   ]
   }
  ]
 }
