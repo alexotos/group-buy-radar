@@ -2965,7 +2965,7 @@
    "kind": "gb",
    "start": "2026-12-11",
    "end": "2027-01-01",
-   "price": "£54.17",
+   "price": "from £54.17",
    "note": "Prototypist group buy Dec 11 – Jan 1; Geon Works also lists it.",
    "added": "2026-12-14",
    "vendors": [
@@ -2974,13 +2974,13 @@
      "r": "UK",
      "u": "https://prototypist.net/products/keycult-wrist-rests-r2group-buy",
      "end": "2027-01-01",
-     "p": "£54.17"
+     "p": "from £54.17"
     },
     {
      "n": "Geon Works",
      "r": "KR",
      "u": "https://geon.works/products/group-buy-keycult-wrist-rests-r2",
-     "p": "$70.00"
+     "p": "from $70.00"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Keycult_Wrist_Rest_Main_Image_New.png?v=1796986324&width=700",
@@ -3054,7 +3054,7 @@
    "kind": "gb",
    "start": "2026-12-11",
    "end": "2027-01-11",
-   "price": "S$177.00",
+   "price": "from S$177.00",
    "note": "Pantheon Keys group buy Dec 11 – Jan 11.",
    "added": "2026-12-14",
    "vendors": [
@@ -3063,7 +3063,7 @@
      "r": "SG",
      "u": "https://pantheonkeys.com/products/gb-vortex-x-hololive-hakos-baelz-keyboard-and-numpad-combo",
      "end": "2027-01-11",
-     "p": "S$177.00"
+     "p": "from S$177.00"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/169-01-ezgif.com-jpg-to-webp-converter.webp?v=1796968386&width=700"
@@ -3228,8 +3228,8 @@
    "kind": "gb",
    "start": "2026-12-18",
    "end": "2027-01-18",
-   "price": "£41.67",
-   "note": "Prototypist group buy Dec 18 – Jan 18; Oblotzky also takes pre-orders.",
+   "price": "from £41.67",
+   "note": "Prototypist group buy Dec 18 – Jan 18; the All-in-One Base Kit is £125.00, the International Kit £41.67.",
    "added": "2026-12-21",
    "vendors": [
     {
@@ -3237,13 +3237,12 @@
      "r": "UK",
      "u": "https://prototypist.net/products/gmk-cyl-rubrehose-r2-murdered-out-keycap-set-group-buy",
      "end": "2027-01-18",
-     "p": "£41.67"
+     "p": "from £41.67"
     },
     {
      "n": "Oblotzky Industries",
      "r": "EU",
-     "u": "https://oblotzky.industries/products/gmk-cyl-rubrehose-r2-murdered-out",
-     "p": "€49.00"
+     "u": "https://oblotzky.industries/products/gmk-cyl-rubrehose-r2-murdered-out"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/rubrehose-r2-murdered-out-07.jpg?v=1797420917&width=700",
@@ -3256,7 +3255,7 @@
    "kind": "gb",
    "start": "2026-12-21",
    "end": "2027-01-11",
-   "price": "£109.17",
+   "price": "£251.67",
    "note": "Prototypist group buy Dec 21 – Jan 11.",
    "added": "2026-12-21",
    "vendors": [
@@ -3265,7 +3264,7 @@
      "r": "UK",
      "u": "https://prototypist.net/products/vortex-x-hololive-hakos-baelz-tkl-keyboard-group-buy",
      "end": "2027-01-11",
-     "p": "£109.17"
+     "p": "£251.67"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/2-07.png?v=1797847755&width=700",
@@ -3285,11 +3284,13 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/mnhttn-keyboard-kit-group-buy",
-     "end": "2027-02-08"
+     "end": "2027-02-08",
+     "p": "£99.17"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/mnhttn-beauty.png?v=1797590318&width=700",
-   "ships": "Sep 2027"
+   "ships": "Sep 2027",
+   "price": "£99.17"
   },
   {
    "id": "jjw-cloudline-v2",
@@ -3297,15 +3298,15 @@
    "type": "keyboard",
    "kind": "preorder",
    "start": "2026-12-18",
-   "price": "S$175.00",
-   "note": "Pre-order at Pantheon Keys; no dates on the page.",
+   "price": "S$699.00",
+   "note": "Full kit at Pantheon Keys (Storm or Mist, Win Key Less); top case only is S$175.",
    "added": "2026-12-21",
    "vendors": [
     {
      "n": "Pantheon Keys",
      "r": "SG",
      "u": "https://pantheonkeys.com/products/preorder-cloudline-v2-1-by-jjw",
-     "p": "S$175.00"
+     "p": "S$699.00"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Back_Golden.avif?v=1797419351&width=700"
