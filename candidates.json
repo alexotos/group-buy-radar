@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T12:42:00+00:00",
- "since": "2026-12-16",
+ "generated": "2026-12-21T20:25:50+00:00",
+ "since": "2026-12-20",
  "keyword_since": "2026-12-07",
  "vendors_total": 160,
  "vendors_ok": 119,
@@ -38,7 +38,7 @@
   {
    "n": "Modern Coup Design Studio",
    "d": "www.moderncoup.com",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
   },
   {
    "n": "Milktooth",
@@ -68,7 +68,7 @@
   {
    "n": "Thockpop",
    "d": "thockpop.com",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTP 502"
   },
   {
    "n": "Teal Technik",
@@ -183,7 +183,7 @@
   {
    "n": "BerserKeys",
    "d": "berserkeys.com.au",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTP 502"
   },
   {
    "n": "All Caps",
@@ -212,391 +212,6 @@
   }
  ],
  "candidates": [
-  {
-   "name": "GMK CYL Rubrehose R2 Murdered Out Keycap Set (Group Buy)",
-   "new": true,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/rubrehose-r2-murdered-out-07.jpg?v=1797420917&width=700",
-   "date_hints": [
-    "The group buy is planned to open on 18 December 2026 and run until 18 January 2027, with an All-in-One Base Kit and an International Kit covering UK ISO"
-   ],
-   "vendors": [
-    {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "GMK CYL Rubrehose R2 Murdered Out Keycap Set (Group Buy)",
-     "url": "https://prototypist.net/products/gmk-cyl-rubrehose-r2-murdered-out-keycap-set-group-buy",
-     "price_raw": "41.67",
-     "published": "2026-12-18",
-     "tags": [
-      "Live GB",
-      "UK ISO"
-     ],
-     "page_hints": [
-      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 18, 2026, 5:00 am Group Buy end date: Jan",
-      "p Buy end date: Jan 18, 2027, 11:59 pm Expected shipping date to customers, on or before: September 30, 2027 Please read our guidance on Group"
-     ]
-    },
-    {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "GMK CYL Rubrehose R2 Murdered Out Keycap Set (Coming Soon)",
-     "url": "https://prototypist.net/products/gmk-cyl-rubrehose-r2-murdered-out-keycap-set-coming-soon",
-     "price_raw": null,
-     "published": "2026-12-16",
-     "tags": [
-      "UK ISO"
-     ],
-     "page_hints": [
-      "ews Group Buy Information Group Buy start date: Dec 18, 2026, 5:00 am Group Buy end date: Jan 18, 2027, 11:59 pm Expected shipping date",
-      "he dark? Not any more. Well, until the glow runs out. The group buy is planned to open on 18 December 2026 and run until 18 January 2027, wit"
-     ]
-    },
-    {
-     "vendor": "Oblotzky Industries",
-     "r": "EU",
-     "title": "GMK CYL Rubrehose R2 Murdered Out",
-     "url": "https://oblotzky.industries/products/gmk-cyl-rubrehose-r2-murdered-out",
-     "price_raw": "49.00",
-     "published": "2026-12-18",
-     "tags": [
-      "pre-order"
-     ],
-     "page_hints": [
-      "a Pre-Order Limited number of units remaining Expected to ship from Germany on or before June 30th, 2027 For more information, please visi"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "mnhTTn Keyboard Kit (Group Buy)",
-   "new": true,
-   "published": "2026-12-21",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/mnhttn-beauty.png?v=1797590318&width=700",
-   "date_hints": [
-    "The group buy opens on 21 December at 09:00 UK time and runs until 8 February"
-   ],
-   "vendors": [
-    {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "mnhTTn Keyboard Kit (Group Buy)",
-     "url": "https://prototypist.net/products/mnhttn-keyboard-kit-group-buy",
-     "price_raw": "16.67",
-     "published": "2026-12-21",
-     "tags": [
-      "Live GB"
-     ],
-     "page_hints": [
-      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 21, 2026, 9:00 am Group Buy end date: Feb",
-      "up Buy end date: Feb 8, 2027, 11:59 pm Expected shipping date to customers, on or before: September 30, 2027 Please read our guidance on Group"
-     ]
-    },
-    {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "mnhTTn Keyboard Kit (Coming Soon)",
-     "url": "https://prototypist.net/products/mnhttn-keyboard-kit-coming-soon",
-     "price_raw": null,
-     "published": "2026-12-18",
-     "tags": [],
-     "page_hints": [
-      "ews Group Buy Information Group Buy start date: Dec 21, 2026, 9:00 am Group Buy end date: Feb 8, 2027, 11:59 pm Expected shipping date",
-      "wo fully assembled halves, with the PCBs made by Cherry in the EU. The group buy opens on 21 December at 09:00 UK time and runs until 8 Febru"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Ko-Onibi 60% Keyboard Kit (Group-Buy)",
-   "new": true,
-   "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/4_92b084de-41f0-425b-b7c3-1e3c081eb6e8.jpg?v=1797328152&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Delta Key Co",
-     "r": "EU",
-     "title": "Ko-Onibi 60% Keyboard Kit (Group-Buy)",
-     "url": "https://deltakeyco.com/products/ko-onibi",
-     "price_raw": "18.00",
-     "published": "2026-12-16",
-     "tags": [
-      "Group-Buy",
-      "KBD Dealer Sync",
-      "kbd-sync-dc243072-8cc4-4751-a55c-3db097566183",
-      "Keyboard Kit"
-     ],
-     "page_hints": [
-      "e quantity for Ko-Onibi 60% Keyboard Kit (Group-Buy) Add to cart Group-buy closes in Ends Jan 15, 2027 A CNC aluminium 60% kit with a th",
-      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 16, 2026 Group-buy opens The Ko-Onibi 60%",
-      "il January 15, 2027. Estimated shipping: Q2 2027. Full project timeline → Group-Buy Date: December 15th, 2026 - January 15th, 2027 Estimated Sh"
-     ]
-    },
-    {
-     "vendor": "Delta Key Co",
-     "r": "EU",
-     "title": "Ko-Onibi 60% - Extra Parts (Group-Buy)",
-     "url": "https://deltakeyco.com/products/kbd-dealer-10465516978315",
-     "price_raw": "11.00",
-     "published": "2026-12-16",
-     "tags": [
-      "Accessories",
-      "Group Buy",
-      "KBD Dealer Sync",
-      "kbd-sync-85d3645d-125f-4ad1-b12e-6a6084bc1de8",
-      "Live",
-      "New arrival",
-      "Onibi"
-     ],
-     "page_hints": [
-      "quantity for Ko-Onibi 60% - Extra Parts (Group-Buy) Add to cart Group-buy closes in Ends Jan 15, 2027 Group-Buy open Est. shipping: Q2",
-      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 16, 2026 Group-buy opens The Ko-Onibi 60%",
-      "il January 15, 2027. Estimated shipping: Q2 2027. Full project timeline → Group-Buy Date: December 15th, 2026 - January 15th, 2027 Estimated Sh"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Vortex x Hololive Hakos Baelz TKL Keyboard (Group Buy)",
-   "new": true,
-   "published": "2026-12-21",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/2-07.png?v=1797847755&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "Vortex x Hololive Hakos Baelz TKL Keyboard (Group Buy)",
-     "url": "https://prototypist.net/products/vortex-x-hololive-hakos-baelz-tkl-keyboard-group-buy",
-     "price_raw": "109.17",
-     "published": "2026-12-21",
-     "tags": [
-      "Live GB"
-     ],
-     "page_hints": [
-      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 21, 2026, 9:00 am Group Buy end date: Jan",
-      "p Buy end date: Jan 11, 2027, 11:59 pm Expected shipping date to customers, on or before: September 30, 2027 Please read our guidance on Group"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "NEX40 - Extra Parts (Pre-Order)",
-   "new": true,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/nex40-accessories-9617728.jpg?v=1797531639&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Delta Key Co",
-     "r": "EU",
-     "title": "NEX40 - Extra Parts (Pre-Order)",
-     "url": "https://deltakeyco.com/products/nex40-extra-parts",
-     "price_raw": "42.00",
-     "published": "2026-12-18",
-     "tags": [
-      "Pre-Order"
-     ],
-     "page_hints": [
-      "ncrease quantity for NEX40 - Extra Parts (Pre-Order) Add to cart Pre-order closes in Ends Jan 10, 2027 Pre-Order open Est. shipping: Q2",
-      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Orde",
-      "update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Order runs from December 15th, 2026 to January 10th, 2027. Estimated shipping: Q2 2027. Ful"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Preorder] Derivative R1.1 by JJW",
-   "new": true,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Mono_back.avif?v=1797509503&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Pantheon Keys",
-     "r": "SG",
-     "title": "[Preorder] Derivative R1.1 by JJW",
-     "url": "https://pantheonkeys.com/products/preorder-derivative-r1-2027-by-jjw",
-     "price_raw": "8.00",
-     "published": "2026-12-18",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "[Preorder] Cloudline V2.1 by JJW",
-   "new": true,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Back_Golden.avif?v=1797419351&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Pantheon Keys",
-     "r": "SG",
-     "title": "[Preorder] Cloudline V2.1 by JJW",
-     "url": "https://pantheonkeys.com/products/preorder-cloudline-v2-1-by-jjw",
-     "price_raw": "175.00",
-     "published": "2026-12-18",
-     "tags": [
-      "cloudline v2.1"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] GMK Rubrehose R2",
-   "new": true,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0651/6018/4053/files/Rubrehose_R2_Murdered_Out_Glow.jpg?v=1797308730&width=700",
-   "date_hints": [
-    "Sale Starts: December 18, 2026, at 2:00 PM KST (Exact launch times for individual regional vendors will be announced separately by each vendor",
-    "GB Period: December 18, 2026 – January 18, 2027 (May close early if allocated quantities sell out)"
-   ],
-   "vendors": [
-    {
-     "vendor": "Cafege",
-     "r": "AU",
-     "title": "[Group Buy] GMK Rubrehose R2",
-     "url": "https://cafege.com.au/products/group-buy-gmk-rubrehose-r2",
-     "price_raw": "275.00",
-     "published": "2026-12-18",
-     "tags": [],
-     "page_hints": [
-      "ose R2 Add to cart Couldn't load pickup availability Refresh Group Buy Dates Sale Starts: December 18, 2026, at 2:00 PM KST (Exact launch tim",
-      "for individual regional vendors will be announced separately by each vendor.) GB Period: December 18, 2026 – January 18, 2027 (May close ear"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "IC-LOC-Red Permanent Threadlocker",
-   "new": true,
-   "published": "2026-12-17",
-   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/fNyyP1xD2SskyNuK.jpg?v=1797535031&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Apos Audio",
-     "r": "US",
-     "title": "IC-LOC-Red Permanent Threadlocker",
-     "url": "https://apos.audio/products/ic-loc-red-permanent-threadlocker",
-     "price_raw": "6.99",
-     "published": "2026-12-17",
-     "tags": [
-      "#_Active_Product",
-      "Adhesive",
-      "iFixit",
-      "Shopify Collective"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "IC Extractor/Connector Puller",
-   "new": true,
-   "published": "2026-12-17",
-   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/XXIuwJDhQNmTV1ji_cfacc306-c83c-4e68-aef7-9a763642d533.jpg?v=1797534849&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Apos Audio",
-     "r": "US",
-     "title": "IC Extractor/Connector Puller",
-     "url": "https://apos.audio/products/ic-extractor-connector-puller",
-     "price_raw": "4.99",
-     "published": "2026-12-17",
-     "tags": [
-      "#_Active_Product",
-      "Gripping Tools",
-      "iFixit",
-      "Shopify Collective"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group buy] Rin 60 R2 Addons",
-   "new": true,
-   "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0519/1965/0993/files/ScreenShot_2026-11-01_195722_368.png?v=1797395044&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Kibou",
-     "r": "CN",
-     "title": "[Group buy] Rin 60 R2 Addons",
-     "url": "https://kibou.store/products/group-buy-rin-60-r2-addons",
-     "price_raw": "100.00",
-     "published": "2026-12-16",
-     "tags": [
-      "Current Group Buys",
-      "Keyboards"
-     ],
-     "page_hints": [
-      "otswap PCB Add to Cart Add to Cart Add to Cart Sold Out Unavailable Public group buy from Dec 12, 2026 - Jan 2, 2027 Lead Time: 2027 Q1"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "KBS Saber/Morgan Keycaps",
-   "new": true,
-   "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/kbs-sabermorgan-keycaps-8109487.webp?v=1797482352&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Divinikey",
-     "r": "US",
-     "title": "KBS Saber/Morgan Keycaps",
-     "url": "https://divinikey.com/products/kbs-saber-morgan-keycaps",
-     "price_raw": "20.00",
-     "published": "2026-12-16",
-     "tags": [
-      "ABS Keycaps",
-      "Cherry Profile",
-      "Discountable",
-      "Doubleshot ABS Keycaps",
-      "Global-e Preorder",
-      "In-Stock",
-      "Keyboard Science",
-      "Live",
-      "MX Compatible",
-      "New Arrival"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "KBS Space Odyssey Keycaps",
-   "new": true,
-   "published": "2026-12-16",
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/kbs-space-odyssey-keycaps-4121600.webp?v=1797482352&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Divinikey",
-     "r": "US",
-     "title": "KBS Space Odyssey Keycaps",
-     "url": "https://divinikey.com/products/kbs-space-odyssey-keycaps",
-     "price_raw": "10.00",
-     "published": "2026-12-16",
-     "tags": [
-      "ABS Keycaps",
-      "Cherry Profile",
-      "Discountable",
-      "Doubleshot ABS Keycaps",
-      "Global-e Preorder",
-      "In-Stock",
-      "Keyboard Science",
-      "Live",
-      "MX Compatible",
-      "New Arrival"
-     ]
-    }
-   ]
-  },
   {
    "name": "REALFORCE GX1 Plus × Gundam – Hyaku Shiki (Pre-Order)",
    "new": false,
@@ -691,6 +306,233 @@
      "price_raw": "675.00",
      "published": "2026-12-15",
      "tags": []
+    }
+   ]
+  },
+  {
+   "name": "NEX40 - Extra Parts (Pre-Order)",
+   "new": false,
+   "published": "2026-12-18",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/nex40-accessories-9617728.jpg?v=1797531639&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
+     "title": "NEX40 - Extra Parts (Pre-Order)",
+     "url": "https://deltakeyco.com/products/nex40-extra-parts",
+     "price_raw": "42.00",
+     "published": "2026-12-18",
+     "tags": [
+      "Pre-Order"
+     ],
+     "page_hints": [
+      "ncrease quantity for NEX40 - Extra Parts (Pre-Order) Add to cart Pre-order closes in Ends Jan 10, 2027 Pre-Order open Est. shipping: Q2",
+      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Orde",
+      "update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Order runs from December 15th, 2026 to January 10th, 2027. Estimated shipping: Q2 2027. Ful"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Preorder] Derivative R1.1 by JJW",
+   "new": false,
+   "published": "2026-12-18",
+   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Mono_back.avif?v=1797509503&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Pantheon Keys",
+     "r": "SG",
+     "title": "[Preorder] Derivative R1.1 by JJW",
+     "url": "https://pantheonkeys.com/products/preorder-derivative-r1-2027-by-jjw",
+     "price_raw": "8.00",
+     "published": "2026-12-18",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "[Group Buy] GMK Rubrehose R2",
+   "new": false,
+   "published": "2026-12-18",
+   "img": "https://cdn.shopify.com/s/files/1/0651/6018/4053/files/Rubrehose_R2_Murdered_Out_Glow.jpg?v=1797308730&width=700",
+   "date_hints": [
+    "Sale Starts: December 18, 2026, at 2:00 PM KST (Exact launch times for individual regional vendors will be announced separately by each vendor",
+    "GB Period: December 18, 2026 – January 18, 2027 (May close early if allocated quantities sell out)"
+   ],
+   "vendors": [
+    {
+     "vendor": "Cafege",
+     "r": "AU",
+     "title": "[Group Buy] GMK Rubrehose R2",
+     "url": "https://cafege.com.au/products/group-buy-gmk-rubrehose-r2",
+     "price_raw": "275.00",
+     "published": "2026-12-18",
+     "tags": [],
+     "page_hints": [
+      "ose R2 Add to cart Couldn't load pickup availability Refresh Group Buy Dates Sale Starts: December 18, 2026, at 2:00 PM KST (Exact launch tim",
+      "for individual regional vendors will be announced separately by each vendor.) GB Period: December 18, 2026 – January 18, 2027 (May close ear"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IC-LOC-Red Permanent Threadlocker",
+   "new": false,
+   "published": "2026-12-17",
+   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/fNyyP1xD2SskyNuK.jpg?v=1797535031&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Apos Audio",
+     "r": "US",
+     "title": "IC-LOC-Red Permanent Threadlocker",
+     "url": "https://apos.audio/products/ic-loc-red-permanent-threadlocker",
+     "price_raw": "6.99",
+     "published": "2026-12-17",
+     "tags": [
+      "#_Active_Product",
+      "Adhesive",
+      "iFixit",
+      "Shopify Collective"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IC Extractor/Connector Puller",
+   "new": false,
+   "published": "2026-12-17",
+   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/XXIuwJDhQNmTV1ji_cfacc306-c83c-4e68-aef7-9a763642d533.jpg?v=1797534849&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Apos Audio",
+     "r": "US",
+     "title": "IC Extractor/Connector Puller",
+     "url": "https://apos.audio/products/ic-extractor-connector-puller",
+     "price_raw": "4.99",
+     "published": "2026-12-17",
+     "tags": [
+      "#_Active_Product",
+      "Gripping Tools",
+      "iFixit",
+      "Shopify Collective"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ko-Onibi 60% - Extra Parts (Group-Buy)",
+   "new": false,
+   "published": "2026-12-16",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/Tofu40-_C2_01.jpg?v=1797328147&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
+     "title": "Ko-Onibi 60% - Extra Parts (Group-Buy)",
+     "url": "https://deltakeyco.com/products/kbd-dealer-10465516978315",
+     "price_raw": "11.00",
+     "published": "2026-12-16",
+     "tags": [
+      "Accessories",
+      "Group Buy",
+      "KBD Dealer Sync",
+      "kbd-sync-85d3645d-125f-4ad1-b12e-6a6084bc1de8",
+      "Live",
+      "New arrival",
+      "Onibi"
+     ],
+     "page_hints": [
+      "quantity for Ko-Onibi 60% - Extra Parts (Group-Buy) Add to cart Group-buy closes in Ends Jan 15, 2027 Group-Buy open Est. shipping: Q2",
+      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 16, 2026 Group-buy opens The Ko-Onibi 60%",
+      "il January 15, 2027. Estimated shipping: Q2 2027. Full project timeline → Group-Buy Date: December 15th, 2026 - January 15th, 2027 Estimated Sh"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group buy] Rin 60 R2 Addons",
+   "new": false,
+   "published": "2026-12-16",
+   "img": "https://cdn.shopify.com/s/files/1/0519/1965/0993/files/ScreenShot_2026-11-01_195722_368.png?v=1797395044&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Kibou",
+     "r": "CN",
+     "title": "[Group buy] Rin 60 R2 Addons",
+     "url": "https://kibou.store/products/group-buy-rin-60-r2-addons",
+     "price_raw": "100.00",
+     "published": "2026-12-16",
+     "tags": [
+      "Current Group Buys",
+      "Keyboards"
+     ],
+     "page_hints": [
+      "otswap PCB Add to Cart Add to Cart Add to Cart Sold Out Unavailable Public group buy from Dec 12, 2026 - Jan 2, 2027 Lead Time: 2027 Q1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "KBS Saber/Morgan Keycaps",
+   "new": false,
+   "published": "2026-12-16",
+   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/kbs-sabermorgan-keycaps-8109487.webp?v=1797482352&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Divinikey",
+     "r": "US",
+     "title": "KBS Saber/Morgan Keycaps",
+     "url": "https://divinikey.com/products/kbs-saber-morgan-keycaps",
+     "price_raw": "20.00",
+     "published": "2026-12-16",
+     "tags": [
+      "ABS Keycaps",
+      "Cherry Profile",
+      "Discountable",
+      "Doubleshot ABS Keycaps",
+      "Global-e Preorder",
+      "In-Stock",
+      "Keyboard Science",
+      "Live",
+      "MX Compatible",
+      "New Arrival"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "KBS Space Odyssey Keycaps",
+   "new": false,
+   "published": "2026-12-16",
+   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/kbs-space-odyssey-keycaps-4121600.webp?v=1797482352&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Divinikey",
+     "r": "US",
+     "title": "KBS Space Odyssey Keycaps",
+     "url": "https://divinikey.com/products/kbs-space-odyssey-keycaps",
+     "price_raw": "10.00",
+     "published": "2026-12-16",
+     "tags": [
+      "ABS Keycaps",
+      "Cherry Profile",
+      "Discountable",
+      "Doubleshot ABS Keycaps",
+      "Global-e Preorder",
+      "In-Stock",
+      "Keyboard Science",
+      "Live",
+      "MX Compatible",
+      "New Arrival"
+     ]
     }
    ]
   },
@@ -1347,24 +1189,10 @@
   {
    "vendor": "Delta Key Co",
    "r": "EU",
-   "title": "NEX40 Keyboard Kit (Pre-Order)",
-   "url": "https://deltakeyco.com/products/nex40",
-   "published": "2026-12-18",
-   "new": true,
-   "tags": [
-    "Keyboard Kit",
-    "Pre-Order"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/nex40-keyboard-8115811.jpg?v=1797531694&width=700",
-   "item_id": "rien-nex40"
-  },
-  {
-   "vendor": "Delta Key Co",
-   "r": "EU",
    "title": "Onibi Deskmat (Group-Buy)",
    "url": "https://deltakeyco.com/products/onibi-deskmat",
    "published": "2026-12-16",
-   "new": true,
+   "new": false,
    "tags": [
     "Accessories",
     "Deskmat",
@@ -1440,7 +1268,7 @@
    "title": "[Group Buy] Rien NEX40 Add-ons",
    "url": "https://geon.works/products/rien-nex40-add-ons",
    "published": "2026-12-16",
-   "new": true,
+   "new": false,
    "tags": [
     "GB"
    ],
@@ -1453,7 +1281,7 @@
    "title": "[Group Buy] Rien NEX40 Barebone Kit",
    "url": "https://geon.works/products/group-buy-rien-nex40-barebone-kit",
    "published": "2026-12-16",
-   "new": true,
+   "new": false,
    "tags": [
     "GB"
    ],
@@ -1466,7 +1294,7 @@
    "title": "KBDfans Ko-Onibi 60% Keyboard kit",
    "url": "https://divinikey.com/products/ko-onibi",
    "published": "2026-12-17",
-   "new": true,
+   "new": false,
    "tags": [
     "60% Layout",
     "Discount Excluded",
@@ -1582,7 +1410,7 @@
    "title": "Onibi Deskmat",
    "url": "https://thoccexchange.com/products/kbd-dealer-7916582469771",
    "published": "2026-12-19",
-   "new": true,
+   "new": false,
    "tags": [
     "Accessories",
     "Deskmat",
@@ -1706,118 +1534,52 @@
  "img_fill": [],
  "recent_other": [
   {
-   "vendor": "KBDfans",
-   "title": "Hollow Space station 75% Metrl keycaps set",
-   "url": "https://kbdfans.com/products/hollow-space-station-75-metrl-keycaps-set",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Keybay",
-   "title": "[In Stock] Ghost in the shell Artisan",
-   "url": "https://keybay.tech/products/in-stock-ghost-in-the-shell-ghost-artisan",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Keybay",
-   "title": "[In stock] KeyTok Nova Sakura Magnetic HE Switches",
-   "url": "https://keybay.tech/products/in-stock-keytok-nova-sakura-magnetic-he-switches",
-   "published": "2026-12-18"
-  },
-  {
    "vendor": "Swagkeys",
    "title": "HMX Azalea",
    "url": "https://swagkeys.com/products/hmx-meringue-사본",
    "published": "2026-12-21"
   },
   {
-   "vendor": "Swagkeys",
-   "title": "Keygeek TT Blue",
-   "url": "https://swagkeys.com/products/keygeek-tt-blue",
-   "published": "2026-12-17"
+   "vendor": "ONEofZero",
+   "title": "Silicore - Iodine - Large Cloth Deskpad",
+   "url": "https://oneofzero.net/products/silicore-iodine-large-cloth-deskpad",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Swagkeys",
-   "title": "Aautopsy Deskmat",
-   "url": "https://swagkeys.com/products/in-stock-aautopsy-deskmat",
-   "published": "2026-12-17"
+   "vendor": "ONEofZero",
+   "title": "Northline - Large Cloth Deskpad",
+   "url": "https://oneofzero.net/products/northline-large-cloth-deskpad",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Swagkeys",
-   "title": "Doodlecaps Injeolmi",
-   "url": "https://swagkeys.com/products/doodlecaps-injeolmi",
-   "published": "2026-12-17"
+   "vendor": "ONEofZero",
+   "title": "Silicore - Aquifer - Large Cloth Deskpad",
+   "url": "https://oneofzero.net/products/silicore-aquifer-large-cloth-deskpad",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Pantheon Keys",
-   "title": "XVX Horizon Highland PBT Keycap Set",
-   "url": "https://pantheonkeys.com/products/xvx-horizon-highland-pbt-keycap-set",
-   "published": "2026-12-17"
+   "vendor": "ONEofZero",
+   "title": "Si75-HE - Hall-Effect Keyboard - Iodine",
+   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-iodine",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Divinikey",
-   "title": "Pls do not delete it ! （new）",
-   "url": "https://divinikey.com/products/kbd-dealer-6634529521803",
-   "published": "2026-12-17"
+   "vendor": "ONEofZero",
+   "title": "Si75-HE - Hall-Effect Keyboard - Aquifer",
+   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-aquifer",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Toronto Keyboard Man",
-   "title": "Pulsar Feinmann F01 Gaming Mouse – Alpine White",
-   "url": "https://torontokeyboardman.ca/products/pulsar-feinmann-f01-gaming-mouse-alpine-white",
-   "published": "2026-12-19"
+   "vendor": "ONEofZero",
+   "title": "Si75-HE - Hall-Effect Keyboard - Lunar",
+   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-lunar",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Toronto Keyboard Man",
-   "title": "Lofree Prism Palm Rest for Hyzen67",
-   "url": "https://torontokeyboardman.ca/products/lofree-prism-palm-rest-for-hyzen67",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "ATK VELOTA FUZZY60 V2 HE Magnetic Keyboard",
-   "url": "https://torontokeyboardman.ca/products/atk-velota-fuzzy60-v2-he-magnetic-keyboard",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "XVX Eternity Ceramic Keycaps",
-   "url": "https://torontokeyboardman.ca/products/xvx-eternity-ceramic-keycaps",
-   "published": "2026-12-16"
-  },
-  {
-   "vendor": "3dKeycap",
-   "title": "DES Keycap Set for Dygma Defy",
-   "url": "https://3dkeycap.com/products/des-keycap-set-for-dygma-defy",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Topre Realforce GX1 Plus Gundam 8K TKL RGB Keyboard",
-   "url": "https://mechanicalkeyboards.com/products/topre-realforce-gx1-plus-gundam-8k-tkl-rgb-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Kill Team Armageddon",
-   "url": "https://mechanicalkeyboards.com/products/kill-team-armageddon",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Tinker Llama Keyboard Bundle",
-   "url": "https://mechanicalkeyboards.com/products/tinker-llama-keycap-bundle",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Womier K75 TMR 75% Wireless Magnetic Keyboard",
-   "url": "https://mechanicalkeyboards.com/products/womier-k75-tmr-75-wireless-magnetic-keyboard",
-   "published": "2026-12-16"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Magic the Gathering TRK Star Trek Play Booster",
-   "url": "https://mechanicalkeyboards.com/products/magic-the-gathering-trk-star-trek-play-booster",
-   "published": "2026-12-16"
+   "vendor": "ONEofZero",
+   "title": "Si75-HE - Hall-Effect Keyboard - Northline",
+   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-northline",
+   "published": "2026-12-21"
   },
   {
    "vendor": "Lume Keebs",
@@ -1826,124 +1588,52 @@
    "published": "2026-12-20"
   },
   {
-   "vendor": "Lume Keebs",
-   "title": "Keygeek Y2X Linear Switches (10PCS)",
-   "url": "https://lumekeebs.com/products/keygeek-y2x-linear-switches-10pcs",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Lume Keebs",
-   "title": "Neo Cloud Silent Tactile Switches (10PCS)",
-   "url": "https://lumekeebs.com/products/neo-cloud-silent-tactile-switches",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Lume Keebs",
-   "title": "Owlab London Fog V2 Linear Switches (10PCS)",
-   "url": "https://lumekeebs.com/products/owlab-london-fog-v2-linear-switches-10pcs",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "SMSL PL200 MkII All-in-One CD Player/ DAC/ Amp (Apos Certified)",
-   "url": "https://apos.audio/products/apos-certified-smsl-pl200-mkii-all-in-one-cd-player-dac-amp",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "Gustard U18II USB Digital Audio Interface (Apos Certified)",
-   "url": "https://apos.audio/products/apos-certified-gustard-u18ii-usb-digital-audio-interface",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "iFixit Mandible 3-Piece Pliers Set",
-   "url": "https://apos.audio/products/ifixit-mandible-3-piece-pliers-set",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "iFixit Soldering Tip Cleaner",
-   "url": "https://apos.audio/products/ifixit-soldering-tip-cleaner",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "iFixit Mandible Wire Strippers",
-   "url": "https://apos.audio/products/ifixit-mandible-wire-strippers",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "iFixit Desoldering Wick",
-   "url": "https://apos.audio/products/ifixit-desoldering-wick",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "Steam Deck Toolkit",
-   "url": "https://apos.audio/products/steam-deck-toolkit",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "iFixit Mandible Flush Cutters",
-   "url": "https://apos.audio/products/ifixit-mandible-flush-cutters",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "Silicone Work Mat",
-   "url": "https://apos.audio/products/silicone-work-mat",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "FixHub Soldering Iron Cone Tip",
-   "url": "https://apos.audio/products/fixhub-soldering-iron-cone-tip",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "Nintendo Switch Toolkit",
-   "url": "https://apos.audio/products/nintendo-switch-toolkit",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "FixHub Soldering Toolkit",
-   "url": "https://apos.audio/products/fixhub-soldering-toolkit",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "iFixit Mandible Needle Nose Pliers",
-   "url": "https://apos.audio/products/ifixit-mandible-needle-nose-pliers",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "FixHub Soldering Iron Knife 1.4 Tip",
-   "url": "https://apos.audio/products/fixhub-soldering-iron-knife-1-4-tip",
-   "published": "2026-12-17"
-  },
-  {
-   "vendor": "Apos Audio",
-   "title": "No-Clean Flux",
-   "url": "https://apos.audio/products/no-clean-flux",
-   "published": "2026-12-17"
+   "vendor": "Thocc Exchange",
+   "title": "Astro Domes by BlindAssassin (36 Pack)",
+   "url": "https://thoccexchange.com/products/astro-domes-by-blindassassin-36-pack",
+   "published": "2026-12-21"
   },
   {
    "vendor": "Thocc Exchange",
-   "title": "Ceremony Caviar Keycap Set",
-   "url": "https://thoccexchange.com/products/ceremony-caviar-keycap-set",
-   "published": "2026-12-17"
+   "title": "HMX Teddy Tactile (10 pack)",
+   "url": "https://thoccexchange.com/products/hmx-teddy-tactile-10-pack",
+   "published": "2026-12-21"
   },
   {
-   "vendor": "Thocc Exchange",
-   "title": "HHKB 30th Anniversary Artisan Keycaps",
-   "url": "https://thoccexchange.com/products/hhkb-30th-anniversary-artisan-keycaps",
-   "published": "2026-12-17"
+   "vendor": "OZO Keyboards",
+   "title": "EVO75s Tri-Mode Mechanical Keyboard",
+   "url": "https://ozokeyboards.com/products/ticktype-evo75s-tri-mode-mechanical-keyboard",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "NJ98 V2 Mechanical Keyboard",
+   "url": "https://ozokeyboards.com/products/keydous-nj98-mechanical-keyboard",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "NJ81-CP V3 HE Hall Effect Keyboard",
+   "url": "https://ozokeyboards.com/products/keydous-nj81-cp-v3-he-hall-effect-keyboard",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "NJ98 Mechanical Keyboard - Barebone Kit",
+   "url": "https://ozokeyboards.com/products/keydous-nj98-mechanical-keyboard-barebone-kit",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "NJ80 Pro Mechanical Keyboard",
+   "url": "https://ozokeyboards.com/products/keydous-nj80-pro-mechanical-keyboard",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "NJ98-CP V4 HE Gaming Keyboard",
+   "url": "https://ozokeyboards.com/products/keydous-nj98-cp-v4-he-gaming-keyboard",
+   "published": "2026-12-21"
   },
   {
    "vendor": "OZO Keyboards",
@@ -1970,154 +1660,10 @@
    "published": "2026-12-20"
   },
   {
-   "vendor": "OZO Keyboards",
-   "title": "NJ80 V3 Tri-Mode Mechanical Keyboard - Barebone Kit",
-   "url": "https://ozokeyboards.com/products/keydous-nj80-v3-tri-mode-mechanical-keyboard-barebone-kit",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ81 MAX Tri-Mode Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj81-max-tri-mode-mechanical-keyboard",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ81 MAX-CP TMR Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj81-max-cp-tmr-keyboard",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Hi98C Pro 98% Wireless Mechanical Keyboard (Prebuilt / Barebone Kit)",
-   "url": "https://ozokeyboards.com/products/leobog-hi98c-pro-98-wireless-mechanical-keyboard-prebuilt-barebone-kit",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ68 Pro-CP HE Gaming Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj68-pro-cp-he-gaming-keyboard",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ80-CP V3 HE Gaming Keyboard - Barebone Kit",
-   "url": "https://ozokeyboards.com/products/keydous-nj80-cp-v3-he-gaming-keyboard-barebone-kit",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Starfire Gradient PC ANSI Keycap Set",
-   "url": "https://ozokeyboards.com/products/mintcaps-starfire-gradient-pc-ansi-keycap-set",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Cloud Translucent PC ANSI Keycap Set",
-   "url": "https://ozokeyboards.com/products/mintcaps-cloud-translucent-pc-ansi-keycap-set",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ98-CP V4S TMR Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj98-cp-v4s-tmr-keyboard",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ68 Pro Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj68-pro-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ87 Pro Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj87-pro-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "EPOMAKER F99 MECHANICAL KEYBOARD",
-   "url": "https://www.eloquentclicks.com/products/epomaker-f99-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "EPOMAKER F75 MECHANICAL KEYBOARD",
-   "url": "https://www.eloquentclicks.com/products/epomaker-f75-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "EPOMAKER TH108 PRO MECHANICAL KEYBOARD",
-   "url": "https://www.eloquentclicks.com/products/epomaker-th108-pro-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "QWERTYKEYS QK80 MK2 MECHANICAL KEYBOARD",
-   "url": "https://www.eloquentclicks.com/products/qwertykeys-qk80-mk2-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "QWERTYKEYS NEO98 MECHANICAL KEYBOARD",
-   "url": "https://www.eloquentclicks.com/products/qwertykeys-neo98-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "QWERTYKEYS NEO75 MECHANICAL KEYBOARD",
-   "url": "https://www.eloquentclicks.com/products/qwertykeys-neo75-mechanical-keyboard",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Eloquent Clicks",
-   "title": "LOFREE HYZEN PRISM WRIST REST",
-   "url": "https://www.eloquentclicks.com/products/lofree-hyzen-prism-wrist-rest",
-   "published": "2026-12-16"
-  },
-  {
-   "vendor": "MonacoKeys",
-   "title": "TTC Poseidon HE Linear Magnetic Hall Effect Switches (10 Stück)",
-   "url": "https://monacokeys.de/products/ttc-poseidon-he",
-   "published": "2026-12-16"
-  },
-  {
-   "vendor": "MonacoKeys",
-   "title": "HMX Rosa Centifolia Linear Switches (10 Stück)",
-   "url": "https://monacokeys.de/products/hmx-rosa-centifolia",
-   "published": "2026-12-16"
-  },
-  {
-   "vendor": "Geekboards",
-   "title": "Akko YU01 QMK/VIA White Jade ANSI",
-   "url": "https://geekboards.de/products/akko-yu01-qmk-via-white-jade-ansi",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "Geekboards",
-   "title": "O-Rings Noise Dampeners Geekboards 3mm – Purple",
-   "url": "https://geekboards.de/products/o-rings-noise-dampeners-geekboards-3mm-purple",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "Ktechs",
-   "title": "MOA Butterfly Dreams",
-   "url": "https://ktechs.store/products/moa-butterfly-dreams",
-   "published": "2026-12-19"
-  },
-  {
-   "vendor": "Talpkeyboard",
-   "title": "Kailh Star Magnetic Mini ロープロファイル 磁気キースイッチ（30g/5個）",
-   "url": "https://shop.talpkeyboard.com/products/kailh-starmagneticmini-30g",
-   "published": "2026-12-18"
-  },
-  {
-   "vendor": "Jackylab",
-   "title": "RHINO60 TEST",
-   "url": "https://jackylab.com/products/rhino60-test",
-   "published": "2026-12-16"
+   "vendor": "RGBKeys",
+   "title": "Gateron Baby Kangaroo Switches - Tactile - 30 stuks",
+   "url": "https://rgbkeys.com/products/gateron-baby-kangaroo-switches-tactile-pre-lubed-30pcs",
+   "published": "2026-12-21"
   },
   {
    "vendor": "Mechstock",
@@ -2132,48 +1678,7 @@
    "published": "2026-12-21"
   }
  ],
- "gone": [
-  {
-   "id": "redacted-deskpad",
-   "vendor": "Omnitype",
-   "handle": "redacted-deskpad"
-  },
-  {
-   "id": "cat-60",
-   "vendor": "Geon Works",
-   "handle": "group-buy-cat-60-barebone-kit-single-cat"
-  },
-  {
-   "id": "gmk-gorp-r2",
-   "vendor": "Geon Works",
-   "handle": "group-buy-gmk-cyl-gorp-r2"
-  },
-  {
-   "id": "gmk-pilot",
-   "vendor": "Geon Works",
-   "handle": "group-buy-gmk-cyl-pilot"
-  },
-  {
-   "id": "dcs-nights",
-   "vendor": "Geon Works",
-   "handle": "group-buy-dcs-nights"
-  },
-  {
-   "id": "gmk-ghostship",
-   "vendor": "Geon Works",
-   "handle": "group-buy-gmk-cyl-ghostship"
-  },
-  {
-   "id": "seal80-night",
-   "vendor": "Geon Works",
-   "handle": "group-buy-sensy-seal80-dcs-night-special-edition-barebone-kit"
-  },
-  {
-   "id": "gmk-cyl-3077",
-   "vendor": "Geon Works",
-   "handle": "group-buy-gmk-cyl-3077"
-  }
- ],
+ "gone": [],
  "no_end_dates": [
   {
    "id": "gmk-varenye",
