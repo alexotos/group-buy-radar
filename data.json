@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "checked": "Scan of 119 of 160 shops (41 not Shopify); added Ko-Onibi 60%, added vendors to Rien NEX40 and Rin60 R2, removed a deskpad and a Geon listing that left feeds, and filled closed group-buy end dates. Added KBDfans to Ko-Onibi 60%.",
+ "updated": "2026-12-21",
+ "checked": "Scan of 119 of 160 shops (41 not Shopify); added 4 items, added Delta Key Co to Ko-Onibi 60% and Rien NEX40, and removed Geon Works listings that left the feed.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -72,11 +72,6 @@
      "n": "Keycapsule",
      "r": "EU",
      "u": "https://keycapsule.shop/products/clavier-cat60"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-cat-60-barebone-kit-single-cat"
     },
     {
      "n": "Divinikey",
@@ -153,11 +148,6 @@
      "end": "2026-12-14"
     },
     {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-gorp-r2"
-    },
-    {
      "n": "Deskhero",
      "r": "CA",
      "u": "https://deskhero.ca/products/gmk-cyl-gorp",
@@ -209,11 +199,6 @@
      "n": "Minokeys",
      "r": "CA",
      "u": "https://minokeys.com/products/gmk-cyl-pilot"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-pilot"
     },
     {
      "n": "Aiglatson Studio",
@@ -412,11 +397,6 @@
      "n": "Ktechs",
      "r": "SG",
      "u": "https://ktechs.store/products/dcs-nights"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-dcs-nights"
     }
    ],
    "designer": "Kaptain Mike",
@@ -774,11 +754,6 @@
      "end": "2026-12-20"
     },
     {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-ghostship"
-    },
-    {
      "n": "KeebzNCables",
      "r": "AU",
      "u": "https://www.keebzncables.com/products/gmk-cyl-ghostship",
@@ -1056,22 +1031,6 @@
    "img": "https://kbdfans.com/cdn/shop/files/base_a1d0a950-dd01-4416-8fe0-82dc197a4fd0.jpg?v=1788159992&width=700"
   },
   {
-   "id": "redacted-deskpad",
-   "name": "Redacted Deskpad",
-   "type": "accessory",
-   "kind": "ic",
-   "price": "$25",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "Omnitype",
-     "r": "US",
-     "u": "https://omnitype.com/products/redacted-deskpad"
-    }
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/Redaction-Deskpad-Mockup.png?v=1790962915&width=700"
-  },
-  {
    "id": "chamber-tkl",
    "name": "Chamber TKL",
    "type": "keyboard",
@@ -1168,11 +1127,6 @@
      "n": "Ktechs",
      "r": "SG",
      "u": "https://ktechs.store/products/seal80-night-edition"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-sensy-seal80-dcs-night-special-edition-barebone-kit"
     }
    ],
    "added": "2026-12-04",
@@ -1213,11 +1167,6 @@
      "n": "Prototypist",
      "r": "UK",
      "u": "https://prototypist.net/products/gmk-cyl-3077-keycap-set-group-buy"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-3077"
     },
     {
      "n": "Aiglatson Studio",
@@ -3058,6 +3007,12 @@
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/rien-nex40-keyboard-kit"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/nex40",
+     "end": "2027-01-10"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/FtZLGORnNjanlCxEEu1N7H8WZ8Q9.jpg-large5000.webp?v=1797059614&width=700",
@@ -3256,9 +3211,104 @@
      "u": "https://keybay.tech/products/gb-ko-onibi-60",
      "end": "2027-01-15",
      "p": "C$255.00"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/ko-onibi",
+     "end": "2027-01-15"
     }
    ],
    "ships": "Q2 2027"
+  },
+  {
+   "id": "gmk-rubrehose-murdered-out",
+   "name": "GMK CYL Rubrehose R2 Murdered Out",
+   "type": "keycaps",
+   "kind": "gb",
+   "start": "2026-12-18",
+   "end": "2027-01-18",
+   "price": "£41.67",
+   "note": "Prototypist group buy Dec 18 – Jan 18; Oblotzky also takes pre-orders.",
+   "added": "2026-12-21",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-rubrehose-r2-murdered-out-keycap-set-group-buy",
+     "end": "2027-01-18",
+     "p": "£41.67"
+    },
+    {
+     "n": "Oblotzky Industries",
+     "r": "EU",
+     "u": "https://oblotzky.industries/products/gmk-cyl-rubrehose-r2-murdered-out",
+     "p": "€49.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/rubrehose-r2-murdered-out-07.jpg?v=1797420917&width=700",
+   "ships": "Sep 2027"
+  },
+  {
+   "id": "vortex-hakos-tkl",
+   "name": "Vortex x Hololive Hakos Baelz TKL Keyboard",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-21",
+   "end": "2027-01-11",
+   "price": "£109.17",
+   "note": "Prototypist group buy Dec 21 – Jan 11.",
+   "added": "2026-12-21",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/vortex-x-hololive-hakos-baelz-tkl-keyboard-group-buy",
+     "end": "2027-01-11",
+     "p": "£109.17"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/2-07.png?v=1797847755&width=700",
+   "ships": "Sep 2027"
+  },
+  {
+   "id": "mnhttn-kit",
+   "name": "mnhTTn Keyboard Kit",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-21",
+   "end": "2027-02-08",
+   "note": "Prototypist group buy Dec 21 – Feb 8.",
+   "added": "2026-12-21",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/mnhttn-keyboard-kit-group-buy",
+     "end": "2027-02-08"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/mnhttn-beauty.png?v=1797590318&width=700",
+   "ships": "Sep 2027"
+  },
+  {
+   "id": "jjw-cloudline-v2",
+   "name": "JJW Cloudline V2.1",
+   "type": "keyboard",
+   "kind": "preorder",
+   "start": "2026-12-18",
+   "price": "S$175.00",
+   "note": "Pre-order at Pantheon Keys; no dates on the page.",
+   "added": "2026-12-21",
+   "vendors": [
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/preorder-cloudline-v2-1-by-jjw",
+     "p": "S$175.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Back_Golden.avif?v=1797419351&width=700"
   }
  ]
 }
