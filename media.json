@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "channel": "UCxOdCYPuEPY996im9u_tFBQ",
  "links": {
   "pandora-60": [
@@ -254,6 +254,15 @@
     "u": "https://www.youtube.com/watch?v=cYsHWN8CTr8",
     "title": "🔴 Mode Prologue Part 2 — w/ Granite Switches",
     "date": "2026-10-14",
+    "auto": true
+   }
+  ],
+  "rien-nex40": [
+   {
+    "t": "stream",
+    "u": "https://www.youtube.com/watch?v=42144a4ecMg",
+    "title": "🔴 Building a NEX40 - STOKED.",
+    "date": "2026-12-23",
     "auto": true
    }
   ]
