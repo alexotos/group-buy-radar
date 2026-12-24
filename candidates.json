@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T12:42:06+00:00",
- "since": "2026-12-20",
+ "generated": "2026-12-24T17:54:58+00:00",
+ "since": "2026-12-23",
  "keyword_since": "2026-12-10",
  "vendors_total": 160,
  "vendors_ok": 119,
@@ -68,7 +68,7 @@
   {
    "n": "Thockpop",
    "d": "thockpop.com",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTP 502"
   },
   {
    "n": "Teal Technik",
@@ -183,7 +183,7 @@
   {
    "n": "BerserKeys",
    "d": "berserkeys.com.au",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTP 502"
   },
   {
    "n": "All Caps",
@@ -400,33 +400,6 @@
    ]
   },
   {
-   "name": "HMX Signal Yellow Linear Switches",
-   "new": true,
-   "published": "2026-12-22",
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/hmx-signal-yellow-linear-switches-5647059.webp?v=1798002548&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Divinikey",
-     "r": "US",
-     "title": "HMX Signal Yellow Linear Switches",
-     "url": "https://divinikey.com/products/hmx-signal-yellow-linear-switches",
-     "price_raw": "7.20",
-     "published": "2026-12-22",
-     "tags": [
-      "Discountable",
-      "Global-e Preorder",
-      "HMX",
-      "In-Stock",
-      "Linear Switch",
-      "Live",
-      "MX Switch",
-      "New Arrival"
-     ]
-    }
-   ]
-  },
-  {
    "name": "[Group Buy] MERISI Longhi Add-ons",
    "new": false,
    "published": "2026-12-15",
@@ -484,6 +457,33 @@
       "option-set-1896551-checkbox-2",
       "preorder",
       "sortie-2026-12-22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HMX Signal Yellow Linear Switches",
+   "new": false,
+   "published": "2026-12-22",
+   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/hmx-signal-yellow-linear-switches-5647059.webp?v=1798002548&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Divinikey",
+     "r": "US",
+     "title": "HMX Signal Yellow Linear Switches",
+     "url": "https://divinikey.com/products/hmx-signal-yellow-linear-switches",
+     "price_raw": "7.20",
+     "published": "2026-12-22",
+     "tags": [
+      "Discountable",
+      "Global-e Preorder",
+      "HMX",
+      "In-Stock",
+      "Linear Switch",
+      "Live",
+      "MX Switch",
+      "New Arrival"
      ]
     }
    ]
@@ -1298,37 +1298,6 @@
    "item_id": "swg-classic-red"
   },
   {
-   "vendor": "Switchkeys",
-   "r": "AU",
-   "title": "GMK CYL Arcade",
-   "url": "https://www.switchkeys.com.au/products/gmk-cyl-arcade",
-   "published": "2026-12-21",
-   "new": true,
-   "tags": [
-    "ABS",
-    "Arcade",
-    "Cherry Profile",
-    "Doubleshot",
-    "GMK",
-    "Keycaps"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/60_Arcade.jpg?v=1785800318&width=700",
-   "item_id": "gmk-cyl-arcade"
-  },
-  {
-   "vendor": "KeebzNCables",
-   "r": "AU",
-   "title": "[Pre-order] Vortex x Hololive - Hakos Baelz TKL + Numpad Keyboard",
-   "url": "https://www.keebzncables.com/products/vortex-x-hololive-hakos-baelz-tkl-numpad-keyboard",
-   "published": "2026-11-26",
-   "new": false,
-   "tags": [
-    "new"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0602/3639/8777/files/02-3072x3072.png?v=1795696870&width=700",
-   "item_id": "vortex-hakos-tkl"
-  },
-  {
    "vendor": "KeebzNCables",
    "r": "AU",
    "title": "[Pre-Order] GMK CYL Burgundy Keycaps R6",
@@ -1463,7 +1432,7 @@
    "title": "Pandora60",
    "url": "https://ktechs.store/products/pandora60",
    "published": "2026-12-20",
-   "new": true,
+   "new": false,
    "tags": [
     "60%",
     "group buy"
@@ -1508,12 +1477,6 @@
    "published": "2026-12-24"
   },
   {
-   "vendor": "Swagkeys",
-   "title": "HMX Azalea",
-   "url": "https://swagkeys.com/products/hmx-meringue-사본",
-   "published": "2026-12-21"
-  },
-  {
    "vendor": "Geon Works",
    "title": "GMK CYL PRUSSIAN ALERT",
    "url": "https://geon.works/products/gmk-cyl-prussian-alert",
@@ -1524,216 +1487,6 @@
    "title": "GMK CYL Ishtar R2",
    "url": "https://geon.works/products/gmk-cyl-ishtar-r2",
    "published": "2026-12-24"
-  },
-  {
-   "vendor": "iLumKB",
-   "title": "[In Stock] HMX x XLLAB Glace Silver Silent Linear Switches",
-   "url": "https://ilumkb.com/products/in-stock-hmx-glace-silver-silent-linear-switches",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "iLumKB",
-   "title": "[In Stock] HMX Azalea Linear Switches",
-   "url": "https://ilumkb.com/products/in-stock-hmx-azalea-linear-switches",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "iLumKB",
-   "title": "[In Stock] KEYGEEK x XLLAB Briny Linear Switches",
-   "url": "https://ilumkb.com/products/in-stock-hmx-x-xllab-briny-linear-switches",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "iLumKB",
-   "title": "[In Stock] HMX x XLLAB Lucid-B Linear Switches",
-   "url": "https://ilumkb.com/products/in-stock-hmx-lucid-b-linear-switches",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "iLumKB",
-   "title": "[In Stock] HMX Sprite V3 Linear Switches",
-   "url": "https://ilumkb.com/products/in-stock-hmx-sprite-v3-linear-switches",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Unikeys",
-   "title": "KBS Carbon Trace PBT Keycap Set",
-   "url": "https://unikeyboards.com/products/kbs-carbon-trace-pbt-keycap-set",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Unikeys",
-   "title": "Keygeek Taro Cheese Linear Switch Factory Lubed (10PCS)",
-   "url": "https://unikeyboards.com/products/keygeek-taro-cheese-linear-switch-factory-lubed-10pcs",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Unikeys",
-   "title": "HMX Xmas Linear Switch Factory Lubed (35PCS)",
-   "url": "https://unikeyboards.com/products/hmx-xmas-linear-switch-factory-lubed-35pcs",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "Unikeys",
-   "title": "BSUN Bunny Tactile Switch Factory Lubed (10PCS)",
-   "url": "https://unikeyboards.com/products/bsun-bunny-tactile-switch-factory-lubed-10pcs",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "Minokeys",
-   "title": "Geon Cleaning Waffle Towel",
-   "url": "https://minokeys.com/products/geon-cleaning-waffle-towel",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Vintkeys",
-   "title": "Tai-Hao Alps Model M RGB Keycap Set",
-   "url": "https://vintkeys.ca/products/tai-hao-alps-model-m-rgb-keycap-set",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "ONEofZero",
-   "title": "Silicore - Iodine - Large Cloth Deskpad",
-   "url": "https://oneofzero.net/products/silicore-iodine-large-cloth-deskpad",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "ONEofZero",
-   "title": "Silicore - Aquifer - Large Cloth Deskpad",
-   "url": "https://oneofzero.net/products/silicore-aquifer-large-cloth-deskpad",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "ONEofZero",
-   "title": "Si75-HE - Hall-Effect Keyboard - Iodine",
-   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-iodine",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "ONEofZero",
-   "title": "Si75-HE - Hall-Effect Keyboard - Aquifer",
-   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-aquifer",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "ONEofZero",
-   "title": "Si75-HE - Hall-Effect Keyboard - Lunar",
-   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-lunar",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "ONEofZero",
-   "title": "Si75-HE - Hall-Effect Keyboard - Northline",
-   "url": "https://oneofzero.net/products/si75-he-hall-effect-keyboard-northline",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "Pulsar × Noctua Feinmann F01 Gaming Mouse",
-   "url": "https://torontokeyboardman.ca/products/pulsar-noctua-feinmann-f01-gaming-mouse",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "KeyTok Godzilla Artisan Keycap",
-   "url": "https://torontokeyboardman.ca/products/keytok-mecha-godzilla-artisan-keycap",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "KeyTok × Ghost in the Shell Artisan Keycap",
-   "url": "https://torontokeyboardman.ca/products/keytok-ghost-in-the-shell-ghost-keycap-set",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Qwertykeys QK60 HE 8K Wired Prebuilt Magnetic Keyboard",
-   "url": "https://mechanicalkeyboards.com/products/qwertykeys-qk60-he-8k-wired-prebuilt-magnetic-keyboard",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Lume Keebs",
-   "title": "HMX Lucid-B Linear Switches (10PCS)",
-   "url": "https://lumekeebs.com/products/hmx-lucid-b-linear-switches-10pcs",
-   "published": "2026-12-20"
-  },
-  {
-   "vendor": "Thocc Exchange",
-   "title": "Astro Domes by BlindAssassin (36 Pack)",
-   "url": "https://thoccexchange.com/products/astro-domes-by-blindassassin-36-pack",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "Thocc Exchange",
-   "title": "HMX Teddy Tactile (10 pack)",
-   "url": "https://thoccexchange.com/products/hmx-teddy-tactile-10-pack",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Wavy Chips Wireless Mouse",
-   "url": "https://ozokeyboards.com/products/lofree-wavy-chips-wireless-mouse",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "EVO75s Tri-Mode Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/ticktype-evo75s-tri-mode-mechanical-keyboard",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ98 V2 Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj98-mechanical-keyboard",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ81-CP V3 HE Hall Effect Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj81-cp-v3-he-hall-effect-keyboard",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ98 Mechanical Keyboard - Barebone Kit",
-   "url": "https://ozokeyboards.com/products/keydous-nj98-mechanical-keyboard-barebone-kit",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ80 Pro Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj80-pro-mechanical-keyboard",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NJ98-CP V4 HE Gaming Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-nj98-cp-v4-he-gaming-keyboard",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "AJ68 Tri-Mode Low-Profile Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/keydous-aj68-tri-mode-wireless-low-profile-mechanical-keyboard-gasket-silent-office-mac-portable",
-   "published": "2026-12-20"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Blank R4 PBT Keycaps",
-   "url": "https://ozokeyboards.com/products/ozo-keyboards-blank-r4-pbt-keycaps",
-   "published": "2026-12-20"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Hi75 Aluminium Mechanical Keyboard Barebone Kit - Various Colours",
-   "url": "https://ozokeyboards.com/products/leobog-hi75-aluminium-mechanical-keyboard-barebone-kit-various-colours",
-   "published": "2026-12-20"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "QBZ 65 & 75 Aluminium Wired Magnetic Switch Keyboard",
-   "url": "https://ozokeyboards.com/products/ipi-qbz-65-75-aluminium-wired-magnetic-switch-keyboard",
-   "published": "2026-12-20"
   },
   {
    "vendor": "RGBKeys",
@@ -1748,52 +1501,16 @@
    "published": "2026-12-23"
   },
   {
-   "vendor": "RGBKeys",
-   "title": "Gateron Milky Pink Pro Mechanische Switches - Silent Linear - 30 Stuks",
-   "url": "https://rgbkeys.com/products/gateron-milky-pink-pro-mechanische-switches-silent-linear-30-stuks",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "RGBKeys",
-   "title": "Gateron Mint Smoothie Mechanische Switches - Silent Linear - 30 Stuks",
-   "url": "https://rgbkeys.com/products/gateron-mint-smoothie-mechanische-switches-silent-linear-30-stuks",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "RGBKeys",
-   "title": "Gateron G Pro 3.0 Red Switches - Linear - 30 stuks",
-   "url": "https://rgbkeys.com/products/gateron-g-pro-3-0-red-switches",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "RGBKeys",
-   "title": "Gateron Baby Kangaroo V2 Switches - Tactile - 30 stuks",
-   "url": "https://rgbkeys.com/products/gateron-baby-kangaroo-switches-tactile-pre-lubed-30pcs",
-   "published": "2026-12-21"
-  },
-  {
-   "vendor": "MonacoKeys",
-   "title": "GEON Fly Daughter Board",
-   "url": "https://monacokeys.de/products/geon-fly-daughter-board",
-   "published": "2026-12-22"
-  },
-  {
    "vendor": "Chosfox",
    "title": "CFX batch order  price difference",
    "url": "https://chosfox.com/products/cfx-batch-order-price-difference",
    "published": "2026-12-24"
   },
   {
-   "vendor": "Chosfox",
-   "title": "Chosfox X Masro Geonix Plus 50% Low-Profile Keyboard",
-   "url": "https://chosfox.com/products/chosfox-geonix-plus",
-   "published": "2026-12-22"
-  },
-  {
-   "vendor": "Mechstock",
-   "title": "Switch Sample",
-   "url": "https://mechstock.com.au/products/switch-sample",
-   "published": "2026-12-21"
+   "vendor": "KPrepublic",
+   "title": "Zuoce Marshmallow R2 Switch 37g 47g 42g 52g for Gaming Mechanical Keyboard Linear Factory Pre Lubed PA UPE Long Spring",
+   "url": "https://kprepublic.com/products/qvq-bsun-baobaotu-switch-boom-bunny-switch-rgb-smd-tactile-35g-45g-40g-50g-switches-switch-for-mechanical-keyboard-mx-stem-副本",
+   "published": "2026-12-25"
   },
   {
    "vendor": "Neo Macro",
@@ -1848,26 +1565,9 @@
    "title": "NDIY Freya Silent HE Switch",
    "url": "https://neomacro.in/products/ndiy-freya-silent-he-switch",
    "published": "2026-12-23"
-  },
-  {
-   "vendor": "CtrlShiftStore",
-   "title": "CtrlShiftStore Gift Card",
-   "url": "https://ctrlshiftstore.com/products/ctrlshiftstore-gift-card",
-   "published": "2026-12-21"
   }
  ],
- "gone": [
-  {
-   "id": "gmk-liminal",
-   "vendor": "Swagkeys",
-   "handle": "group-buy-gmk-cyl-liminal"
-  },
-  {
-   "id": "lowprokb-ambients-sunrise",
-   "vendor": "Mechboards",
-   "handle": "lowprokb-ambients-sunrise-coming-soon"
-  }
- ],
+ "gone": [],
  "no_end_dates": [
   {
    "id": "gmk-varenye",
