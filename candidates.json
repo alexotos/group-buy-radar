@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T20:25:50+00:00",
+ "generated": "2026-12-24T12:42:06+00:00",
  "since": "2026-12-20",
- "keyword_since": "2026-12-07",
+ "keyword_since": "2026-12-10",
  "vendors_total": 160,
  "vendors_ok": 119,
  "failed": [
@@ -68,7 +68,7 @@
   {
    "n": "Thockpop",
    "d": "thockpop.com",
-   "error": "HTTP 502"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "n": "Teal Technik",
@@ -183,7 +183,7 @@
   {
    "n": "BerserKeys",
    "d": "berserkeys.com.au",
-   "error": "HTTP 502"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "n": "All Caps",
@@ -213,71 +213,215 @@
  ],
  "candidates": [
   {
-   "name": "REALFORCE GX1 Plus × Gundam – Hyaku Shiki (Pre-Order)",
-   "new": false,
-   "published": "2026-12-08",
-   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/X1PDH1-keyboard.jpg?v=1796708956&width=700",
+   "name": "[Preorder] QK60 HE 60% Hall Effect Gaming Keyboard Fully Assembled",
+   "new": true,
+   "published": "2026-12-24",
+   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/1_5631526b-f019-429c-a2aa-6b92a6560780.jpg?v=1797969517&width=700",
    "date_hints": [],
    "vendors": [
     {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "REALFORCE GX1 Plus × Gundam – Hyaku Shiki (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/realforce-gx1-hyaku-shiki-pre-order",
-     "price_raw": "639.99",
-     "published": "2026-12-08",
+     "vendor": "Qwertypop",
+     "r": "SG",
+     "title": "[Preorder] QK60 HE 60% Hall Effect Gaming Keyboard Fully Assembled",
+     "url": "https://qwertyqop.com/products/qk60-he-hall-effect-gaming-keyboard-fully-assembled",
+     "price_raw": "210.00",
+     "published": "2026-12-24",
      "tags": [
-      "kits",
-      "pre-built",
-      "pre-order-keyboards"
+      "keyboard",
+      "keyboards",
+      "qq-category-keyboards",
+      "qq-subcategory-prebuilt-keyboards"
      ],
      "page_hints": [
-      "um wrist rest. Estimated dispatch from SwitchKeys in late February 2027. Pre-orders close 27 December 2026 What you’ll need ↓ View specificat"
+      "Hall Effect Gaming Keyboard Fully Assembled – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "[Preorder] QK60 Case Kit",
+   "new": true,
+   "published": "2026-12-24",
+   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/Case_Kit_Meteorite_Grey.jpg?v=1797969832&width=700",
+   "date_hints": [],
+   "vendors": [
     {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "REALFORCE GX1 Plus × Gundam – Zeta Gundam (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/realforce-gx1-z-gundam-pre-order",
-     "price_raw": "519.99",
-     "published": "2026-12-08",
+     "vendor": "Qwertypop",
+     "r": "SG",
+     "title": "[Preorder] QK60 Case Kit",
+     "url": "https://qwertyqop.com/products/qk60-he-case-kit",
+     "price_raw": "115.00",
+     "published": "2026-12-24",
      "tags": [
-      "kits",
-      "pre-built",
-      "pre-order-keyboards"
+      "keyboard",
+      "keyboards",
+      "qq-category-keyboards",
+      "qq-subcategory-custom-keyboard-kits"
      ],
      "page_hints": [
-      "um wrist rest. Estimated dispatch from SwitchKeys in late February 2027. Pre-orders close 27 December 2026 What you’ll need ↓ View specificat"
+      "QK60 Case Kit – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "[Group-Buy] WLMOUSE × FEIRENZAI BEAST G Limited Edition Gaming Mouse",
+   "new": true,
+   "published": "2026-12-24",
+   "img": "https://cdn.shopify.com/s/files/1/0635/8479/6765/files/xypink.webp?v=1780982914&width=700",
+   "date_hints": [],
+   "vendors": [
     {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "REALFORCE GX1 Plus × Gundam – Sazabi (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/realforce-gx1-sazabi-pre-order",
-     "price_raw": "519.99",
-     "published": "2026-12-08",
+     "vendor": "CtrlShiftStore",
+     "r": "IN",
+     "title": "[Group-Buy] WLMOUSE × FEIRENZAI BEAST G Limited Edition Gaming Mouse",
+     "url": "https://ctrlshiftstore.com/products/wlmouse-feirenzai-beast-g-limited-edition-gaming-mouse",
+     "price_raw": "8999.00",
+     "published": "2026-12-24",
      "tags": [
-      "kits",
-      "pre-built",
-      "pre-order-keyboards"
+      "8K wireless gaming mouse",
+      "collector gaming mouse",
+      "CtrlShiftStore",
+      "esports mouse",
+      "FEIRENZAI BEAST G",
+      "Kailh optical switches",
+      "Nordic 54L15",
+      "PAW3950HS mouse",
+      "pre-order",
+      "ultralight gaming mouse",
+      "WLMouse BEAST G",
+      "WLMouse FEIRENZAI"
      ],
      "page_hints": [
-      "um wrist rest. Estimated dispatch from SwitchKeys in late February 2027. Pre-orders close 27 December 2026 What you’ll need ↓ View specificat"
+      "Gaming Mouse Mini / XY Pink Authorised WLMOUSE retailer. Group buy: estimated dispatch by 31 January 2027. Full payment now. 100% refund if"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Keygeek Y3X Linear Switch [Pre-Order]",
+   "new": true,
+   "published": "2026-12-23",
+   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103818941_image.png?v=1798104001&width=700",
+   "date_hints": [],
+   "vendors": [
     {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "REALFORCE GX1 Plus × Gundam – ν Gundam (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/realforce-gx1-nu-gundam-pre-order",
-     "price_raw": "519.99",
-     "published": "2026-12-08",
+     "vendor": "Neo Macro",
+     "r": "IN",
+     "title": "Keygeek Y3X Linear Switch [Pre-Order]",
+     "url": "https://neomacro.in/products/keygeek-y3x-linear-switch-pre-order",
+     "price_raw": "250.00",
+     "published": "2026-12-23",
      "tags": [
-      "kits",
-      "pre-built",
-      "pre-order-keyboards"
+      "linear",
+      "MX",
+      "PreOrder"
+     ],
+     "page_hints": [
+      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES The Y3X has a sp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Keygeek Y3 Linear Switch [Pre-Order]",
+   "new": true,
+   "published": "2026-12-23",
+   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103800848_image.png?v=1798104130&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Neo Macro",
+     "r": "IN",
+     "title": "Keygeek Y3 Linear Switch [Pre-Order]",
+     "url": "https://neomacro.in/products/keygeek-y3-linear-switch-pre-order",
+     "price_raw": "240.00",
+     "published": "2026-12-23",
+     "tags": [
+      "linear",
+      "MX",
+      "PreOrder"
+     ],
+     "page_hints": [
+      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES A smooth, deep l"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Keygeek Y2 Linear Switch [Pre-Order]",
+   "new": true,
+   "published": "2026-12-23",
+   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103404124_image.png?v=1798104131&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Neo Macro",
+     "r": "IN",
+     "title": "Keygeek Y2 Linear Switch [Pre-Order]",
+     "url": "https://neomacro.in/products/keygeek-y2-linear-switch-pre-order",
+     "price_raw": "340.00",
+     "published": "2026-12-23",
+     "tags": [
+      "linear",
+      "MX",
+      "PreOrder"
+     ],
+     "page_hints": [
+      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES Designed by MZ S"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TTC Bluish White Silent Tactile Switch [Pre-Order]",
+   "new": true,
+   "published": "2026-12-23",
+   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103378612_image.png?v=1798104131&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Neo Macro",
+     "r": "IN",
+     "title": "TTC Bluish White Silent Tactile Switch [Pre-Order]",
+     "url": "https://neomacro.in/products/ttc-bluish-white-silent-tactile-switch-pre-order",
+     "price_raw": "370.00",
+     "published": "2026-12-23",
+     "tags": [
+      "MX",
+      "PreOrder",
+      "silent",
+      "tactile"
+     ],
+     "page_hints": [
+      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES Specifications:"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HMX Signal Yellow Linear Switches",
+   "new": true,
+   "published": "2026-12-22",
+   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/hmx-signal-yellow-linear-switches-5647059.webp?v=1798002548&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Divinikey",
+     "r": "US",
+     "title": "HMX Signal Yellow Linear Switches",
+     "url": "https://divinikey.com/products/hmx-signal-yellow-linear-switches",
+     "price_raw": "7.20",
+     "published": "2026-12-22",
+     "tags": [
+      "Discountable",
+      "Global-e Preorder",
+      "HMX",
+      "In-Stock",
+      "Linear Switch",
+      "Live",
+      "MX Switch",
+      "New Arrival"
      ]
     }
    ]
@@ -306,6 +450,41 @@
      "price_raw": "675.00",
      "published": "2026-12-15",
      "tags": []
+    }
+   ]
+  },
+  {
+   "name": "Chien Chaud",
+   "new": false,
+   "published": "2026-12-11",
+   "img": "https://cdn.shopify.com/s/files/1/0562/3732/6394/files/Test-4696_2.jpg?v=1798041542&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Keycapsule",
+     "r": "EU",
+     "title": "Chien Chaud",
+     "url": "https://keycapsule.shop/products/chien-chaud",
+     "price_raw": "119.00",
+     "published": "2026-12-11",
+     "tags": [
+      "preorder",
+      "sortie-2026-12-22"
+     ]
+    },
+    {
+     "vendor": "Keycapsule",
+     "r": "EU",
+     "title": "Chien Chaud",
+     "url": "https://keycapsule.shop/products/deskmat-chien-chaud",
+     "price_raw": "12.00",
+     "published": "2026-12-11",
+     "tags": [
+      "globo-product-options",
+      "option-set-1896551-checkbox-2",
+      "preorder",
+      "sortie-2026-12-22"
+     ]
     }
    ]
   },
@@ -537,6 +716,40 @@
    ]
   },
   {
+   "name": "[Group-Buy] WLMOUSE Beast X V2 Magnesium Gaming Mouse",
+   "new": false,
+   "published": "2026-12-16",
+   "img": "https://cdn.shopify.com/s/files/1/0635/8479/6765/files/wlmouse-beast-x-v2-clear.webp?v=1798078177&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "CtrlShiftStore",
+     "r": "IN",
+     "title": "[Group-Buy] WLMOUSE Beast X V2 Magnesium Gaming Mouse",
+     "url": "https://ctrlshiftstore.com/products/wlmouse-beast-x-v2",
+     "price_raw": "13799.00",
+     "published": "2026-12-16",
+     "tags": [
+      "8K polling",
+      "Beast X V2",
+      "CtrlShiftStore",
+      "Gaming Mouse",
+      "magnesium alloy",
+      "ms-wireless",
+      "PAW3955HS",
+      "pre-order",
+      "ultra-light mouse",
+      "wireless gaming mouse",
+      "wlmouse",
+      "WLMOUSE Beast X V2"
+     ],
+     "page_hints": [
+      "ouse Mini / Metallic Silver Authorised WLMOUSE retailer. Group buy: estimated dispatch by 31 January 2027. Full payment now. 100% refund if"
+     ]
+    }
+   ]
+  },
+  {
    "name": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
    "new": false,
    "published": "2026-12-15",
@@ -560,38 +773,6 @@
    ]
   },
   {
-   "name": "Nuxroskb Lilith Idol Artisan Keycap",
-   "new": false,
-   "published": "2026-12-14",
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/nuxroskb-lilith-idol-artisan-keycap-5907391.webp?v=1797309069&width=700",
-   "date_hints": [
-    "Groupbuy Ends: December 20, 2026"
-   ],
-   "vendors": [
-    {
-     "vendor": "Divinikey",
-     "r": "US",
-     "title": "Nuxroskb Lilith Idol Artisan Keycap",
-     "url": "https://divinikey.com/products/nuxroskb-lilith-idol-artisan-keycap",
-     "price_raw": "65.00",
-     "published": "2026-12-14",
-     "tags": [
-      "Artisan Keycaps",
-      "Discountable",
-      "GB Preorder",
-      "Global-e Preorder",
-      "In-Stock",
-      "Live",
-      "New Arrival",
-      "Nuxroskb"
-     ],
-     "page_hints": [
-      "ide the darkness within. Every devil has her own way of stealing the show. Groupbuy Ends: December 20, 2026 Estimated Ship Date: February 202"
-     ]
-    }
-   ]
-  },
-  {
    "name": "[Group Buy] Rein NEX40 Keyboard Kit",
    "new": false,
    "published": "2026-12-12",
@@ -609,6 +790,9 @@
       "PCB and Plate",
       "qq-category-accessories",
       "qq-subcategory-keyboard-parts"
+     ],
+     "page_hints": [
+      "Rein NEX40 Keyboard Kit – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele"
      ]
     }
    ]
@@ -777,234 +961,6 @@
      "tags": [
       "parts",
       "pre-order-parts"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Beacon TKL – 80% Custom Tastatur-Kit mit Display",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/beacon-80-anodized-grey-mit-unterseite.jpg?v=1796901358&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "Beacon TKL – 80% Custom Tastatur-Kit mit Display",
-     "url": "https://monacokeys.de/products/beacon-tkl",
-     "price_raw": "449.00",
-     "published": "2026-12-10",
-     "tags": [
-      "80% Keyboard",
-      "ANSI Keyboards",
-      "ISO-DE Keyboards",
-      "Keyboard",
-      "Keyboard Kit",
-      "Preorder"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group-Buy] MM Studio Class 60 V2 Parts",
-   "new": false,
-   "published": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/MX-ECpcblayout.jpg?v=1796695708&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Swagkeys",
-     "r": "KR",
-     "title": "[Group-Buy] MM Studio Class 60 V2 Parts",
-     "url": "https://swagkeys.com/products/group-buy-mm-studio-class-60-v2-parts",
-     "price_raw": "10.00",
-     "published": "2026-12-09",
-     "tags": [
-      "mechanicalkeyboard",
-      "NEW",
-      "Shop Item"
-     ],
-     "page_hints": [
-      "accessories for the [Group-Buy] MM Studio Class 60 V2 barebone kit. Timeline: GB Period: December 8th 2026 - January 4th 2027 (23:59 KST) ETA"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] Tiga 2 Add-ons",
-   "new": false,
-   "published": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_8e600311-12ce-43f2-a4ec-7247f95170f3.png?v=1796797225&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] Tiga 2 Add-ons",
-     "url": "https://geon.works/products/group-buy-tiga-2-add-ons",
-     "price_raw": "3.00",
-     "published": "2026-12-09",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "KBDFans Onibi Deskmat Ancient Spirit Chill Fire – Mauspad",
-   "new": false,
-   "published": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/kbdfans-onibi-deskmat-ancient-spirit-chill-fire-900x400.jpg?v=1796822060&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "KBDFans Onibi Deskmat Ancient Spirit Chill Fire – Mauspad",
-     "url": "https://monacokeys.de/products/kbdfans-onibi-deskmat-ancient-spirit-chill-fire",
-     "price_raw": "15.00",
-     "published": "2026-12-09",
-     "tags": [
-      "Group Buy",
-      "Mauspad",
-      "Preorder"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "KBDFans Onibi Deskmat Ghostly Ash Ember – Mauspad",
-   "new": false,
-   "published": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/kbdfans-onibi-deskmat-ghostly-ash-ember-900x400.jpg?v=1796822052&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "KBDFans Onibi Deskmat Ghostly Ash Ember – Mauspad",
-     "url": "https://monacokeys.de/products/kbdfans-onibi-deskmat-ghostly-ash-ember",
-     "price_raw": "15.00",
-     "published": "2026-12-09",
-     "tags": [
-      "Group Buy",
-      "Mauspad",
-      "Preorder"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "KBDFans Onibi Deskmat Fallen Starflame – Mauspad",
-   "new": false,
-   "published": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/kbdfans-onibi-deskmat-fallen-starflame-900x400.jpg?v=1796822041&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "KBDFans Onibi Deskmat Fallen Starflame – Mauspad",
-     "url": "https://monacokeys.de/products/kbdfans-onibi-deskmat-fallen-starflame",
-     "price_raw": "15.00",
-     "published": "2026-12-09",
-     "tags": [
-      "Group Buy",
-      "Mauspad",
-      "Preorder"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "KBDFans Onibi Deskmat Pure Lotus Demonic Fire – Mauspad",
-   "new": false,
-   "published": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/kbdfans-onibi-deskmat-pure-lotus-demonic-fire-900x400.jpg?v=1796822032&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "KBDFans Onibi Deskmat Pure Lotus Demonic Fire – Mauspad",
-     "url": "https://monacokeys.de/products/kbdfans-onibi-deskmat-pure-lotus-demonic-fire",
-     "price_raw": "15.00",
-     "published": "2026-12-09",
-     "tags": [
-      "Group Buy",
-      "Mauspad",
-      "Preorder"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "MM Class60 V2 Keyboard Kit Addons (Group Buy)",
-   "new": false,
-   "published": "2026-12-08",
-   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/JUN_5897.jpg?v=1796645307&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Prototypist",
-     "r": "UK",
-     "title": "MM Class60 V2 Keyboard Kit Addons (Group Buy)",
-     "url": "https://prototypist.net/products/mm-class60-v2-keyboard-kit-addons-group-buy",
-     "price_raw": "7.50",
-     "published": "2026-12-08",
-     "tags": [
-      "Live GB"
-     ],
-     "page_hints": [
-      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 8, 2026, 9:00 am Group Buy end date: Jan"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Class60v2 Accessories [GB]",
-   "new": false,
-   "published": "2026-12-08",
-   "img": "https://cdn.shopify.com/s/files/1/0557/1510/2908/files/DSC02318.jpg?v=1796726918&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Basekeys",
-     "r": "JP",
-     "title": "Class60v2 Accessories [GB]",
-     "url": "https://basekeys.jp/products/class60v2-accessories",
-     "price_raw": "1650.00",
-     "published": "2026-12-08",
-     "tags": [
-      "All",
-      "Group Buy",
-      "Keyboards"
-     ],
-     "page_hints": [
-      "0v2 Accessories [GB]の数量を増やす カートに追加する 受取状況を読み込めませんでした 更新 Class60 v2 Accessories GB period: 8th Dec--8th Jan GB fulfillment: 2027 Q2 (4-5mo"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Owlab Aria80 – 80% TKL Custom Tastatur-Kit",
-   "new": false,
-   "published": "2026-12-07",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/owlab-aria80-light-grey-draufsicht.jpg?v=1796678066&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "Owlab Aria80 – 80% TKL Custom Tastatur-Kit",
-     "url": "https://monacokeys.de/products/owlab-aria80",
-     "price_raw": "399.00",
-     "published": "2026-12-07",
-     "tags": [
-      "80% Keyboard",
-      "Coming Soon",
-      "Keyboard",
-      "Keyboard Kit",
-      "Owlab"
      ]
     }
    ]
@@ -1206,19 +1162,6 @@
    "item_id": "onibi-deskmat"
   },
   {
-   "vendor": "Delta Key Co",
-   "r": "EU",
-   "title": "Koyo Pangea Mini IM Case (Pre-Order)",
-   "url": "https://deltakeyco.com/products/koyo-pangea-mini-im-case-pre-order",
-   "published": "2026-11-16",
-   "new": false,
-   "tags": [
-    "Pre-Order"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/SWGKoyo_PangeaMiniIM_Render2_MikeyDigit_89d9f484-b4c0-436a-b98c-3ee9c01041bc.jpg?v=1794447898&width=700",
-   "item_id": "koyo-pangea-mini"
-  },
-  {
    "vendor": "Omnitype",
    "r": "US",
    "title": "GMK Spacekeys EC",
@@ -1375,6 +1318,19 @@
   {
    "vendor": "KeebzNCables",
    "r": "AU",
+   "title": "[Pre-order] Vortex x Hololive - Hakos Baelz TKL + Numpad Keyboard",
+   "url": "https://www.keebzncables.com/products/vortex-x-hololive-hakos-baelz-tkl-numpad-keyboard",
+   "published": "2026-11-26",
+   "new": false,
+   "tags": [
+    "new"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0602/3639/8777/files/02-3072x3072.png?v=1795696870&width=700",
+   "item_id": "vortex-hakos-tkl"
+  },
+  {
+   "vendor": "KeebzNCables",
+   "r": "AU",
    "title": "[Pre-Order] GMK CYL Burgundy Keycaps R6",
    "url": "https://www.keebzncables.com/products/gmk-cyl-burgundy-keycaps",
    "published": "2026-11-19",
@@ -1420,7 +1376,7 @@
     "Live",
     "New arrival"
    ],
-   "img": "https://cdn.shopify.com/s/files/1/0871/4849/5197/files/01_Main_0000_b086268b-72ef-4b63-a7c4-c63d19b3201c.jpg?v=1797697323&width=700",
+   "img": "https://cdn.shopify.com/s/files/1/0871/4849/5197/files/01_Main_0000_b086268b-72ef-4b63-a7c4-c63d19b3201c.jpg?v=1798052732&width=700",
    "item_id": "onibi-deskmat"
   },
   {
@@ -1534,21 +1490,111 @@
  "img_fill": [],
  "recent_other": [
   {
+   "vendor": "Keybay",
+   "title": "Snowbie Linear Switch",
+   "url": "https://keybay.tech/products/snowbie-linear-switch",
+   "published": "2026-12-24"
+  },
+  {
+   "vendor": "Keybay",
+   "title": "Snowy Linear Switch",
+   "url": "https://keybay.tech/products/snowy-linear-switch",
+   "published": "2026-12-24"
+  },
+  {
+   "vendor": "Keybay",
+   "title": "Lavender Cheese Linear Switch",
+   "url": "https://keybay.tech/products/lavender-cheese-linear-switch",
+   "published": "2026-12-24"
+  },
+  {
    "vendor": "Swagkeys",
    "title": "HMX Azalea",
    "url": "https://swagkeys.com/products/hmx-meringue-사본",
    "published": "2026-12-21"
   },
   {
-   "vendor": "ONEofZero",
-   "title": "Silicore - Iodine - Large Cloth Deskpad",
-   "url": "https://oneofzero.net/products/silicore-iodine-large-cloth-deskpad",
+   "vendor": "Geon Works",
+   "title": "GMK CYL PRUSSIAN ALERT",
+   "url": "https://geon.works/products/gmk-cyl-prussian-alert",
+   "published": "2026-12-24"
+  },
+  {
+   "vendor": "Geon Works",
+   "title": "GMK CYL Ishtar R2",
+   "url": "https://geon.works/products/gmk-cyl-ishtar-r2",
+   "published": "2026-12-24"
+  },
+  {
+   "vendor": "iLumKB",
+   "title": "[In Stock] HMX x XLLAB Glace Silver Silent Linear Switches",
+   "url": "https://ilumkb.com/products/in-stock-hmx-glace-silver-silent-linear-switches",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "iLumKB",
+   "title": "[In Stock] HMX Azalea Linear Switches",
+   "url": "https://ilumkb.com/products/in-stock-hmx-azalea-linear-switches",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "iLumKB",
+   "title": "[In Stock] KEYGEEK x XLLAB Briny Linear Switches",
+   "url": "https://ilumkb.com/products/in-stock-hmx-x-xllab-briny-linear-switches",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "iLumKB",
+   "title": "[In Stock] HMX x XLLAB Lucid-B Linear Switches",
+   "url": "https://ilumkb.com/products/in-stock-hmx-lucid-b-linear-switches",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "iLumKB",
+   "title": "[In Stock] HMX Sprite V3 Linear Switches",
+   "url": "https://ilumkb.com/products/in-stock-hmx-sprite-v3-linear-switches",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Unikeys",
+   "title": "KBS Carbon Trace PBT Keycap Set",
+   "url": "https://unikeyboards.com/products/kbs-carbon-trace-pbt-keycap-set",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Unikeys",
+   "title": "Keygeek Taro Cheese Linear Switch Factory Lubed (10PCS)",
+   "url": "https://unikeyboards.com/products/keygeek-taro-cheese-linear-switch-factory-lubed-10pcs",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Unikeys",
+   "title": "HMX Xmas Linear Switch Factory Lubed (35PCS)",
+   "url": "https://unikeyboards.com/products/hmx-xmas-linear-switch-factory-lubed-35pcs",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "Unikeys",
+   "title": "BSUN Bunny Tactile Switch Factory Lubed (10PCS)",
+   "url": "https://unikeyboards.com/products/bsun-bunny-tactile-switch-factory-lubed-10pcs",
+   "published": "2026-12-21"
+  },
+  {
+   "vendor": "Minokeys",
+   "title": "Geon Cleaning Waffle Towel",
+   "url": "https://minokeys.com/products/geon-cleaning-waffle-towel",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Vintkeys",
+   "title": "Tai-Hao Alps Model M RGB Keycap Set",
+   "url": "https://vintkeys.ca/products/tai-hao-alps-model-m-rgb-keycap-set",
    "published": "2026-12-21"
   },
   {
    "vendor": "ONEofZero",
-   "title": "Northline - Large Cloth Deskpad",
-   "url": "https://oneofzero.net/products/northline-large-cloth-deskpad",
+   "title": "Silicore - Iodine - Large Cloth Deskpad",
+   "url": "https://oneofzero.net/products/silicore-iodine-large-cloth-deskpad",
    "published": "2026-12-21"
   },
   {
@@ -1582,6 +1628,30 @@
    "published": "2026-12-21"
   },
   {
+   "vendor": "Toronto Keyboard Man",
+   "title": "Pulsar × Noctua Feinmann F01 Gaming Mouse",
+   "url": "https://torontokeyboardman.ca/products/pulsar-noctua-feinmann-f01-gaming-mouse",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "KeyTok Godzilla Artisan Keycap",
+   "url": "https://torontokeyboardman.ca/products/keytok-mecha-godzilla-artisan-keycap",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "KeyTok × Ghost in the Shell Artisan Keycap",
+   "url": "https://torontokeyboardman.ca/products/keytok-ghost-in-the-shell-ghost-keycap-set",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Mechanical Keyboards",
+   "title": "Qwertykeys QK60 HE 8K Wired Prebuilt Magnetic Keyboard",
+   "url": "https://mechanicalkeyboards.com/products/qwertykeys-qk60-he-8k-wired-prebuilt-magnetic-keyboard",
+   "published": "2026-12-22"
+  },
+  {
    "vendor": "Lume Keebs",
    "title": "HMX Lucid-B Linear Switches (10PCS)",
    "url": "https://lumekeebs.com/products/hmx-lucid-b-linear-switches-10pcs",
@@ -1598,6 +1668,12 @@
    "title": "HMX Teddy Tactile (10 pack)",
    "url": "https://thoccexchange.com/products/hmx-teddy-tactile-10-pack",
    "published": "2026-12-21"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "Wavy Chips Wireless Mouse",
+   "url": "https://ozokeyboards.com/products/lofree-wavy-chips-wireless-mouse",
+   "published": "2026-12-22"
   },
   {
    "vendor": "OZO Keyboards",
@@ -1661,9 +1737,57 @@
   },
   {
    "vendor": "RGBKeys",
-   "title": "Gateron Baby Kangaroo Switches - Tactile - 30 stuks",
+   "title": "Fuji Blossom Roze Muismat XXL - Gaming - 900 x 400 x 3 mm - Antislip",
+   "url": "https://rgbkeys.com/products/fuji-blossom-muismat-xxl-gaming-900-x-400-x-3-mm-antislip",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "RGBKeys",
+   "title": "Muismat xxl - Enchanted Garden Black - Gaming - 900 x 400 x 3 mm - Antislip - Artist Miracle Studios",
+   "url": "https://rgbkeys.com/products/muismat-xxl-enchanted-garden-black-gaming",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "RGBKeys",
+   "title": "Gateron Milky Pink Pro Mechanische Switches - Silent Linear - 30 Stuks",
+   "url": "https://rgbkeys.com/products/gateron-milky-pink-pro-mechanische-switches-silent-linear-30-stuks",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "RGBKeys",
+   "title": "Gateron Mint Smoothie Mechanische Switches - Silent Linear - 30 Stuks",
+   "url": "https://rgbkeys.com/products/gateron-mint-smoothie-mechanische-switches-silent-linear-30-stuks",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "RGBKeys",
+   "title": "Gateron G Pro 3.0 Red Switches - Linear - 30 stuks",
+   "url": "https://rgbkeys.com/products/gateron-g-pro-3-0-red-switches",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "RGBKeys",
+   "title": "Gateron Baby Kangaroo V2 Switches - Tactile - 30 stuks",
    "url": "https://rgbkeys.com/products/gateron-baby-kangaroo-switches-tactile-pre-lubed-30pcs",
    "published": "2026-12-21"
+  },
+  {
+   "vendor": "MonacoKeys",
+   "title": "GEON Fly Daughter Board",
+   "url": "https://monacokeys.de/products/geon-fly-daughter-board",
+   "published": "2026-12-22"
+  },
+  {
+   "vendor": "Chosfox",
+   "title": "CFX batch order  price difference",
+   "url": "https://chosfox.com/products/cfx-batch-order-price-difference",
+   "published": "2026-12-24"
+  },
+  {
+   "vendor": "Chosfox",
+   "title": "Chosfox X Masro Geonix Plus 50% Low-Profile Keyboard",
+   "url": "https://chosfox.com/products/chosfox-geonix-plus",
+   "published": "2026-12-22"
   },
   {
    "vendor": "Mechstock",
@@ -1672,13 +1796,78 @@
    "published": "2026-12-21"
   },
   {
+   "vendor": "Neo Macro",
+   "title": "Geon Launcher 60 Acrylic Case",
+   "url": "https://neomacro.in/products/geon-launcher-60-acrylic-case",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "Geon Mechanical Keyboard Aluminum Stand",
+   "url": "https://neomacro.in/products/geon-mechanical-keyboard-aluminum-stand",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "Geon Frog Mini Leggera Case, Silver, Tray Mount",
+   "url": "https://neomacro.in/products/geon-frog-mini-leggera-case-silver-tray-mount",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "Geon x Nuxros PCBSnap",
+   "url": "https://neomacro.in/products/geon-x-nuxros-pcbsnap",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "KBDfans Tiger Lite Gaming F12 TKL Case Kit",
+   "url": "https://neomacro.in/products/kbdfans-tiger-lite-gaming-f12-tkl-case-kit",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "Geon Pingless MX Springs 19mm Single-Stage",
+   "url": "https://neomacro.in/products/geon-pingless-mx-springs-19mm-single-stage",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "Geon Strike HE Clicky Switch",
+   "url": "https://neomacro.in/products/geon-strike-he-clicky-switch",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "Outemu Peach Silent HE Switch",
+   "url": "https://neomacro.in/products/outemu-peach-silent-he-switch",
+   "published": "2026-12-23"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "NDIY Freya Silent HE Switch",
+   "url": "https://neomacro.in/products/ndiy-freya-silent-he-switch",
+   "published": "2026-12-23"
+  },
+  {
    "vendor": "CtrlShiftStore",
    "title": "CtrlShiftStore Gift Card",
    "url": "https://ctrlshiftstore.com/products/ctrlshiftstore-gift-card",
    "published": "2026-12-21"
   }
  ],
- "gone": [],
+ "gone": [
+  {
+   "id": "gmk-liminal",
+   "vendor": "Swagkeys",
+   "handle": "group-buy-gmk-cyl-liminal"
+  },
+  {
+   "id": "lowprokb-ambients-sunrise",
+   "vendor": "Mechboards",
+   "handle": "lowprokb-ambients-sunrise-coming-soon"
+  }
+ ],
  "no_end_dates": [
   {
    "id": "gmk-varenye",
@@ -1753,6 +1942,7 @@
      "vendor": "CannonKeys",
      "url": "https://cannonkeys.com/products/touchstone",
      "page_hints": [
+      "Touchstone – CannonKeys Skip to content Our team will be out of office from December 24th through December 27th. We will be back",
       "illed at the same time as the group buy orders. The limited time pricing will conclude on September 27th at 23:59PM ET. The ETA of the keyboards"
      ]
     },
@@ -1984,6 +2174,7 @@
      "vendor": "Qwertypop",
      "url": "https://qwertyqop.com/products/sws-beige-keycaps",
      "page_hints": [
+      "SWS Beige Keycaps – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele",
       "ABS Thickness: 0.9mm Group Buy Details Estimated Date of Arrival: Q1 2027 Group Buy Ends: December 2, 2026 Group Buy and Refund Policy GB an"
      ]
     }
@@ -2023,6 +2214,7 @@
      "vendor": "Thocc Exchange",
      "url": "https://thoccexchange.com/products/gmk-cyl-salamander-group-buy",
      "page_hints": [
+      "U & USA orders include taxes at checkout (EU orders under £130) Next UK Shipping Date Mon 28th Dec Next Thocc Exchange Navigation menu All",
       "tem 15 Go to item 16 Go to item 17 Thocc Exchange GMK CYL Salamander Group Buy Group Buy: 9th October – 9th November 2026 Estimated fulfilmen",
       "ox. 1.5mm Switch compatibility Cherry MX stems and compatible MX-style switches Group Buy 9 October – 9 November 2026 Estimated fulfilment"
      ]
@@ -2495,8 +2687,7 @@
      "vendor": "Unikeys",
      "url": "https://unikeyboards.com/products/gmk-orange-alert-keycap-set-group-buy",
      "page_hints": [
-      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates August 14th, 2026 to September 14th, 2026 Pre-order",
-      "acknowledge that this item is a preorder and not currently in stock. Timeline Group Buy: August 14th, 2026 to September 14th, 2026 Estimated"
+      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates August 14th, 2026 to September 14th, 2026 Pre-order"
      ]
     },
     {
