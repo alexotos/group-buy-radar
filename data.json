@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "checked": "Scan of 119 of 160 shops (41 not Shopify); added 4 items, added Delta Key Co to Ko-Onibi 60% and Rien NEX40, and removed Geon Works listings that left the feed.",
+ "updated": "2026-12-24",
+ "checked": "Scan of 119 of 160 shops (41 not Shopify); added a KeebzNCables pre-order to the Vortex TKL, removed Swagkeys from GMK CYL Liminal and an item gone from its only shop.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -232,12 +232,6 @@
      "r": "EU",
      "u": "https://deltakeyco.com/products/gmk-cyl-liminal-group-buy",
      "end": "2026-12-21"
-    },
-    {
-     "n": "Swagkeys",
-     "r": "KR",
-     "u": "https://swagkeys.com/products/group-buy-gmk-cyl-liminal",
-     "end": "2026-12-22"
     },
     {
      "n": "Keybay",
@@ -2357,23 +2351,6 @@
    "ships": "March 2027"
   },
   {
-   "id": "lowprokb-ambients-sunrise",
-   "name": "lowprokb Ambients Sunrise",
-   "type": "switches",
-   "kind": "preorder",
-   "soon": true,
-   "note": "Low-profile Choc tactile.",
-   "added": "2026-12-09",
-   "img": "https://cdn.shopify.com/s/files/1/0582/0242/3501/files/Sunrise_0001_Sunrise_single.png?v=1796660368&width=700",
-   "vendors": [
-    {
-     "n": "Mechboards",
-     "r": "UK",
-     "u": "https://mechboards.co.uk/products/lowprokb-ambients-sunrise-coming-soon"
-    }
-   ]
-  },
-  {
    "id": "mag-black-on-white",
    "name": "MAG Black on White",
    "type": "keycaps",
@@ -3265,6 +3242,12 @@
      "u": "https://prototypist.net/products/vortex-x-hololive-hakos-baelz-tkl-keyboard-group-buy",
      "end": "2027-01-11",
      "p": "£251.67"
+    },
+    {
+     "n": "KeebzNCables",
+     "r": "AU",
+     "u": "https://www.keebzncables.com/products/vortex-x-hololive-hakos-baelz-tkl-numpad-keyboard",
+     "p": "A$500.00"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/2-07.png?v=1797847755&width=700",
