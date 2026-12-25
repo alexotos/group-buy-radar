@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "channel": "UCxOdCYPuEPY996im9u_tFBQ",
  "links": {
   "pandora-60": [
@@ -16,7 +16,7 @@
     "t": "video",
     "u": "https://www.youtube.com/watch?v=XC9hn3Uk_OE",
     "title": "The Onibi Is Sweet.",
-    "date": "",
+    "date": "2025-10-01",
     "auto": true
    }
   ],
@@ -57,30 +57,30 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=lZdM4k9LYR4",
     "title": "The Cat 60, It's Back!!!",
-    "date": "",
+    "date": "2026-11-21",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=Tzi3Llt_GhA",
     "title": "🔴 the Cat 60 :D",
-    "date": "",
+    "date": "2026-11-19",
     "auto": true
    }
   ],
   "touchstone": [
    {
+    "t": "review",
+    "u": "https://www.youtube.com/watch?v=9aGtTZUqbsU",
+    "title": "Touchstone, a minimalist full size board?",
+    "date": "2026-03-30",
+    "auto": true
+   },
+   {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=uz3Uy6yj-Jw",
     "title": "🔴 Touchstone Full Build",
     "date": "2026-03-19",
-    "auto": true
-   },
-   {
-    "t": "review",
-    "u": "https://www.youtube.com/watch?v=9aGtTZUqbsU",
-    "title": "Touchstone, a minimalist full size board?",
-    "date": "",
     "auto": true
    }
   ],
@@ -89,7 +89,7 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=ZnQB3E0jfXM",
     "title": "An Affordable Custom Hall Effect? — Overture 2",
-    "date": "",
+    "date": "2026-04-16",
     "auto": true
    }
   ],
@@ -98,7 +98,7 @@
     "t": "video",
     "u": "https://www.youtube.com/watch?v=6PrxSCQrwgQ",
     "title": "The Velora TKL",
-    "date": "",
+    "date": "2025-10-09",
     "auto": true
    }
   ],
@@ -107,14 +107,14 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=c7tfBz7_9iM",
     "title": "The Chamber TKL — Finally A TKL Release!",
-    "date": "",
+    "date": "2026-11-10",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=rnaR6xFJsog",
     "title": "🔴 Chamber TKL BUILD STREAM",
-    "date": "",
+    "date": "2026-11-06",
     "auto": true
    }
   ],
@@ -123,28 +123,28 @@
     "t": "video",
     "u": "https://www.youtube.com/watch?v=SgO1R6qftow",
     "title": "The Neo65 Core Plus — Still one of the best.",
-    "date": "",
-    "auto": true
-   },
-   {
-    "t": "video",
-    "u": "https://www.youtube.com/watch?v=TbjHiX7RC3E",
-    "title": "Neo65 Core Plus — My Favourite 65 Release From Neo Yet",
-    "date": "",
+    "date": "2026-03-11",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=N7PaSUA-vvI",
     "title": "🔴 Neo65 Core Plus Build!!!",
-    "date": "",
+    "date": "2026-02-25",
+    "auto": true
+   },
+   {
+    "t": "video",
+    "u": "https://www.youtube.com/watch?v=TbjHiX7RC3E",
+    "title": "Neo65 Core Plus — My Favourite 65 Release From Neo Yet",
+    "date": "2025-08-27",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=xhiJ4xiAiTo",
     "title": "Neo65 Core Plus Full Stream, STOKED.",
-    "date": "",
+    "date": "2025-08-20",
     "auto": true
    }
   ],
@@ -153,14 +153,14 @@
     "t": "build",
     "u": "https://www.youtube.com/watch?v=utf3wmYr-qo",
     "title": "Building The Neo80 Cu",
-    "date": "",
+    "date": "2025-10-13",
     "auto": true
    },
    {
     "t": "build",
     "u": "https://www.youtube.com/watch?v=UXYdPQSCaxU",
     "title": "Neo80 CU build today :D",
-    "date": "",
+    "date": "2025-10-07",
     "auto": true
    }
   ],
@@ -178,21 +178,21 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=U_1_jR6Qdsw",
     "title": "The Float65 is BACK.",
-    "date": "",
-    "auto": true
-   },
-   {
-    "t": "review",
-    "u": "https://www.youtube.com/watch?v=U5UBjWIvyFw",
-    "title": "The Float65 — A minimal industrial keyboard... (and it sounds good?)",
-    "date": "",
+    "date": "2026-03-09",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=3FIORUl_8Rc",
     "title": "🔴 THE FLOAT65 IS BACK!",
-    "date": "",
+    "date": "2026-03-05",
+    "auto": true
+   },
+   {
+    "t": "review",
+    "u": "https://www.youtube.com/watch?v=U5UBjWIvyFw",
+    "title": "The Float65 — A minimal industrial keyboard... (and it sounds good?)",
+    "date": "2024-08-13",
     "auto": true
    }
   ],
@@ -201,7 +201,7 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=UgeEidtVuic",
     "title": "The Evanthe Alice From Teahouse",
-    "date": "",
+    "date": "2026-09-28",
     "auto": true
    }
   ],
@@ -210,14 +210,14 @@
     "t": "review",
     "u": "https://www.youtube.com/watch?v=xlUzTbcas_I",
     "title": "$150 Custom Keyboard? The Nexus 60 Review",
-    "date": "",
+    "date": "2026-09-22",
     "auto": true
    },
    {
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=fJu5sTyTXhQ",
     "title": "🔴 Nexus 60 Build Stream",
-    "date": "",
+    "date": "2026-09-22",
     "auto": true
    }
   ],
@@ -226,7 +226,7 @@
     "t": "stream",
     "u": "https://www.youtube.com/watch?v=B5Z7pqoYUuM",
     "title": "🔴 Looking at the Keykobo x Pixtendo Lab - Pixel 67!",
-    "date": "",
+    "date": "2026-06-09",
     "auto": true
    }
   ],
@@ -251,9 +251,9 @@
   "mode-prologue": [
    {
     "t": "stream",
-    "u": "https://www.youtube.com/watch?v=cYsHWN8CTr8",
-    "title": "🔴 Mode Prologue Part 2 — w/ Granite Switches",
-    "date": "2026-10-14",
+    "u": "https://www.youtube.com/watch?v=yBQVEkBr3fI",
+    "title": "🔴  Mode Prologue Part 2 — w/ Granite Switches",
+    "date": "2026-10-15",
     "auto": true
    }
   ],
