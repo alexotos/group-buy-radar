@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-24T17:54:58+00:00",
+ "generated": "2026-12-28T12:42:06+00:00",
  "since": "2026-12-23",
- "keyword_since": "2026-12-10",
+ "keyword_since": "2026-12-14",
  "vendors_total": 160,
  "vendors_ok": 119,
  "failed": [
   {
    "n": "Kinetic Labs",
    "d": "kineticlabs.com",
-   "error": "JSONDecodeError: Expecting value: line 2 column 4 (char 4)"
+   "error": "HTTP 404"
   },
   {
    "n": "Yushakobo",
@@ -43,7 +43,7 @@
   {
    "n": "Milktooth",
    "d": "milktooth.com",
-   "error": "HTTP 404"
+   "error": "HTTP 403"
   },
   {
    "n": "Ceremony",
@@ -73,7 +73,7 @@
   {
    "n": "Teal Technik",
    "d": "tealtechnik.com",
-   "error": "HTTP 404"
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
   },
   {
    "n": "Clawsome Boards",
@@ -213,6 +213,373 @@
  ],
  "candidates": [
   {
+   "name": "Bowlttleship Keyboard Kit (Group Buy)",
+   "new": true,
+   "published": "2026-12-28",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DSF4087-2.avif?v=1798019793&width=700",
+   "date_hints": [
+    "GB Open: December 28th 2026 - January 31st 2027"
+   ],
+   "vendors": [
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "Bowlttleship Keyboard Kit (Group Buy)",
+     "url": "https://prototypist.net/products/bowlttleship-keyboard-kit-group-buy",
+     "price_raw": "353.33",
+     "published": "2026-12-28",
+     "tags": [
+      "Live GB"
+     ],
+     "page_hints": [
+      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 28, 2026, 9:00 am Group Buy end date: Jan",
+      "p Buy end date: Jan 31, 2027, 11:59 pm Expected shipping date to customers, on or before: December 31, 2027 Please read our guidance on Group"
+     ]
+    },
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "Bowlttleship Keyboard Kit Addons (Group Buy)",
+     "url": "https://prototypist.net/products/bowlttleship-keyboard-kit-addons-group-buy",
+     "price_raw": "27.50",
+     "published": "2026-12-28",
+     "tags": [
+      "HSCode",
+      "Live GB"
+     ],
+     "page_hints": [
+      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 28, 2026, 9:00 am Group Buy end date: Jan",
+      "p Buy end date: Jan 31, 2027, 11:59 pm Expected shipping date to customers, on or before: December 31, 2027 Please read our guidance on Group"
+     ]
+    },
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
+     "title": "Bowlttleship - Extra Parts (Group-Buy)",
+     "url": "https://deltakeyco.com/products/bowlttleship-extra-parts",
+     "price_raw": "44.50",
+     "published": "2026-12-27",
+     "tags": [
+      "Group-Buy"
+     ],
+     "page_hints": [
+      "up-Buy) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
+      "alculated at checkout. Group-buy · Opening soon Est. shipping: Q3 - Q4 2027 Opens Monday, December 28, 2026 at 10:00 AM (Paris time) - days -",
+      "sold out or unavailable Translucent Cable Variant sold out or unavailable Group-buy opens December 28, 10:00 AM (Paris time) Quantity Decreas",
+      "quantity for Bowlttleship - Extra Parts (Group-Buy) Add to cart Group-buy closes in Ends Jan 31, 2027 Group-Buy open Est. shipping: Q3"
+     ]
+    },
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
+     "title": "Bowlttleship Keyboard Kit (Group-Buy)",
+     "url": "https://deltakeyco.com/products/bowlttleship",
+     "price_raw": "501.00",
+     "published": "2026-12-27",
+     "tags": [
+      "Group-Buy",
+      "Keyboard Kit"
+     ]
+    },
+    {
+     "vendor": "Swagkeys",
+     "r": "KR",
+     "title": "[Group-Buy] Bowl Keyboards Bowlttleship Keyboard Kit",
+     "url": "https://swagkeys.com/products/group-buy-bowl-keyboards-bowlttleship-keyboard-kit",
+     "price_raw": "449.00",
+     "published": "2026-12-28",
+     "tags": [
+      "mechanicalkeyboard",
+      "NEW",
+      "Shop Item"
+     ]
+    },
+    {
+     "vendor": "Bowl Keyboards",
+     "r": "US",
+     "title": "[GB] Bowlttleship Addons",
+     "url": "https://bowlkeyboards.com/products/gb-bowlttleship-addons",
+     "price_raw": "40.00",
+     "published": "2026-12-24",
+     "tags": [
+      "GB"
+     ]
+    },
+    {
+     "vendor": "Bowl Keyboards",
+     "r": "US",
+     "title": "[GB] Bowlttleship Keyboard Kit",
+     "url": "https://bowlkeyboards.com/products/gb-bowlttleship-keyboard-kit",
+     "price_raw": "449.00",
+     "published": "2026-12-24",
+     "tags": [
+      "GB"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GMK King of the Skies",
+   "new": true,
+   "published": "2026-12-28",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMKKingoftheSkies_Ascension_BaseKit.webp?v=1798444565&width=700",
+   "date_hints": [
+    "The group buy is planned to open on 28 December 2026 and run until 2 February 2027, Prototypist is the UK vendor"
+   ],
+   "vendors": [
+    {
+     "vendor": "KBDfans",
+     "r": "CN",
+     "title": "GMK King of the Skies",
+     "url": "https://kbdfans.com/products/gmk-king-of-the-skies",
+     "price_raw": "45.00",
+     "published": "2026-12-28",
+     "tags": [
+      "CYL",
+      "GMK Keycaps",
+      "Group Buy",
+      "Keycaps",
+      "Live",
+      "New arrival"
+     ],
+     "page_hints": [
+      "0 $23.00 → On sale Rainbow MDA Profile keycaps set $9.90 $23.00 → From the blog Journal · Dec 18, 2026 Chronos R4 Pre-order Cancellation",
+      "cancel and refund unshipped Chronos R4 pre-orders. 我们将取消尚未发货的 Chronos R4 预... → Journal · Dec 14, 2026 TOFU UNIVERSE — How a 60% Keyboar",
+      "kits: Base Kit, Alphas, Novelties Developed and manufactured in: Germany Update GB date: December 28, 2026 - February 2, 2027 ETA: Q3 2027 F"
+     ]
+    },
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "GMK CYL King of the Skies Keycap Set (Group Buy)",
+     "url": "https://prototypist.net/products/gmk-cyl-king-of-the-skies-keycap-set-group-buy",
+     "price_raw": "31.67",
+     "published": "2026-12-28",
+     "tags": [
+      "Live GB"
+     ],
+     "page_hints": [
+      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 28, 2026, 9:00 am Group Buy end date: Feb",
+      "up Buy end date: Feb 2, 2027, 11:59 pm Expected shipping date to customers, on or before: September 30, 2027 Please read our guidance on Group"
+     ]
+    },
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "GMK CYL King of the Skies Keycap Set (Coming Soon)",
+     "url": "https://prototypist.net/products/gmk-cyl-king-of-the-skies-keycap-set-coming-soon",
+     "price_raw": null,
+     "published": "2026-12-22",
+     "tags": [],
+     "page_hints": [
+      "ews Group Buy Information Group Buy start date: Dec 28, 2026, 9:00 am Group Buy end date: Feb 2, 2027, 11:59 pm Expected shipping date",
+      "by the Celestial Guardian and its chosen incarnation The group buy is planned to open on 28 December 2026 and run until 2 February 2027, Pro"
+     ]
+    },
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
+     "title": "GMK CYL King of the Skies – ABS Double-Shot Keycap Set (Group-Buy)",
+     "url": "https://deltakeyco.com/products/gmk-cyl-king-of-the-skies",
+     "price_raw": "44.50",
+     "published": "2026-12-27",
+     "tags": [
+      "Group-Buy"
+     ]
+    },
+    {
+     "vendor": "Bowl Keyboards",
+     "r": "US",
+     "title": "[GB] GMK King of the Skies",
+     "url": "https://bowlkeyboards.com/products/gb-gmk-king-of-the-skies",
+     "price_raw": "40.00",
+     "published": "2026-12-24",
+     "tags": [
+      "GB"
+     ]
+    },
+    {
+     "vendor": "Ktechs",
+     "r": "SG",
+     "title": "GMK CYL King of the Skies",
+     "url": "https://ktechs.store/products/gmk-cyl-king-of-the-skies",
+     "price_raw": "52.00",
+     "published": "2026-12-28",
+     "tags": [
+      "group buy",
+      "Keycaps"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DCS Battleship Kit (Group-Buy)",
+   "new": true,
+   "published": "2026-12-28",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/GrassValley_Battleship_d0fb2ed5-2988-4470-bd72-2711b681b9d3.jpg?v=1797670536&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Delta Key Co",
+     "r": "EU",
+     "title": "DCS Battleship Kit (Group-Buy)",
+     "url": "https://deltakeyco.com/products/dcs-battleship-kit",
+     "price_raw": "42.00",
+     "published": "2026-12-27",
+     "tags": [
+      "Group-Buy"
+     ],
+     "page_hints": [
+      "up-Buy) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
+      "alculated at checkout. Group-buy · Opening soon Est. shipping: Q3 - Q4 2027 Opens Monday, December 28, 2026 at 10:00 AM (Paris time) - days -",
+      "Quantities are counted per colorway, across all vendors of the Group-Buy. Group-buy opens December 28, 10:00 AM (Paris time) Quantity Decreas",
+      "Increase quantity for DCS Battleship Kit (Group-Buy) Add to cart Group-buy closes in Ends Jan 31, 2027 Group-Buy open Est. shipping: Q3"
+     ]
+    },
+    {
+     "vendor": "Swagkeys",
+     "r": "KR",
+     "title": "[Group-Buy] DCS Battleship Addon",
+     "url": "https://swagkeys.com/products/group-buy-dcs-battleship-addon",
+     "price_raw": "35.00",
+     "published": "2026-12-28",
+     "tags": [],
+     "page_hints": [
+      "leship - 8K boards (8K nav cluster) - AT boards (macro columns) GB DATE AND PRICING Date: December 28th 2026 - January 31st 2027 (23:59 KST) De"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Pre Order] ZESTKEEBS LDK Low-Profile Aluminium Keycaps",
+   "new": true,
+   "published": "2026-12-25",
+   "img": "https://cdn.shopify.com/s/files/1/1674/0405/files/7-9.jpg?v=1798171521&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "zFrontier",
+     "r": "CN",
+     "title": "[Pre Order] ZESTKEEBS LDK Low-Profile Aluminium Keycaps",
+     "url": "https://en.zfrontier.com/products/pre-order-jezail-funder-ldk-metal-low-profile-keycaps",
+     "price_raw": "11.90",
+     "published": "2026-12-25",
+     "tags": [
+      "featured",
+      "GroupBuy",
+      "Keycap",
+      "KeySets",
+      "lowprofile",
+      "PreOrder"
+     ],
+     "page_hints": [
+      "em Manufacturing: Injection Moulding 1U Dimensions: 18 × 18 mm Timeline Pre-Order ends on January 15th, 2027 Estimated shipping time: March, 2"
+     ]
+    },
+    {
+     "vendor": "Qwertypop",
+     "r": "SG",
+     "title": "[Group Buy] LDK Low-Profile Aluminium Keycaps",
+     "url": "https://qwertyqop.com/products/ldk-low-profile-aluminium-keycaps",
+     "price_raw": "20.00",
+     "published": "2026-12-24",
+     "tags": [
+      "Keycaps",
+      "qq-category-keycaps"
+     ],
+     "page_hints": [
+      "LDK Low-Profile Aluminium Keycaps – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele",
+      "uminium Keycaps $205.00 SGD Unit price / Shipping calculated at checkout Group buy closes January 8, 2027 Estimated arrival Late Q1 - Early",
+      "sit. Group Buy Details Estimated Date of Arrival: Late Q1 - Early Q2 2027 Group Buy Ends: January 8, 2027 Group Buy and Refund Policy GB an"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group-Buy] Bowl Keyboards Bowlttleship Parts",
+   "new": true,
+   "published": "2026-12-28",
+   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/Bowlttleship-Addons.jpg?v=1798420088&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Swagkeys",
+     "r": "KR",
+     "title": "[Group-Buy] Bowl Keyboards Bowlttleship Parts",
+     "url": "https://swagkeys.com/products/group-buy-bowl-keyboards-bowlttleship-parts",
+     "price_raw": "40.00",
+     "published": "2026-12-28",
+     "tags": [
+      "mechanicalkeyboard",
+      "NEW",
+      "Shop Item"
+     ],
+     "page_hints": [
+      "e. Please add at least one PCB and one plate to complete your build. Timeline: GB Period: December 28th 2026 - January 31st 2027 (23:59 KST) ET"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[Group Buy] Tiga 2 Add-ons",
+   "new": true,
+   "published": "2026-12-28",
+   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_8e600311-12ce-43f2-a4ec-7247f95170f3.png?v=1796797225&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Geon Works",
+     "r": "KR",
+     "title": "[Group Buy] Tiga 2 Add-ons",
+     "url": "https://geon.works/products/group-buy-tiga-2-add-ons",
+     "price_raw": "3.00",
+     "published": "2026-12-28",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "Velora TKL",
+   "new": true,
+   "published": "2026-12-27",
+   "img": "https://cdn.shopify.com/s/files/1/0519/1965/0993/files/1_1004be16-1faa-4cb8-a0ed-d6e8a7e46c61.jpg?v=1758386762&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Kibou",
+     "r": "CN",
+     "title": "Velora TKL",
+     "url": "https://kibou.store/products/groupbuy-velora-tkl",
+     "price_raw": "3350.00",
+     "published": "2026-12-27",
+     "tags": [
+      "Keyboards"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[GB] DCS Battleship Addon Down Payment",
+   "new": true,
+   "published": "2026-12-24",
+   "img": "https://cdn.shopify.com/s/files/1/0806/7265/3633/files/Silver_Top_View_Bowlttleship_Render_MiKeyDigit.jpg?v=1797311592&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Bowl Keyboards",
+     "r": "US",
+     "title": "[GB] DCS Battleship Addon Down Payment",
+     "url": "https://bowlkeyboards.com/products/gb-dcs-battleship-addon-down-payment",
+     "price_raw": "20.00",
+     "published": "2026-12-24",
+     "tags": [],
+     "page_hints": [
+      "ts: 7 Designer(s): Bowl Keyboards, Basil, BordDesign, NoNumbers GB DATE AND PRICING Date: December 28th - January 31st Delivery Estimate: Q3 20"
+     ]
+    }
+   ]
+  },
+  {
    "name": "[Preorder] QK60 HE 60% Hall Effect Gaming Keyboard Fully Assembled",
    "new": true,
    "published": "2026-12-24",
@@ -293,7 +660,30 @@
       "WLMouse FEIRENZAI"
      ],
      "page_hints": [
-      "Gaming Mouse Mini / XY Pink Authorised WLMOUSE retailer. Group buy: estimated dispatch by 31 January 2027. Full payment now. 100% refund if"
+      "Limited Edition Gaming Mouse Mini / XY Pink Authorised WLMOUSE retailer. Group buy closes 15 January 2027. Estimated delivery in the last we"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "[GB] W80 Keyboard Kit",
+   "new": true,
+   "published": "2026-12-23",
+   "img": "https://cdn.shopify.com/s/files/1/0715/3949/1091/files/w80banner.jpg?v=1798037542&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Keybay",
+     "r": "CA",
+     "title": "[GB] W80 Keyboard Kit",
+     "url": "https://keybay.tech/products/gb-w80-keyboard-kit",
+     "price_raw": "50.00",
+     "published": "2026-12-23",
+     "tags": [
+      "Group buy Keyboards"
+     ],
+     "page_hints": [
+      "dd to cart Adding product to your cart Landing page Welcome to the next chapter. GB time: Dec 26 - Jan 26 2027, limited 100 units. Shipp"
      ]
     }
    ]
@@ -427,41 +817,6 @@
    ]
   },
   {
-   "name": "Chien Chaud",
-   "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/0562/3732/6394/files/Test-4696_2.jpg?v=1798041542&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Keycapsule",
-     "r": "EU",
-     "title": "Chien Chaud",
-     "url": "https://keycapsule.shop/products/chien-chaud",
-     "price_raw": "119.00",
-     "published": "2026-12-11",
-     "tags": [
-      "preorder",
-      "sortie-2026-12-22"
-     ]
-    },
-    {
-     "vendor": "Keycapsule",
-     "r": "EU",
-     "title": "Chien Chaud",
-     "url": "https://keycapsule.shop/products/deskmat-chien-chaud",
-     "price_raw": "12.00",
-     "published": "2026-12-11",
-     "tags": [
-      "globo-product-options",
-      "option-set-1896551-checkbox-2",
-      "preorder",
-      "sortie-2026-12-22"
-     ]
-    }
-   ]
-  },
-  {
    "name": "HMX Signal Yellow Linear Switches",
    "new": false,
    "published": "2026-12-22",
@@ -506,6 +861,7 @@
       "Pre-Order"
      ],
      "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "ncrease quantity for NEX40 - Extra Parts (Pre-Order) Add to cart Pre-order closes in Ends Jan 10, 2027 Pre-Order open Est. shipping: Q2",
       "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Orde",
       "update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Order runs from December 15th, 2026 to January 10th, 2027. Estimated shipping: Q2 2027. Ful"
@@ -626,6 +982,7 @@
       "Onibi"
      ],
      "page_hints": [
+      "up-Buy) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "quantity for Ko-Onibi 60% - Extra Parts (Group-Buy) Add to cart Group-buy closes in Ends Jan 15, 2027 Group-Buy open Est. shipping: Q2",
       "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 16, 2026 Group-buy opens The Ko-Onibi 60%",
       "il January 15, 2027. Estimated shipping: Q2 2027. Full project timeline → Group-Buy Date: December 15th, 2026 - January 15th, 2027 Estimated Sh"
@@ -744,7 +1101,7 @@
       "WLMOUSE Beast X V2"
      ],
      "page_hints": [
-      "ouse Mini / Metallic Silver Authorised WLMOUSE retailer. Group buy: estimated dispatch by 31 January 2027. Full payment now. 100% refund if"
+      "gnesium Gaming Mouse Mini / Metallic Silver Authorised WLMOUSE retailer. Group buy closes 15 January 2027. Estimated delivery in the last we"
      ]
     }
    ]
@@ -773,136 +1130,6 @@
    ]
   },
   {
-   "name": "[Group Buy] Rein NEX40 Keyboard Kit",
-   "new": false,
-   "published": "2026-12-12",
-   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/Fl4aDSw3fAs3S23P2KihVIHDLR8A.jpg-large1400.webp?v=1797056773&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Qwertypop",
-     "r": "SG",
-     "title": "[Group Buy] Rein NEX40 Keyboard Kit",
-     "url": "https://qwertyqop.com/products/rein-nex40-keyboard-kit",
-     "price_raw": "42.00",
-     "published": "2026-12-12",
-     "tags": [
-      "PCB and Plate",
-      "qq-category-accessories",
-      "qq-subcategory-keyboard-parts"
-     ],
-     "page_hints": [
-      "Rein NEX40 Keyboard Kit – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group-Buy] KBDfans Ko-Onibi Parts",
-   "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/Ko_Onibi_-_Solder_PCB_-_Thumbnail.webp?v=1796878292&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Swagkeys",
-     "r": "KR",
-     "title": "[Group-Buy] KBDfans Ko-Onibi Parts",
-     "url": "https://swagkeys.com/products/group-buy-kbdfans-ko-onibi-parts",
-     "price_raw": "11.00",
-     "published": "2026-12-11",
-     "tags": [
-      "mechanicalkeyboard",
-      "NEW",
-      "Shop Item"
-     ],
-     "page_hints": [
-      "nd foam kits for the [Group-Buy] KBDfans Ko-Onibi 60% Keyboard Kit . Timeline: GB Period: December 15th 2026 - January 17th 2027 (23:59 KST) ET"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Derivative R1.1 Extras & Add-ons [Pre-Order]",
-   "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/0440/8855/7725/files/PCB_e0c46d4c-629d-47bf-a996-13f37a84ea0e.jpg?v=1797008832&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Minokeys",
-     "r": "CA",
-     "title": "Derivative R1.1 Extras & Add-ons [Pre-Order]",
-     "url": "https://minokeys.com/products/derivative-r1-1-extras-add-ons",
-     "price_raw": "6.00",
-     "published": "2026-12-11",
-     "tags": [
-      "Add-ons",
-      "Derivative",
-      "Derivative R1.1",
-      "JJW",
-      "Keyboard",
-      "Mechanical Keyboard",
-      "PCB",
-      "Plate"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Cool Kit Novelty Gengar Pokémon inspired colourful resin keycap ゲンガー",
-   "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/2711/4238/products/O1CN01psefX51OZnpSSfdlO__1713761720.jpg?v=1587694625&width=700",
-   "date_hints": [
-    "【GB closed】10th May"
-   ],
-   "vendors": [
-    {
-     "vendor": "KPrepublic",
-     "r": "CN",
-     "title": "Cool Kit Novelty Gengar Pokémon inspired colourful resin keycap ゲンガー",
-     "url": "https://kprepublic.com/products/closedgb-cool-kit-novelty-gengar-pokemon-inspired-colourful-resin-keycap-ゲンガー",
-     "price_raw": "26.00",
-     "published": "2026-12-11",
-     "tags": [
-      "group buy",
-      "keycap",
-      "New",
-      "novelty",
-      "resin"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Novelty Pokemen inspired Bulbasaur フシギダネ Resin keycap",
-   "new": false,
-   "published": "2026-12-11",
-   "img": "https://cdn.shopify.com/s/files/1/2711/4238/products/5_6bcf5ba8-89f2-46cd-ac1f-8950e33c3a50.jpg?v=1590817054&width=700",
-   "date_hints": [
-    "【GB closed】14th June"
-   ],
-   "vendors": [
-    {
-     "vendor": "KPrepublic",
-     "r": "CN",
-     "title": "Novelty Pokemen inspired Bulbasaur フシギダネ Resin keycap",
-     "url": "https://kprepublic.com/products/closedgb-novelty-pokemen-inspired-bulbasaur-フシギダネ-resin-keycap",
-     "price_raw": "26.00",
-     "published": "2026-12-11",
-     "tags": [
-      "group buy",
-      "keycap",
-      "New",
-      "novelty",
-      "pokemon",
-      "resin"
-     ]
-    }
-   ]
-  },
-  {
    "name": "Russ.Works Rin60 R2 Accessories – Group Buy",
    "new": false,
    "published": "2026-12-10",
@@ -919,48 +1146,6 @@
      "tags": [],
      "page_hints": [
       "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates December 12, 2026 to January 2, 2027 Pre-order ends"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Neo108 Spare Parts (Pre-Order)",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/neo108-layout.jpg?v=1796855740&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "Neo108 Spare Parts (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/neo108-spare-parts-pre-order",
-     "price_raw": "15.00",
-     "published": "2026-12-10",
-     "tags": [
-      "parts",
-      "pre-order-parts"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Neo80v2 Spare Parts (Pre-Order)",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/neo80v2-layout.jpg?v=1796855740&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Switchkeys",
-     "r": "AU",
-     "title": "Neo80v2 Spare Parts (Pre-Order)",
-     "url": "https://www.switchkeys.com.au/products/neo80v2-spare-parts-pre-order",
-     "price_raw": "15.00",
-     "published": "2026-12-10",
-     "tags": [
-      "parts",
-      "pre-order-parts"
      ]
     }
    ]
@@ -1031,6 +1216,31 @@
      "page_hints": [
       "es are estimates and may change due to unexpected events. Group Buy dates Pre-order Date: July 7th, 2026 Pre-order End Date: July 24th, 20",
       "rder / not in stock and have read the estimated timeline below. Timeline: Pre-order Date: July 7th, 2026 Pre-order End Date: July 24th, 20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kraze 65 Keyboard Kit [Extras Pre-Order]",
+   "new": false,
+   "published": "2026-06-01",
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/kraze_34_copy_ff4773b2-2828-4d6d-b6ee-c93b85a8704f.png?v=1780979962&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Unikeys",
+     "r": "CA",
+     "title": "Kraze 65 Keyboard Kit [Extras Pre-Order]",
+     "url": "https://unikeyboards.com/products/gb-kraze-65-keyboard-kit",
+     "price_raw": "85.00",
+     "published": "2026-06-01",
+     "tags": [
+      "Custom Keyboard"
+     ],
+     "page_hints": [
+      "melines are estimates and may change due to unexpected events. Group Buy dates Group Buy: June 8 – June 30, 2026 Pre-order ends once all",
+      "ated timeline below. Timeline: Extras Pre-Order: Untill Allocated Units Sell Out GB Date: June 8 - July 12, 2026 Estimated Shipping Date",
+      "60A PCBsnap Packaging Box PCBs (If purchased) Screws and accessories Timeline: Groupbuy: Jun 8th - Jun 30th 2026 Shipping to vendors: Q4"
      ]
     }
    ]
@@ -1142,6 +1352,22 @@
   }
  ],
  "extra_vendors": [
+  {
+   "vendor": "KBDfans",
+   "r": "CN",
+   "title": "GMK CYL Zombie",
+   "url": "https://kbdfans.com/products/gmk-cyl-zombie",
+   "published": "2025-11-10",
+   "new": false,
+   "tags": [
+    "GMK Keycaps",
+    "Group Buy",
+    "In Production",
+    "New arrival"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMK_Badges_Authorized-Vendor_color.jpg?v=1790759845&width=700",
+   "item_id": "gmk-cyl-zombie"
+  },
   {
    "vendor": "Delta Key Co",
    "r": "EU",
@@ -1459,6 +1685,30 @@
  "img_fill": [],
  "recent_other": [
   {
+   "vendor": "KBDfans",
+   "title": "Tofu65 3.0 Configurator",
+   "url": "https://kbdfans.com/products/tofu65-3-0-configurator",
+   "published": "2026-12-28"
+  },
+  {
+   "vendor": "Delta Key Co",
+   "title": "GMK DivinaPapaya – ABS Double-Shot Keycap Set",
+   "url": "https://deltakeyco.com/products/gmk-divinapapaya-keycaps",
+   "published": "2026-12-26"
+  },
+  {
+   "vendor": "Delta Key Co",
+   "title": "PBTfans Keycap Trays",
+   "url": "https://deltakeyco.com/products/pbtfans-keycap-trays",
+   "published": "2026-12-26"
+  },
+  {
+   "vendor": "Delta Key Co",
+   "title": "SW Silicone Films",
+   "url": "https://deltakeyco.com/products/sw-silicone-films",
+   "published": "2026-12-26"
+  },
+  {
    "vendor": "Keybay",
    "title": "Snowbie Linear Switch",
    "url": "https://keybay.tech/products/snowbie-linear-switch",
@@ -1489,6 +1739,24 @@
    "published": "2026-12-24"
   },
   {
+   "vendor": "Qwertykeys",
+   "title": "HellCat Alice Mech-01 Custom Mechanical Keyboard",
+   "url": "https://qwertykeys.com/products/hellcat-alice-mech-01-custom-mechanical-keyboard",
+   "published": "2026-12-25"
+  },
+  {
+   "vendor": "KeebzNCables",
+   "title": "Gateron Lanes ALPS SKCM Orange Inspired Tactile Switches",
+   "url": "https://www.keebzncables.com/products/gateron-lanes-alps-skcm-orange-inspired-tactile-switches",
+   "published": "2026-12-26"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "Pulsar Susanto-X Gaming Mouse – Pro Series",
+   "url": "https://torontokeyboardman.ca/products/pulsar-susanto-x-gaming-mouse-pro-series",
+   "published": "2026-12-27"
+  },
+  {
    "vendor": "RGBKeys",
    "title": "Fuji Blossom Roze Muismat XXL - Gaming - 900 x 400 x 3 mm - Antislip",
    "url": "https://rgbkeys.com/products/fuji-blossom-muismat-xxl-gaming-900-x-400-x-3-mm-antislip",
@@ -1501,16 +1769,64 @@
    "published": "2026-12-23"
   },
   {
-   "vendor": "Chosfox",
-   "title": "CFX batch order  price difference",
-   "url": "https://chosfox.com/products/cfx-batch-order-price-difference",
-   "published": "2026-12-24"
+   "vendor": "Ktechs",
+   "title": "Tiger Lite Gaming",
+   "url": "https://ktechs.store/products/tiger-lite-gaming",
+   "published": "2026-12-26"
+  },
+  {
+   "vendor": "Qwertypop",
+   "title": "KBS Space Odyssey Deskmat",
+   "url": "https://qwertyqop.com/products/kbs-space-odyssey-deskmat",
+   "published": "2026-12-28"
+  },
+  {
+   "vendor": "KPrepublic",
+   "title": "GJ Mystery Keycap Box Ghost Judges keycaps blind box for mechanical keyboard pbt abs for keyboard 87 tkl 104",
+   "url": "https://kprepublic.com/products/mystery-keycap-box-for-mechanical-keyboard-pbt-abs-for-keyboard-87-tkl-104-copy",
+   "published": "2026-12-25"
+  },
+  {
+   "vendor": "KPrepublic",
+   "title": "Black White Carbon Fiber Pattern Keycap Set Cherry Profile PBT PC for mx keyboard 87 104 made68 ev63 wooting 60he rs6 made68 ae64pro",
+   "url": "https://kprepublic.com/products/black-white-carbon-fiber-pattern-keycap-set-cherry-profile-pbt-pc-for-mx-keyboard-87-104-made68-ev63-wooting-60he-rs6-made68-ae64pro",
+   "published": "2026-12-25"
+  },
+  {
+   "vendor": "KPrepublic",
+   "title": "Mecha Style Keycap Set Cherry Profile PBT Doubleshots keycap for mx keyboard 87 104 made68 ev63 wooting 60he rs6 made68 ae64pro",
+   "url": "https://kprepublic.com/products/mecha-style-keycap-set-cherry-profile-pbt-doubleshots-keycap-for-mx-keyboard-87-104-made68-ev63-wooting-60he-rs6-made68-ae64pro",
+   "published": "2026-12-25"
+  },
+  {
+   "vendor": "KPrepublic",
+   "title": "VIVIDKEY Mochi Cat Keycap Cherry Profile PBT Dye Subbed keycap for mx keyboard 104 made68v2 EV63 wooting60he ae64max pro su66max",
+   "url": "https://kprepublic.com/products/vividkey-patapon-keycap-cherry-profile-pbt-dye-subbed-keycap-for-mx-keyboard-87-104-xd64-bm60-made68-ev63-wooting-60he-v2-hfx68-副本",
+   "published": "2026-12-25"
   },
   {
    "vendor": "KPrepublic",
    "title": "Zuoce Marshmallow R2 Switch 37g 47g 42g 52g for Gaming Mechanical Keyboard Linear Factory Pre Lubed PA UPE Long Spring",
    "url": "https://kprepublic.com/products/qvq-bsun-baobaotu-switch-boom-bunny-switch-rgb-smd-tactile-35g-45g-40g-50g-switches-switch-for-mechanical-keyboard-mx-stem-副本",
    "published": "2026-12-25"
+  },
+  {
+   "vendor": "KeyPro",
+   "title": "Evoworks Evo75",
+   "url": "https://keyprokb.com/products/evoworks-evo75-1",
+   "published": "2026-12-28"
+  },
+  {
+   "vendor": "KeyPro",
+   "title": "Keys in Cheese Studio Lavender cheese switch",
+   "url": "https://keyprokb.com/products/keys-in-cheese-studio-lavender-cheese-switch",
+   "published": "2026-12-25"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "USB-C to USB-A Adapter",
+   "url": "https://neomacro.in/products/usb-c-to-usb-a-adapter",
+   "published": "2026-12-26"
   },
   {
    "vendor": "Neo Macro",
@@ -1567,8 +1883,36 @@
    "published": "2026-12-23"
   }
  ],
- "gone": [],
+ "gone": [
+  {
+   "id": "gmk-cyl-arcade",
+   "vendor": "Delta Key Co",
+   "handle": "gmk-arcade"
+  },
+  {
+   "id": "gmk-draco",
+   "vendor": "Geon Works",
+   "handle": "group-buy-gmk-cyl-draco"
+  },
+  {
+   "id": "gmk-denim-r2",
+   "vendor": "Geon Works",
+   "handle": "group-buy-gmk-cyl-denim-r2"
+  }
+ ],
  "no_end_dates": [
+  {
+   "id": "swg-9o-o9",
+   "vendors": [
+    {
+     "vendor": "Delta Key Co",
+     "url": "https://deltakeyco.com/products/swg-9o-o9",
+     "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis"
+     ]
+    }
+   ]
+  },
   {
    "id": "gmk-varenye",
    "vendors": [
@@ -1576,6 +1920,7 @@
      "vendor": "Delta Key Co",
      "url": "https://deltakeyco.com/products/gmk-cyl-varenye",
      "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "ered Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Oct 12, 2026 Order list sent to GMK We sent ou"
      ]
     },
@@ -1595,6 +1940,7 @@
      "vendor": "Delta Key Co",
      "url": "https://deltakeyco.com/products/kkb-cobalt",
      "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "tion Est. shipping: Q1 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 17, 2026 Production on schedule KKB Cobalt"
      ]
     },
@@ -1622,6 +1968,7 @@
      "vendor": "Delta Key Co",
      "url": "https://deltakeyco.com/products/swg-nightshift",
      "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "tras Est. shipping: Q3 2027 Ordered Production Transit Shipping Delivered Latest update · Nov 27, 2026 Group-buy completed at Swagkeys S",
       "Mods, Alien Alphas, Numpad Compatible with MX-style switches Good to know Pre-Order Date: October 30th - November 13th, 2026 Estimated Shippin"
      ]
@@ -1662,6 +2009,7 @@
      "vendor": "Delta Key Co",
      "url": "https://deltakeyco.com/products/overture-v2-hall-effect",
      "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "ve See all specifications In Transit · Train Est. shipping: January 2027 · Arrival around January 6–8 Ordered Production Transit Shipping D",
       "ansit Shipping Delivered Latest update · Dec 17, 2026 Still in transit · Arrival expected January 6–8 The Overture V2 boards are still in t",
       "re still in transit by train to our warehouse in France. We expect to receive them around January 6–8, 2027. We will ship all orders as soo"
@@ -1676,10 +2024,10 @@
      "vendor": "Delta Key Co",
      "url": "https://deltakeyco.com/products/np-r-numpad",
      "page_hints": [
+      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
       "t, add your own See all specifications In Transit · UPS Est. shipping: Orders ship around December 28, 2026 Ordered Production Transit Shippi",
       "Shipping Delivered Latest update · Dec 17, 2026 Production complete · Orders ship around December 28 Production of the NP-R was completed in",
-      "numpads are now in transit with UPS and should be delivered to our warehouse in France on December 23, 2026. With the holidays, orders will b",
-      "shipped around December 28, 2026. Full project timeline → Estimated Shipping Date: Around December 28, 2026 The NP-R is inspired by retro tec"
+      "numpads are now in transit with UPS and should be delivered to our warehouse in France on December 23, 2026. With the holidays, orders will b"
      ]
     }
    ]
@@ -1871,6 +2219,13 @@
    "id": "sws-beige",
    "vendors": [
     {
+     "vendor": "Delta Key Co",
+     "url": "https://deltakeyco.com/products/sws-beige",
+     "page_hints": [
+      "Keycaps | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis"
+     ]
+    },
+    {
      "vendor": "Qwertypop",
      "url": "https://qwertyqop.com/products/sws-beige-keycaps",
      "page_hints": [
@@ -1889,13 +2244,6 @@
      "page_hints": [
       "ews Group Buy Information Group Buy start date: Oct 10, 2026, 8:00 am Group Buy end date: Nov 10, 2026, 11:30 pm Expected shipping date",
       "d our guidance on Group Buys here: FAQ's Product Information Group Buy Expected to Start: 10th October 2026 Expected Shipping time: Q2 2027 Fr"
-     ]
-    },
-    {
-     "vendor": "KeebzNCables",
-     "url": "https://www.keebzncables.com/products/gmk-cyl-purple",
-     "page_hints": [
-      "Pre-order policy Add to cart Base - $245.00 AUD Extension - $70.00 AUD Group-Buy Period: Oct 10th to Nov 10th, 2026 Estimated Fulfilment:"
      ]
     }
    ]
@@ -1975,7 +2323,7 @@
      "vendor": "Keybay",
      "url": "https://keybay.tech/products/gb-swg-crimson-cadet",
      "page_hints": [
-      "ouldn't load pickup availability Refresh Add to cart Adding product to your cart GB time: Oct 15th - Nov 12th Profile: Cherry Material: Do"
+      "t Couldn't load pickup availability Refresh Sold out Adding product to your cart GB time: Oct 15th - Nov 12th Profile: Cherry Material: Do"
      ]
     },
     {
@@ -2001,7 +2349,7 @@
      "vendor": "Keybay",
      "url": "https://keybay.tech/products/gb-swg-space-cadet",
      "page_hints": [
-      "ouldn't load pickup availability Refresh Add to cart Adding product to your cart GB time: Oct 15th - Nov 12th Profile: Cherry Material: Do"
+      "t Couldn't load pickup availability Refresh Sold out Adding product to your cart GB time: Oct 15th - Nov 12th Profile: Cherry Material: Do"
      ]
     },
     {
@@ -2027,7 +2375,7 @@
      "vendor": "Keybay",
      "url": "https://keybay.tech/products/gb-swg-forest-cadet",
      "page_hints": [
-      "ouldn't load pickup availability Refresh Add to cart Adding product to your cart GB time: Oct 15th - Nov 12th Profile: Cherry Material: Do"
+      "t Couldn't load pickup availability Refresh Sold out Adding product to your cart GB time: Oct 15th - Nov 12th Profile: Cherry Material: Do"
      ]
     },
     {
@@ -2084,6 +2432,9 @@
      "vendor": "Mech Land",
      "url": "https://mech.land/products/limousine-cat-deskmat",
      "page_hints": [
+      "Limousine Cat Deskmat Skip to content Previous We are closed until Wed, Jan 6th. Learn More Close Have a wonderful new",
+      "Wed, Jan 6th. Learn More Close Have a wonderful new year everyone! We'll be closed until January 5, 2027. In the meantime, our Boxing Week",
+      "All orders placed during the Boxing Week Sale will begin shipping out starting Wednesday, January 6. Please note that support ticket respon",
       "ions among other environmental factors Pre-order Information Unlimited group buy ran from November 11 to November 18, 2026 Limited pre-order"
      ]
     }
@@ -2135,7 +2486,7 @@
      "vendor": "Prototypist",
      "url": "https://prototypist.net/products/pre-order-dcs-mudbeam",
      "page_hints": [
-      "our guidance on Pre-Orders here: FAQ's Expected Shipping date to customers, on or before: December 31, 2026 Product Information Mudbeam is ba"
+      "our guidance on Pre-Orders here: FAQ's Expected Shipping date to customers, on or before: March 31, 2027 Product Information Mudbeam is ba"
      ]
     },
     {
@@ -2156,13 +2507,6 @@
      "page_hints": [
       "In Stock range . Please read our guidance on Group Buys here: FAQ's This Group Buy Ended: Sep 6, 2026, 10:30 pm The estimated shipping",
       "Buy Ended: Sep 6, 2026, 10:30 pm The estimated shipping date for customers, on or before: March 31, 2027 GMK Arcade is a nod to a classic"
-     ]
-    },
-    {
-     "vendor": "Delta Key Co",
-     "url": "https://deltakeyco.com/products/gmk-arcade",
-     "page_hints": [
-      "tion Est. shipping: Q1 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 17, 2026 Still in production GMK Arcade is"
      ]
     },
     {
@@ -2232,7 +2576,7 @@
      "url": "https://modedesigns.com/products/sonnet",
      "page_hints": [
       "Estimated ship date (from page data): 2027-03-31",
-      "Select Edition Black Walnut Mocha Mushroom Golden Forest Blue Mushroom Golden Beige +$10.00 Maroon Studio Light +$35.00 Estimated to Ship"
+      "Select Edition Black Walnut Mocha Mushroom Golden Forest Blue Mushroom Golden Beige +$10.00 Maroon Studio Light sold out Estimated to Ship"
      ]
     }
    ]
@@ -2245,30 +2589,6 @@
      "url": "https://oblotzky.industries/products/gmk-cyl-miami-and-tokyo-nights",
      "page_hints": [
       "a Pre-Order Limited number of units remaining Expected to ship from Germany on or before March 31st, 2027 For more information, please visi"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "gmk-cyl-evil-dolch-r2",
-   "vendors": [
-    {
-     "vendor": "Oblotzky Industries",
-     "url": "https://oblotzky.industries/products/gmk-cyl-evil-dolch-r2",
-     "page_hints": [
-      "a Pre-Order Limited number of units remaining Expected to ship from Germany on or before March 31st, 2027 For more information, please visi"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "gmk-analog-dreams-r3",
-   "vendors": [
-    {
-     "vendor": "Oblotzky Industries",
-     "url": "https://oblotzky.industries/products/gmk-cyl-analog-dreams-r3",
-     "page_hints": [
-      "a Pre-Order Limited number of units remaining Expected to ship from Germany on or before December 31st, 2026 For more information, please visi"
      ]
     }
    ]
@@ -2555,7 +2875,7 @@
      "vendor": "Switchkeys",
      "url": "https://www.switchkeys.com.au/products/neo108-keyboard-kit-pre-order",
      "page_hints": [
-      "luminium case. Includes your case, bottom weight, hot-swap PCB and plate. Pre-orders open 10 December 2026 What you’ll need ↓ View specificat"
+      "se. Includes your case, bottom weight, hot-swap PCB and plate. Open Batch 17 Orders close 2 January 2027 . Estimated shipping · March 2027"
      ]
     }
    ]
@@ -2567,7 +2887,7 @@
      "vendor": "Switchkeys",
      "url": "https://www.switchkeys.com.au/products/neo80v2-keyboard-kit-pre-order",
      "page_hints": [
-      "or your mouse. Includes your case, bottom weight, hot-swap PCB and plate. Pre-orders open 10 December 2026 What you’ll need ↓ View specificat"
+      "se. Includes your case, bottom weight, hot-swap PCB and plate. Open Batch 17 Orders close 2 January 2027 . Estimated shipping · March 2027"
      ]
     }
    ]
