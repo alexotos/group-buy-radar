@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "checked": "Scan of 119 of 160 shops (41 not Shopify); added a KeebzNCables pre-order to the Vortex TKL, removed Swagkeys from GMK CYL Liminal and an item gone from its only shop.",
+ "updated": "2026-12-28",
+ "checked": "Scan of 119 of 160 shops (41 not Shopify); added four new group buys (Bowlttleship, GMK King of the Skies, ZESTKEEBS LDK, Keybay W80) with prices checked on each shop, and removed listings that left feeds.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -341,11 +341,6 @@
      "u": "https://www.switchkeys.com.au/products/gmk-cyl-draco-group-buy"
     },
     {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-draco"
-    },
-    {
      "n": "Aiglatson Studio",
      "r": "TH",
      "u": "https://aiglatsonstudio.com/products/gmk-cyl-draco"
@@ -599,11 +594,6 @@
      "r": "US",
      "u": "https://typemachina.com/products/denim-r2",
      "p": "$130"
-    },
-    {
-     "n": "Geon Works",
-     "r": "KR",
-     "u": "https://geon.works/products/group-buy-gmk-cyl-denim-r2"
     },
     {
      "n": "iLumKB",
@@ -2262,11 +2252,6 @@
      "end": "2026-09-06"
     },
     {
-     "n": "Delta Key Co",
-     "r": "EU",
-     "u": "https://deltakeyco.com/products/gmk-arcade"
-    },
-    {
      "n": "Unikeys",
      "r": "CA",
      "u": "https://unikeyboards.com/products/gmk-cyl-arcade-keycap-set-group-buy",
@@ -3293,6 +3278,110 @@
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Back_Golden.avif?v=1797419351&width=700"
+  },
+  {
+   "id": "bowlttleship",
+   "name": "Bowlttleship Keyboard Kit",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-28",
+   "end": "2027-01-31",
+   "price": "$449.00",
+   "note": "Group buys at Bowl Keyboards, Swagkeys and Prototypist run Dec 28 – Jan 31.",
+   "added": "2026-12-28",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/bowlttleship-keyboard-kit-group-buy",
+     "end": "2027-01-31",
+     "p": "£353.33"
+    },
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/gb-bowlttleship-keyboard-kit",
+     "p": "$449.00"
+    },
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-bowl-keyboards-bowlttleship-keyboard-kit",
+     "end": "2027-01-31",
+     "p": "$449.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DSF4087-2.avif?v=1798019793&width=700"
+  },
+  {
+   "id": "gmk-king-of-the-skies",
+   "name": "GMK CYL King of the Skies",
+   "type": "keycaps",
+   "kind": "gb",
+   "start": "2026-12-28",
+   "end": "2027-02-02",
+   "price": "£106.67",
+   "note": "Prototypist group buy Dec 28 – Feb 2; the Ascension base kit is shown.",
+   "added": "2026-12-28",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-king-of-the-skies-keycap-set-group-buy",
+     "end": "2027-02-02",
+     "p": "£106.67"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMKKingoftheSkies_Ascension_BaseKit.webp?v=1798444565&width=700",
+   "ships": "Sep 2027"
+  },
+  {
+   "id": "zestkeebs-ldk",
+   "name": "ZESTKEEBS LDK Low-Profile Aluminium Keycaps",
+   "type": "keycaps",
+   "kind": "gb",
+   "end": "2027-01-08",
+   "price": "S$205.00",
+   "note": "Qwertypop group buy closes Jan 8, 2027; zFrontier pre-orders close Jan 15.",
+   "added": "2026-12-28",
+   "vendors": [
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/ldk-low-profile-aluminium-keycaps",
+     "end": "2027-01-08",
+     "p": "S$205.00"
+    },
+    {
+     "n": "zFrontier",
+     "r": "CN",
+     "u": "https://en.zfrontier.com/products/pre-order-jezail-funder-ldk-metal-low-profile-keycaps",
+     "end": "2027-01-15",
+     "p": "$139.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1674/0405/files/7-9.jpg?v=1798171521&width=700"
+  },
+  {
+   "id": "w80-kit",
+   "name": "Keybay W80 Keyboard Kit",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-26",
+   "end": "2027-01-26",
+   "price": "C$790.00",
+   "note": "Keybay group buy Dec 26 – Jan 26, limited to 100 units.",
+   "added": "2026-12-28",
+   "vendors": [
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-w80-keyboard-kit",
+     "end": "2027-01-26",
+     "p": "C$790.00"
+    }
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0715/3949/1091/files/w80banner.jpg?v=1798037542&width=700"
   }
  ]
 }
