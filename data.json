@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "checked": "Scan of 119 of 160 shops (41 not Shopify); added four new group buys (Bowlttleship, GMK King of the Skies, ZESTKEEBS LDK, Keybay W80) with prices checked on each shop, and removed listings that left feeds.",
+ "updated": "2026-12-30",
+ "checked": "Scan of Alex's main group buy shops (41 product feeds) plus product pages; Monday's full scan covered the rest.",
  "items": [
   {
    "id": "gmk-mtnu-1976",
@@ -1739,29 +1739,6 @@
    "img": "https://coffeekeys.eu/cdn/shop/files/Base_f1cc8a86-2690-42c9-afd5-a3eb1e1a25c4.png?v=1793181475&width=700"
   },
   {
-   "id": "space66-spaceforge",
-   "name": "Space66 Spaceforge",
-   "type": "keyboard",
-   "kind": "gb",
-   "start": "2026-10-07",
-   "end": "2026-10-30",
-   "price": "$349",
-   "vendors": [
-    {
-     "n": "Graystudio",
-     "r": "CN",
-     "u": "https://graystudio.club/products/gbspace66-spaceforge"
-    },
-    {
-     "n": "Unikeys",
-     "r": "CA",
-     "u": "https://unikeyboards.com/products/gray-studio-spaceforge-66-keyboard-kit-group-buy"
-    }
-   ],
-   "added": "2026-12-04",
-   "img": "https://graystudio.club/cdn/shop/files/01Quick_Silver.png?v=1791395933&width=700"
-  },
-  {
    "id": "machina-tiga-2",
    "name": "Tiga 2",
    "type": "keyboard",
@@ -1949,6 +1926,16 @@
      "n": "MonacoKeys",
      "r": "EU",
      "u": "https://monacokeys.de/products/kbdfans-onibi-deskmat-azure-lotus-core-flame"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/onibi-deskmat"
+    },
+    {
+     "n": "Thocc Exchange",
+     "r": "UK",
+     "u": "https://thoccexchange.com/products/kbd-dealer-7916582469771"
     }
    ]
   },
@@ -2180,6 +2167,11 @@
      "n": "Oblotzky Industries",
      "r": "EU",
      "u": "https://oblotzky.industries/products/gmk-cyl-zombie"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-zombie"
     }
    ]
   },
@@ -2298,6 +2290,11 @@
      "n": "KBDfans",
      "r": "CN",
      "u": "https://kbdfans.com/products/gmk-cyl-shellshocked"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-cyl-shellshocked-keycap-set-coming-soon"
     }
    ],
    "note": "KBDfans plans the group buy for January 2027."
@@ -2438,6 +2435,11 @@
      "n": "Keybay",
      "r": "CA",
      "u": "https://keybay.tech/products/gb-swg-classic-red"
+    },
+    {
+     "n": "Qwertypop",
+     "r": "SG",
+     "u": "https://qwertyqop.com/products/swg-classic-red-keycaps"
     }
    ]
   },
@@ -2975,6 +2977,16 @@
      "r": "EU",
      "u": "https://deltakeyco.com/products/nex40",
      "end": "2027-01-10"
+    },
+    {
+     "n": "Geon Works",
+     "r": "KR",
+     "u": "https://geon.works/products/group-buy-rien-nex40-barebone-kit"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/nex40-keyboard"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/FtZLGORnNjanlCxEEu1N7H8WZ8Q9.jpg-large5000.webp?v=1797059614&width=700",
@@ -3072,6 +3084,11 @@
      "r": "AU",
      "u": "https://www.switchkeys.com.au/products/neo108-keyboard-kit-pre-order",
      "p": "A$290.00"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/neo108"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/Neo108-silver-layout.jpg?v=1796857845&width=700"
@@ -3091,6 +3108,11 @@
      "r": "AU",
      "u": "https://www.switchkeys.com.au/products/neo80v2-keyboard-kit-pre-order",
      "p": "A$275.00"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/neo80v2"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0265/3169/2649/files/Neo80v2-silver-layout.jpg?v=1796857845&width=700"
@@ -3179,6 +3201,16 @@
      "r": "EU",
      "u": "https://deltakeyco.com/products/ko-onibi",
      "end": "2027-01-15"
+    },
+    {
+     "n": "Divinikey",
+     "r": "US",
+     "u": "https://divinikey.com/products/ko-onibi"
+    },
+    {
+     "n": "MonacoKeys",
+     "r": "EU",
+     "u": "https://monacokeys.de/products/kbdfans-ko-onibi"
     }
    ],
    "ships": "Q2 2027"
@@ -3205,6 +3237,13 @@
      "n": "Oblotzky Industries",
      "r": "EU",
      "u": "https://oblotzky.industries/products/gmk-cyl-rubrehose-r2-murdered-out"
+    },
+    {
+     "n": "Cafege",
+     "r": "AU",
+     "u": "https://cafege.com.au/products/group-buy-gmk-rubrehose-r2",
+     "p": "A$275",
+     "end": "2027-01-18"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/rubrehose-r2-murdered-out-07.jpg?v=1797420917&width=700",
@@ -3309,6 +3348,21 @@
      "u": "https://swagkeys.com/products/group-buy-bowl-keyboards-bowlttleship-keyboard-kit",
      "end": "2027-01-31",
      "p": "$449.00"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/bowlttleship"
+    },
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-bowlttleship-keyboard-kit"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-bowlttleship-keyboard-kit-by-bowl"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/DSF4087-2.avif?v=1798019793&width=700"
@@ -3330,6 +3384,31 @@
      "u": "https://prototypist.net/products/gmk-cyl-king-of-the-skies-keycap-set-group-buy",
      "end": "2027-02-02",
      "p": "£106.67"
+    },
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-king-of-the-skies"
+    },
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/gmk-cyl-king-of-the-skies"
+    },
+    {
+     "n": "Bowl Keyboards",
+     "r": "US",
+     "u": "https://bowlkeyboards.com/products/gb-gmk-king-of-the-skies"
+    },
+    {
+     "n": "Unikeys",
+     "r": "CA",
+     "u": "https://unikeyboards.com/products/gmk-king-of-the-skies-keycap-set"
+    },
+    {
+     "n": "Ktechs",
+     "r": "SG",
+     "u": "https://ktechs.store/products/gmk-cyl-king-of-the-skies"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMKKingoftheSkies_Ascension_BaseKit.webp?v=1798444565&width=700",
@@ -3382,6 +3461,164 @@
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0715/3949/1091/files/w80banner.jpg?v=1798037542&width=700"
+  },
+  {
+   "id": "tofu-tkl-gmk-gurokawa",
+   "name": "Tofu TKL x GMK Gurokawa",
+   "type": "keyboard",
+   "kind": "gb",
+   "start": "2026-12-29",
+   "end": "2027-01-29",
+   "price": "£275.83",
+   "ships": "Q2–Q3 2027",
+   "added": "2026-12-30",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/1_745bf651-2a7b-4788-abf9-ed0b1943a3da.jpg?v=1798541875&width=700",
+   "vendors": [
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/tofu-tkl-x-gmk-gurokawa-keyboard-kit-group-buy",
+     "end": "2027-01-29",
+     "p": "£275.83"
+    },
+    {
+     "n": "iLumKB",
+     "r": "SG",
+     "u": "https://ilumkb.com/products/group-buy-tofu-tkl-x-gmk-gurokawa",
+     "end": "2027-01-29",
+     "p": "S$495"
+    }
+   ]
+  },
+  {
+   "id": "dcs-battleship",
+   "name": "DCS Battleship",
+   "type": "keycaps",
+   "kind": "gb",
+   "start": "2026-12-28",
+   "end": "2027-01-31",
+   "ships": "Q3–Q4 2027",
+   "added": "2026-12-30",
+   "note": "DCS kit for the Bowlttleship; Pantheon's group buy runs to February 1.",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/GrassValley_Battleship_d0fb2ed5-2988-4470-bd72-2711b681b9d3.jpg?v=1797670536&width=700",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/dcs-battleship-kit"
+    },
+    {
+     "n": "Swagkeys",
+     "r": "KR",
+     "u": "https://swagkeys.com/products/group-buy-dcs-battleship-addon",
+     "end": "2027-01-31"
+    },
+    {
+     "n": "Pantheon Keys",
+     "r": "SG",
+     "u": "https://pantheonkeys.com/products/gb-dcs-battleship-abs-keycap-kit",
+     "end": "2027-02-01"
+    }
+   ]
+  },
+  {
+   "id": "gmk-mtnu-history-of-violets",
+   "name": "GMK MTNU A History of Violets",
+   "type": "keycaps",
+   "kind": "gb",
+   "soon": true,
+   "start": "2027-01-08",
+   "end": "2027-01-29",
+   "ships": "Q2 2027",
+   "added": "2026-12-30",
+   "note": "Group buy planned for January 8 to 29, 2027.",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMK_MTNU_AHOV_GBase_square.webp?v=1798518991&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-mtnu-a-history-of-violets"
+    },
+    {
+     "n": "Prototypist",
+     "r": "UK",
+     "u": "https://prototypist.net/products/gmk-mtnu-a-history-of-violets-keycap-set-coming-soon"
+    }
+   ]
+  },
+  {
+   "id": "gmk-cyl-nusignal",
+   "name": "GMK CYL nuSignal",
+   "type": "keycaps",
+   "kind": "ic",
+   "added": "2026-12-30",
+   "note": "Interest check; a 2027 run depends on interest.",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/nusignalbasesquare.webp?v=1798448265&width=700",
+   "vendors": [
+    {
+     "n": "KBDfans",
+     "r": "CN",
+     "u": "https://kbdfans.com/products/gmk-cyl-nusignal"
+    }
+   ]
+  },
+  {
+   "id": "dcs-at",
+   "name": "DCS AT",
+   "type": "keycaps",
+   "kind": "gb",
+   "soon": true,
+   "start": "2027-01-14",
+   "end": "2027-02-15",
+   "added": "2026-12-30",
+   "note": "Group buy January 14 to February 15, 2027 at Delta Key Co.",
+   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/Silver_Top_View_Bowlttleship_Render_MiKeyDigit.jpg?v=1798487166&width=700",
+   "vendors": [
+    {
+     "n": "Delta Key Co",
+     "r": "EU",
+     "u": "https://deltakeyco.com/products/dcs-at",
+     "end": "2027-02-15"
+    }
+   ]
+  },
+  {
+   "id": "matrix-solo60",
+   "name": "Matrix Lab SOLO60",
+   "type": "keyboard",
+   "kind": "preorder",
+   "end": "2027-01-03",
+   "price": "C$479",
+   "ships": "Late January 2027",
+   "added": "2026-12-30",
+   "img": "https://cdn.shopify.com/s/files/1/0633/6151/5715/files/2-_-LightBlue.webp?v=1798093518&width=700",
+   "vendors": [
+    {
+     "n": "Toronto Keyboard Man",
+     "r": "CA",
+     "u": "https://torontokeyboardman.ca/products/matrix-lab-solo-60-keyboard-case-kit",
+     "end": "2027-01-03"
+    }
+   ]
+  },
+  {
+   "id": "chien-chaud",
+   "name": "Chien Chaud (desk hot dog)",
+   "type": "accessory",
+   "kind": "gb",
+   "start": "2026-12-22",
+   "end": "2027-01-22",
+   "ships": "Q2 2027",
+   "added": "2026-12-30",
+   "img": "https://cdn.shopify.com/s/files/1/0715/3949/1091/files/19_8c211ed5-13b3-4667-b8e5-148706d4778e.jpg?v=1797646604&width=700",
+   "vendors": [
+    {
+     "n": "Keybay",
+     "r": "CA",
+     "u": "https://keybay.tech/products/gb-chien-chaud-a-hot-dog-for-your-desk",
+     "end": "2027-01-22"
+    }
+   ]
   }
  ]
 }
