@@ -756,22 +756,6 @@
    "ships": "Q2 2027"
   },
   {
-   "id": "kch-spellbook",
-   "name": "KCH Spellbook",
-   "type": "keycaps",
-   "kind": "preorder",
-   "price": "$70",
-   "added": "2026-12-04",
-   "vendors": [
-    {
-     "n": "NovelKeys",
-     "r": "US",
-     "u": "https://novelkeys.com/collections/top-dogs/products/kch-spellbook-keycaps"
-    }
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/Spellbook_Keyreative-TILE.jpg?v=1794850129&width=700"
-  },
-  {
    "id": "gmk-varenye",
    "name": "GMK CYL Varenye",
    "type": "keycaps",
@@ -795,7 +779,8 @@
      "u": "https://prototypist.net/products/gmk-cyl-varenye-keycap-set-pre-order"
     }
    ],
-   "img": "https://deltakeyco.com/cdn/shop/files/frog-wide.webp?v=1788488048&width=700"
+   "img": "https://deltakeyco.com/cdn/shop/files/frog-wide.webp?v=1788488048&width=700",
+   "ships": "Q1 2027"
   },
   {
    "id": "kkb-cobalt",
@@ -1079,7 +1064,8 @@
     }
    ],
    "note": "NovelKeys closed Nov 27; still open at Oblotzky and iLumkb.",
-   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/05-gmk-beige-boogaloo-manta-gallery.jpg?v=1793918397&width=700"
+   "img": "https://cdn.shopify.com/s/files/1/3099/8088/files/05-gmk-beige-boogaloo-manta-gallery.jpg?v=1793918397&width=700",
+   "ships": "Q2 2027"
   },
   {
    "id": "seal80-night",
@@ -2227,7 +2213,8 @@
      "r": "EU",
      "u": "https://oblotzky.industries/products/dcs-mudbeam"
     }
-   ]
+   ],
+   "ships": "Q1 2027"
   },
   {
    "id": "gmk-cyl-arcade",
@@ -2945,6 +2932,13 @@
      "r": "KR",
      "u": "https://geon.works/products/group-buy-keycult-wrist-rests-r2",
      "p": "from $70.00"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/keycult-wrist-rests-r2",
+     "end": "2027-01-01",
+     "p": "$70"
     }
    ],
    "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/Keycult_Wrist_Rest_Main_Image_New.png?v=1796986324&width=700",
@@ -3487,6 +3481,13 @@
      "u": "https://ilumkb.com/products/group-buy-tofu-tkl-x-gmk-gurokawa",
      "end": "2027-01-29",
      "p": "S$495"
+    },
+    {
+     "n": "NovelKeys",
+     "r": "US",
+     "u": "https://novelkeys.com/products/tofu-tkl-x-gmk-gurokawa",
+     "end": "2027-01-29",
+     "p": "$378"
     }
    ]
   },
