@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T21:40:46+00:00",
+ "generated": "2026-12-30T18:17:20+00:00",
  "since": "2026-12-27",
- "keyword_since": "2026-12-14",
+ "keyword_since": "2026-12-16",
  "vendors_total": 160,
  "vendors_ok": 119,
  "failed": [
@@ -213,9 +213,62 @@
  ],
  "candidates": [
   {
+   "name": "Tofu TKL x GMK Gurokawa Keyboard Kit (Group Buy)",
+   "new": true,
+   "published": "2026-12-30",
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/1_745bf651-2a7b-4788-abf9-ed0b1943a3da.jpg?v=1798541875&width=700",
+   "date_hints": [],
+   "vendors": [
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "Tofu TKL x GMK Gurokawa Keyboard Kit (Group Buy)",
+     "url": "https://prototypist.net/products/tofu-tkl-x-gmk-gurokawa-keyboard-kit-group-buy",
+     "price_raw": "275.83",
+     "published": "2026-12-29",
+     "tags": [
+      "Live GB"
+     ],
+     "page_hints": [
+      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 29, 2026, 9:00 am Group Buy end date: Jan",
+      "p Buy end date: Jan 29, 2027, 11:59 pm Expected shipping date to customers, on or before: September 30, 2027 Please read our guidance on Group"
+     ]
+    },
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "Tofu TKL x GMK Gurokawa Keyboard Kit Addons (Group Buy)",
+     "url": "https://prototypist.net/products/tofu-tkl-x-gmk-gurokawa-keyboard-kit-addons-group-buy",
+     "price_raw": "7.50",
+     "published": "2026-12-29",
+     "tags": [
+      "Live GB"
+     ],
+     "page_hints": [
+      "actured. This product will ship at a later date, as detailed below. Group Buy start date: Dec 29, 2026, 9:00 am Group Buy end date: Jan",
+      "p Buy end date: Jan 29, 2027, 11:59 pm Expected shipping date to customers, on or before: September 30, 2027 Please read our guidance on Group"
+     ]
+    },
+    {
+     "vendor": "iLumKB",
+     "r": "SG",
+     "title": "[Group Buy] Tofu TKL x GMK Gurokawa",
+     "url": "https://ilumkb.com/products/group-buy-tofu-tkl-x-gmk-gurokawa",
+     "price_raw": "495.00",
+     "published": "2026-12-30",
+     "tags": [
+      "live"
+     ],
+     "page_hints": [
+      "lor: Pink Pink Teal Layout: WK WK WKL Add to cart Tofu TKL × GMK Gurokawa Group Buy Date: Dec 29, 2026 - Jan 29, 2027 ETA: Q2 2027 Front"
+     ]
+    }
+   ]
+  },
+  {
    "name": "DCS Battleship Kit (Group-Buy)",
    "new": true,
-   "published": "2026-12-28",
+   "published": "2026-12-29",
    "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/GrassValley_Battleship_d0fb2ed5-2988-4470-bd72-2711b681b9d3.jpg?v=1797670536&width=700",
    "date_hints": [],
    "vendors": [
@@ -247,6 +300,66 @@
      "page_hints": [
       "leship - 8K boards (8K nav cluster) - AT boards (macro columns) GB DATE AND PRICING Date: December 28th 2026 - January 31st 2027 (23:59 KST) De"
      ]
+    },
+    {
+     "vendor": "Pantheon Keys",
+     "r": "SG",
+     "title": "[GB] DCS Battleship ABS Keycap Kit",
+     "url": "https://pantheonkeys.com/products/gb-dcs-battleship-abs-keycap-kit",
+     "price_raw": "48.00",
+     "published": "2026-12-29",
+     "tags": [
+      "DCS Battleship"
+     ],
+     "page_hints": [
+      "tsApp Share on WhatsApp E-mail Share by Email Need help? Pairs well with Groupbuy Period: 29th December - 1st February Estimated Fulfilment: Q3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GMK MTNU A History of Violets",
+   "new": true,
+   "published": "2026-12-30",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMK_MTNU_AHOV_GBase_square.webp?v=1798518991&width=700",
+   "date_hints": [
+    "The group buy is planned to open on 8 January"
+   ],
+   "vendors": [
+    {
+     "vendor": "KBDfans",
+     "r": "CN",
+     "title": "GMK MTNU A History of Violets",
+     "url": "https://kbdfans.com/products/gmk-mtnu-a-history-of-violets",
+     "price_raw": null,
+     "published": "2026-12-29",
+     "tags": [
+      "coming soon",
+      "GMK Keycaps",
+      "Group Buy",
+      "MTNU",
+      "New arrival"
+     ],
+     "page_hints": [
+      "0 $23.00 → On sale Rainbow MDA Profile keycaps set $9.90 $23.00 → From the blog Journal · Dec 18, 2026 Chronos R4 Pre-order Cancellation",
+      "cancel and refund unshipped Chronos R4 pre-orders. 我们将取消尚未发货的 Chronos R4 预... → Journal · Dec 14, 2026 TOFU UNIVERSE — How a 60% Keyboar",
+      "ibility: Cherry MX and MX clones Kits: Grand Base, TKL Base, Alert Accent Update GB date: January 8, 2027 - January 29, 2027 ETA: Q2 2027 I"
+     ]
+    },
+    {
+     "vendor": "Prototypist",
+     "r": "UK",
+     "title": "GMK MTNU A History of Violets Keycap Set (Coming Soon)",
+     "url": "https://prototypist.net/products/gmk-mtnu-a-history-of-violets-keycap-set-coming-soon",
+     "price_raw": null,
+     "published": "2026-12-30",
+     "tags": [
+      "Coming Soon"
+     ],
+     "page_hints": [
+      "iews Group Buy Information Group Buy start date: Jan 8, 2027, 9:00 am Group Buy end date: Jan 29, 2027, 11:59 pm Expected shipping date",
+      "ven more. It's not a phase, Mother; it's a lifestyle. The group buy is planned to open on 8 January. Kits and pricing will be confirmed at l"
+     ]
     }
    ]
   },
@@ -265,7 +378,8 @@
      "price_raw": "29.00",
      "published": "2026-12-28",
      "tags": [
-      "ABS Keycaps"
+      "ABS Keycaps",
+      "Group Buy keycaps"
      ],
      "page_hints": [
       "ts: 7 Designer(s): Bowl Keyboards, Basil, BordDesign, NoNumbers GB DATE AND PRICING Date: December 28th - January 31st Delivery Estimate: Q3 20"
@@ -281,6 +395,39 @@
      "tags": [],
      "page_hints": [
       "ts: 7 Designer(s): Bowl Keyboards, Basil, BordDesign, NoNumbers GB DATE AND PRICING Date: December 28th - January 31st Delivery Estimate: Q3 20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GMK CYL nuSignal",
+   "new": true,
+   "published": "2026-12-29",
+   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/nusignalbasesquare.webp?v=1798448265&width=700",
+   "date_hints": [
+    "December 2, 2026: Alt Mods now supports HHKB layouts and mixes standard labels with signal-themed legends",
+    "In the Novelties kit, the smaller legends on Z, X and C form the date December 11, 2017"
+   ],
+   "vendors": [
+    {
+     "vendor": "KBDfans",
+     "r": "CN",
+     "title": "GMK CYL nuSignal",
+     "url": "https://kbdfans.com/products/gmk-cyl-nusignal",
+     "price_raw": null,
+     "published": "2026-12-29",
+     "tags": [
+      "CYL",
+      "GMK Keycaps",
+      "Group Buy",
+      "Interest Check",
+      "Keycaps"
+     ],
+     "page_hints": [
+      "0 $23.00 → On sale Rainbow MDA Profile keycaps set $9.90 $23.00 → From the blog Journal · Dec 18, 2026 Chronos R4 Pre-order Cancellation",
+      "cancel and refund unshipped Chronos R4 pre-orders. 我们将取消尚未发货的 Chronos R4 预... → Journal · Dec 14, 2026 TOFU UNIVERSE — How a 60% Keyboar",
+      "lties and Numpad Update Status: Interest check Group buy: A 2027 run depends on interest. December 18, 2026: baucts redrew the Novelties kit",
+      "Transmit” on Enter. In the Novelties kit, the smaller legends on Z, X and C form the date December 11, 2017. IC form Interest check form Keyb"
      ]
     }
    ]
@@ -398,80 +545,33 @@
    ]
   },
   {
-   "name": "[Group Buy] MERISI Longhi Add-ons",
-   "new": false,
-   "published": "2026-12-15",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_738153db-37d8-4502-8a0c-9c0bdabd9381.png?v=1797300355&width=700",
+   "name": "[Preorder]Matrix Lab SOLO60 Keyboard Case Kit",
+   "new": true,
+   "published": "2026-12-27",
+   "img": "https://cdn.shopify.com/s/files/1/0633/6151/5715/files/2-_-LightBlue.webp?v=1798093518&width=700",
    "date_hints": [],
    "vendors": [
     {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] MERISI Longhi Add-ons",
-     "url": "https://geon.works/products/group-buy-merisi-longhi-add-ons",
-     "price_raw": "62.00",
-     "published": "2026-12-15",
-     "tags": []
-    },
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] MERISI Longhi Barebone Kit",
-     "url": "https://geon.works/products/group-buy-merisi-longhi-barebone-kit",
-     "price_raw": "675.00",
-     "published": "2026-12-15",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "[Preorder] QK60 HE 60% Hall Effect Gaming Keyboard Fully Assembled",
-   "new": false,
-   "published": "2026-12-24",
-   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/1_5631526b-f019-429c-a2aa-6b92a6560780.jpg?v=1797969517&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Qwertypop",
-     "r": "SG",
-     "title": "[Preorder] QK60 HE 60% Hall Effect Gaming Keyboard Fully Assembled",
-     "url": "https://qwertyqop.com/products/qk60-he-hall-effect-gaming-keyboard-fully-assembled",
-     "price_raw": "210.00",
-     "published": "2026-12-24",
+     "vendor": "Toronto Keyboard Man",
+     "r": "CA",
+     "title": "[Preorder]Matrix Lab SOLO60 Keyboard Case Kit",
+     "url": "https://torontokeyboardman.ca/products/matrix-lab-solo-60-keyboard-case-kit",
+     "price_raw": "479.00",
+     "published": "2026-12-27",
      "tags": [
-      "keyboard",
-      "keyboards",
-      "qq-category-keyboards",
-      "qq-subcategory-prebuilt-keyboards"
+      "60%",
+      "Aluminum",
+      "GH60",
+      "Hall Effect",
+      "Keyboard Case",
+      "Matrix Lab",
+      "no-coupon",
+      "Wooting 60HE"
      ],
      "page_hints": [
-      "Hall Effect Gaming Keyboard Fully Assembled – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Preorder] QK60 Case Kit",
-   "new": false,
-   "published": "2026-12-24",
-   "img": "https://cdn.shopify.com/s/files/1/0557/7673/9497/files/Case_Kit_Meteorite_Grey.jpg?v=1797969832&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Qwertypop",
-     "r": "SG",
-     "title": "[Preorder] QK60 Case Kit",
-     "url": "https://qwertyqop.com/products/qk60-he-case-kit",
-     "price_raw": "115.00",
-     "published": "2026-12-24",
-     "tags": [
-      "keyboard",
-      "keyboards",
-      "qq-category-keyboards",
-      "qq-subcategory-custom-keyboard-kits"
-     ],
-     "page_hints": [
-      "QK60 Case Kit – qwertyqop Skip to content QQ 不在 Sale! Ends Jan 3 at 11:59 PM SGT Group Buys Limited rele"
+      "ab [Preorder]Matrix Lab SOLO60 Keyboard Case Kit $479.00 CAD Pre-order: Estimated to ship 2027-01-31 Pre-order closes in -- Days -- Hours --",
+      "Hours -- Min -- Sec Ends Jan 3, 2027 at 12:00 AM ET Pre-order closed This pre-order ended Jan 3, 2027 at 12:00 AM ET. Total add-ons: Pr",
+      "d-ons: Preorder Notice This item is available for preorder and is expected to ship around 2027-01-31 . Please note that estimated shipping d"
      ]
     }
    ]
@@ -511,7 +611,7 @@
    ]
   },
   {
-   "name": "Keygeek Y3X Linear Switch [Pre-Order]",
+   "name": "Keygeek Y3X Linear Switch",
    "new": false,
    "published": "2026-12-23",
    "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103818941_image.png?v=1798104001&width=700",
@@ -520,23 +620,19 @@
     {
      "vendor": "Neo Macro",
      "r": "IN",
-     "title": "Keygeek Y3X Linear Switch [Pre-Order]",
+     "title": "Keygeek Y3X Linear Switch",
      "url": "https://neomacro.in/products/keygeek-y3x-linear-switch-pre-order",
      "price_raw": "250.00",
      "published": "2026-12-23",
      "tags": [
       "linear",
-      "MX",
-      "PreOrder"
-     ],
-     "page_hints": [
-      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES The Y3X has a sp"
+      "MX"
      ]
     }
    ]
   },
   {
-   "name": "Keygeek Y3 Linear Switch [Pre-Order]",
+   "name": "Keygeek Y3 Linear Switch",
    "new": false,
    "published": "2026-12-23",
    "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103800848_image.png?v=1798104130&width=700",
@@ -545,23 +641,19 @@
     {
      "vendor": "Neo Macro",
      "r": "IN",
-     "title": "Keygeek Y3 Linear Switch [Pre-Order]",
+     "title": "Keygeek Y3 Linear Switch",
      "url": "https://neomacro.in/products/keygeek-y3-linear-switch-pre-order",
      "price_raw": "240.00",
      "published": "2026-12-23",
      "tags": [
       "linear",
-      "MX",
-      "PreOrder"
-     ],
-     "page_hints": [
-      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES A smooth, deep l"
+      "MX"
      ]
     }
    ]
   },
   {
-   "name": "Keygeek Y2 Linear Switch [Pre-Order]",
+   "name": "Keygeek Y2 Linear Switch",
    "new": false,
    "published": "2026-12-23",
    "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103404124_image.png?v=1798104131&width=700",
@@ -570,23 +662,19 @@
     {
      "vendor": "Neo Macro",
      "r": "IN",
-     "title": "Keygeek Y2 Linear Switch [Pre-Order]",
+     "title": "Keygeek Y2 Linear Switch",
      "url": "https://neomacro.in/products/keygeek-y2-linear-switch-pre-order",
      "price_raw": "340.00",
      "published": "2026-12-23",
      "tags": [
       "linear",
-      "MX",
-      "PreOrder"
-     ],
-     "page_hints": [
-      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES Designed by MZ S"
+      "MX"
      ]
     }
    ]
   },
   {
-   "name": "TTC Bluish White Silent Tactile Switch [Pre-Order]",
+   "name": "TTC Bluish White Silent Tactile Switch",
    "new": false,
    "published": "2026-12-23",
    "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103378612_image.png?v=1798104131&width=700",
@@ -595,18 +683,14 @@
     {
      "vendor": "Neo Macro",
      "r": "IN",
-     "title": "TTC Bluish White Silent Tactile Switch [Pre-Order]",
+     "title": "TTC Bluish White Silent Tactile Switch",
      "url": "https://neomacro.in/products/ttc-bluish-white-silent-tactile-switch-pre-order",
      "price_raw": "370.00",
      "published": "2026-12-23",
      "tags": [
       "MX",
-      "PreOrder",
       "silent",
       "tactile"
-     ],
-     "page_hints": [
-      "Please check all details before placing an order. ETA : Expected to start shipping by mid-January 1 QUANTITY = 10 SWITCHES Specifications:"
      ]
     }
    ]
@@ -926,29 +1010,6 @@
    ]
   },
   {
-   "name": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
-   "new": false,
-   "published": "2026-12-15",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/3002148aabef8a6bbf70d1b29a5a738c.jpg?v=1797324882&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Pantheon Keys",
-     "r": "SG",
-     "title": "[Preorder] REALFORCE x Mobile Suit Gundam GX1 Plus Keyboard",
-     "url": "https://pantheonkeys.com/products/po-realforce-x-gundam-gx1-keyboard",
-     "price_raw": "435.00",
-     "published": "2026-12-15",
-     "tags": [
-      "Gundam GX1"
-     ],
-     "page_hints": [
-      "tsApp Share on WhatsApp E-mail Share by Email Need help? Pairs well with Groupbuy Period: 15th December - 31st January 2027 Estimated Fulfilmen"
-     ]
-    }
-   ]
-  },
-  {
    "name": "Russ.Works Rin60 R2 Accessories – Group Buy",
    "new": false,
    "published": "2026-12-10",
@@ -1035,31 +1096,6 @@
      "page_hints": [
       "es are estimates and may change due to unexpected events. Group Buy dates Pre-order Date: July 7th, 2026 Pre-order End Date: July 24th, 20",
       "rder / not in stock and have read the estimated timeline below. Timeline: Pre-order Date: July 7th, 2026 Pre-order End Date: July 24th, 20"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Kraze 65 Keyboard Kit [Extras Pre-Order]",
-   "new": false,
-   "published": "2026-06-01",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/kraze_34_copy_ff4773b2-2828-4d6d-b6ee-c93b85a8704f.png?v=1780979962&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "Kraze 65 Keyboard Kit [Extras Pre-Order]",
-     "url": "https://unikeyboards.com/products/gb-kraze-65-keyboard-kit",
-     "price_raw": "85.00",
-     "published": "2026-06-01",
-     "tags": [
-      "Custom Keyboard"
-     ],
-     "page_hints": [
-      "melines are estimates and may change due to unexpected events. Group Buy dates Group Buy: June 8 – June 30, 2026 Pre-order ends once all",
-      "ated timeline below. Timeline: Extras Pre-Order: Untill Allocated Units Sell Out GB Date: June 8 - July 12, 2026 Estimated Shipping Date",
-      "60A PCBsnap Packaging Box PCBs (If purchased) Screws and accessories Timeline: Groupbuy: Jun 8th - Jun 30th 2026 Shipping to vendors: Q4"
      ]
     }
    ]
@@ -1164,7 +1200,7 @@
       "es are estimates and may change due to unexpected events. Group Buy dates Pre-order Date: October 10th, 2025 Pre-order End Date: October 30th",
       "5 Pre-order ends once allocated units sell out. Shipping update Estimated Shipping Date : November 30th, 2025 Cancellation, refund & return pol",
       "rder / not in stock and have read the estimated timeline below. Timeline: Pre-order Date: October 10th, 2025 Pre-order End Date: October 30th",
-      "r Date: October 10th, 2025 Pre-order End Date: October 30th 2025 Estimated Shipping Date: November 30th, 2025 KEYBOARD SCIENCE Mio Soda P... De"
+      "r Date: October 10th, 2025 Pre-order End Date: October 30th 2025 Estimated Shipping Date: November 30th, 2025 Back-in-stock alert KEYBOARD SCIE"
      ]
     }
    ]
@@ -1204,6 +1240,19 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/GMK_Badges_Authorized-Vendor_color.jpg?v=1790759845&width=700",
    "item_id": "gmk-cyl-zombie"
+  },
+  {
+   "vendor": "Prototypist",
+   "r": "UK",
+   "title": "GMK CYL Shellshocked Keycap Set (Coming Soon)",
+   "url": "https://prototypist.net/products/gmk-cyl-shellshocked-keycap-set-coming-soon",
+   "published": "2026-12-30",
+   "new": true,
+   "tags": [
+    "Coming Soon"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0252/3958/4834/files/GMK_CYL_Shellshocked_Desk_CTKL_Wide.png?v=1798622481&width=700",
+   "item_id": "gmk-cyl-shellshocked"
   },
   {
    "vendor": "Delta Key Co",
@@ -1337,6 +1386,19 @@
    "item_id": "gmk-king-of-the-skies"
   },
   {
+   "vendor": "Pantheon Keys",
+   "r": "SG",
+   "title": "[GB] Bowlttleship Keyboard Kit by Bowl",
+   "url": "https://pantheonkeys.com/products/gb-bowlttleship-keyboard-kit-by-bowl",
+   "published": "2026-12-29",
+   "new": true,
+   "tags": [
+    "bowlttleship"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Silver_WK_8K_Bowlttleship_Render_MiKeyDigit.jpg?v=1798457712&width=700",
+   "item_id": "bowlttleship"
+  },
+  {
    "vendor": "Divinikey",
    "r": "US",
    "title": "KBDfans Ko-Onibi 60% Keyboard kit",
@@ -1381,26 +1443,19 @@
    "item_id": "rien-nex40"
   },
   {
-   "vendor": "Divinikey",
-   "r": "US",
-   "title": "SWG Classic Red Keycaps",
-   "url": "https://divinikey.com/products/swg-classic-red-keycaps",
-   "published": "2026-04-03",
-   "new": false,
+   "vendor": "Unikeys",
+   "r": "CA",
+   "title": "GMK King Of The Skies Keycap Set",
+   "url": "https://unikeyboards.com/products/gmk-king-of-the-skies-keycap-set",
+   "published": "2026-12-28",
+   "new": true,
    "tags": [
-    "ABS Keycaps",
-    "Cherry Profile",
-    "Discountable",
-    "Doubleshot ABS Keycaps",
-    "Global-e Preorder",
-    "In-Stock",
-    "Live",
-    "New Arrival",
-    "Swagkeys",
-    "SWG"
+    "ABS Keycap",
+    "GMK",
+    "Keycap"
    ],
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/swg-classic-red-keycaps-4189410.webp?v=1775505429&width=700",
-   "item_id": "swg-classic-red"
+   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/gmk-king-of-the-skies-render-6.jpg?v=1798494828&width=700",
+   "item_id": "gmk-king-of-the-skies"
   },
   {
    "vendor": "KeebzNCables",
@@ -1578,10 +1633,10 @@
  "img_fill": [],
  "recent_other": [
   {
-   "vendor": "KBDfans",
-   "title": "Tofu65 3.0 Configurator",
-   "url": "https://kbdfans.com/products/tofu65-3-0-configurator",
-   "published": "2026-12-28"
+   "vendor": "NovelKeys",
+   "title": "Tofu TKL x GMK Gurokawa",
+   "url": "https://novelkeys.com/products/tofu-tkl-x-gmk-gurokawa",
+   "published": "2026-12-29"
   },
   {
    "vendor": "Prototypist",
@@ -1590,10 +1645,88 @@
    "published": "2026-12-28"
   },
   {
+   "vendor": "Deskhero",
+   "title": "Neo x HMX Azure Linear Switch",
+   "url": "https://deskhero.ca/products/neo-x-hmx-azure-linear-switch",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Pantheon Keys",
+   "title": "Mintcaps Maillard PBT Keycap Set",
+   "url": "https://pantheonkeys.com/products/mintcaps-maillard-pbt-keycap-set",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Pantheon Keys",
+   "title": "MMD Nova60 Aluminium Keyboard Case",
+   "url": "https://pantheonkeys.com/products/mmd-nova60-aluminium-keyboard-case",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "Moondrop Position Gaming IEM",
+   "url": "https://torontokeyboardman.ca/products/moondrop-position-gaming-iem",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "Moondrop GM-01 PRO Gaming Maestro Wireless Headset",
+   "url": "https://torontokeyboardman.ca/products/moondrop-gm-01-pro-gaming-maestro-wireless-headset",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "G-Wolves HTS Plus 8K Wireless Gaming Mouse",
+   "url": "https://torontokeyboardman.ca/products/g-wolves-hts-plus-8k-wireless-gaming-mouse",
+   "published": "2026-12-27"
+  },
+  {
    "vendor": "Toronto Keyboard Man",
    "title": "Pulsar Susanto-X Gaming Mouse – Pro Series",
    "url": "https://torontokeyboardman.ca/products/pulsar-susanto-x-gaming-mouse-pro-series",
    "published": "2026-12-27"
+  },
+  {
+   "vendor": "Toronto Keyboard Man",
+   "title": "G-Wolves LYCAN 8K Wireless Gaming Mouse",
+   "url": "https://torontokeyboardman.ca/products/g-wolves-lycan-8k-wireless-gaming-mouse",
+   "published": "2026-12-27"
+  },
+  {
+   "vendor": "3dKeycap",
+   "title": "DES Keycap Set for Moonlander",
+   "url": "https://3dkeycap.com/products/des-keycap-set-for-moonlander",
+   "published": "2026-12-29"
+  },
+  {
+   "vendor": "Mechanical Keyboards",
+   "title": "Binepad BNK8 AI Ready Macro Pad Keyboard",
+   "url": "https://mechanicalkeyboards.com/products/binepad-bnk8-ai-ready-macro-pad-keyboard",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "NUT21 Aluminium Mechanical Keyboard Numpad",
+   "url": "https://ozokeyboards.com/products/weikav-nut21-all-aluminium-custom-numeric-keypad-wireless-mechanical-keyboard-gaming-esports-portable-bluetooth",
+   "published": "2026-12-29"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "F75 HE Hall Effect Tri-Mode Gaming Keyboard",
+   "url": "https://ozokeyboards.com/products/aula-f75-he-hall-effect-tri-mode-gaming-keyboard",
+   "published": "2026-12-29"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "VEGA108 Aluminium Mechanical Keyboard (Prebuilt / Barebone kit)",
+   "url": "https://ozokeyboards.com/products/vega108-aluminium-mechanical-keyboard-prebuilt-barebone-kit",
+   "published": "2026-12-29"
+  },
+  {
+   "vendor": "OZO Keyboards",
+   "title": "Blue Tear Silent Linear Switches",
+   "url": "https://ozokeyboards.com/products/ktt-x-off-studio-blue-tear-silent-linear-switches",
+   "published": "2026-12-29"
   },
   {
    "vendor": "MonacoKeys",
@@ -1620,16 +1753,46 @@
    "published": "2026-12-28"
   },
   {
+   "vendor": "Coffeekeys",
+   "title": "Keychron M7 - 8000 Hz polling rate",
+   "url": "https://coffeekeys.eu/products/keychron-m7-8000-hz-polling-rate",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Coffeekeys",
+   "title": "Keychron M3 - PixArt 3311",
+   "url": "https://coffeekeys.eu/products/keychron-m3-pixart-3311",
+   "published": "2026-12-30"
+  },
+  {
    "vendor": "Qwertypop",
    "title": "KBS Space Odyssey Deskmat",
    "url": "https://qwertyqop.com/products/kbs-space-odyssey-deskmat",
    "published": "2026-12-28"
   },
   {
+   "vendor": "Chosfox",
+   "title": "Add-to-cart link",
+   "url": "https://chosfox.com/products/add-to-cart-link",
+   "published": "2026-12-30"
+  },
+  {
+   "vendor": "Chosfox",
+   "title": "Chosfox X Masro | Geonix Rev.2.5 Desert Titanium",
+   "url": "https://chosfox.com/products/chosfox-x-masro-40-layout-geonix-rev-2-5-desert-titanium",
+   "published": "2026-12-29"
+  },
+  {
    "vendor": "KeyPro",
    "title": "Evoworks Evo75",
    "url": "https://keyprokb.com/products/evoworks-evo75-1",
    "published": "2026-12-28"
+  },
+  {
+   "vendor": "Neo Macro",
+   "title": "4-Switch Keychain",
+   "url": "https://neomacro.in/products/4-switch-keychain",
+   "published": "2026-12-30"
   }
  ],
  "gone": [],
@@ -1919,7 +2082,7 @@
      "vendor": "Coffeekeys",
      "url": "https://coffeekeys.eu/products/group-buy-gmk-rainy-day-r3",
      "page_hints": [
-      "Stonewash - Esaurito Worldwide shipping Quantità − + Aggiungi al carrello Date Group Buy: 02/10 - 02/11 Consegna Stimata: Marzo 2027 In"
+      "Stonewash - Esaurito - Esaurito Worldwide shipping Quantità − + Esaurito Date Group Buy: 02/10 - 02/11 Consegna Stimata: Marzo 2027 In"
      ]
     }
    ]
@@ -2286,8 +2449,7 @@
      "vendor": "Unikeys",
      "url": "https://unikeyboards.com/products/gmk-cyl-arcade-keycap-set-group-buy",
      "page_hints": [
-      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates July 29, 2026 to August 29, 2026 Pre-order ends",
-      "pre-order / not in stock and have read the estimated timeline below. Timeline Group Buy: July 29, 2026 to August 29, 2026 Estimated ship"
+      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates July 29, 2026 to August 29, 2026 Pre-order ends"
      ]
     },
     {
@@ -2322,7 +2484,8 @@
      "url": "https://kbdfans.com/products/gmk-cyl-shellshocked",
      "page_hints": [
       "0 $23.00 → On sale Rainbow MDA Profile keycaps set $9.90 $23.00 → From the blog Journal · Dec 18, 2026 Chronos R4 Pre-order Cancellation",
-      "cancel and refund unshipped Chronos R4 pre-orders. 我们将取消尚未发货的 Chronos R4 预... → Journal · Dec 14, 2026 TOFU UNIVERSE — How a 60% Keyboar"
+      "cancel and refund unshipped Chronos R4 pre-orders. 我们将取消尚未发货的 Chronos R4 预... → Journal · Dec 14, 2026 TOFU UNIVERSE — How a 60% Keyboar",
+      "'s all up to you to demonstrate that Turtle Power! So, who you gonna rep? Update GB date: January 8, 2027 - January 29, 2027 ETA: Q2 2027 S"
      ]
     }
    ]
