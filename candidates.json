@@ -1,14 +1,104 @@
 {
- "generated": "2026-12-31T12:42:06+00:00",
- "since": "2026-12-29",
+ "generated": "2026-12-31T18:58:47+00:00",
+ "since": "2026-12-30",
  "keyword_since": "2026-12-17",
  "vendors_total": 160,
- "vendors_ok": 119,
+ "vendors_ok": 0,
  "failed": [
+  {
+   "n": "NovelKeys",
+   "d": "novelkeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "CannonKeys",
+   "d": "cannonkeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KBDfans",
+   "d": "kbdfans.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Prototypist",
+   "d": "prototypist.net",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Delta Key Co",
+   "d": "deltakeyco.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Omnitype",
+   "d": "omnitype.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Keybay",
+   "d": "keybay.tech",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Swagkeys",
+   "d": "swagkeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Oblotzky Industries",
+   "d": "oblotzky.industries",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Geon Works",
+   "d": "geon.works",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "iLumKB",
+   "d": "ilumkb.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Deskhero",
+   "d": "deskhero.ca",
+   "error": "HTTP 403"
+  },
   {
    "n": "Kinetic Labs",
    "d": "kineticlabs.com",
    "error": "HTTP 404"
+  },
+  {
+   "n": "Mode Designs",
+   "d": "modedesigns.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Bowl Keyboards",
+   "d": "bowlkeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Wuque Studio",
+   "d": "shop.wuquestudio.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Qwertykeys",
+   "d": "qwertykeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Meletrix",
+   "d": "meletrix.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Mechboards",
+   "d": "mechboards.co.uk",
+   "error": "HTTP 403"
   },
   {
    "n": "Yushakobo",
@@ -16,14 +106,124 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Pantheon Keys",
+   "d": "pantheonkeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Aiglatson Studio",
+   "d": "aiglatsonstudio.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "zFrontier",
+   "d": "en.zfrontier.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Kibou",
+   "d": "kibou.store",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Type Machina",
+   "d": "typemachina.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Divinikey",
+   "d": "divinikey.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Unikeys",
+   "d": "unikeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Minokeys",
+   "d": "minokeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Switchkeys",
+   "d": "www.switchkeys.com.au",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KeebzNCables",
+   "d": "www.keebzncables.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Cafege",
+   "d": "cafege.com.au",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Monstargear",
    "d": "www.monstargears.com",
    "error": "HTTP 404"
   },
   {
+   "n": "Keyspresso",
+   "d": "keyspresso.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "HypeKeyboards",
+   "d": "hypekeyboards.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "BeaverKeys",
+   "d": "beaverkeys.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Zeal",
+   "d": "zealpc.net",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "ApexKeyboards",
+   "d": "www.apexkeyboards.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Vintkeys",
+   "d": "vintkeys.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Mech Land",
+   "d": "mech.land",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "RNDKBD",
+   "d": "rndkbd.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Shockport",
+   "d": "shockport.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Osume Keys",
+   "d": "osume.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Feng Studio",
+   "d": "fengstudio.ca",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Keyz.io",
    "d": "keyz.io",
-   "error": "HTTP 402"
+   "error": "HTTP 403"
   },
   {
    "n": "NyxKeys",
@@ -31,9 +231,44 @@
    "error": "HTTP 404"
   },
   {
+   "n": "X-Bows",
+   "d": "x-bows.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "TurtleKeebs",
+   "d": "turtlekeebs.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Clickety Split",
+   "d": "clicketysplit.ca",
+   "error": "HTTP 403"
+  },
+  {
    "n": "MajorKB",
    "d": "www.majorkb.com",
    "error": "HTTP 404"
+  },
+  {
+   "n": "Omega Keys",
+   "d": "omegakeys.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "ONEofZero",
+   "d": "oneofzero.net",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Toronto Keyboard Man",
+   "d": "torontokeyboardman.ca",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "3dKeycap",
+   "d": "3dkeycap.com",
+   "error": "HTTP 403"
   },
   {
    "n": "Modern Coup Design Studio",
@@ -48,7 +283,22 @@
   {
    "n": "Ceremony",
    "d": "useceremony.com",
-   "error": "HTTP 404"
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Wired In",
+   "d": "wiredin.design",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Dangkeebs",
+   "d": "dangkeebs.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Mechanical Keyboards",
+   "d": "mechanicalkeyboards.com",
+   "error": "HTTP 403"
   },
   {
    "n": "Keyspensory",
@@ -61,9 +311,44 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Odin PC",
+   "d": "www.odinpc.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Lume Keebs",
+   "d": "lumekeebs.com",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Flashquark",
    "d": "flashquark.com",
    "error": "HTTP 404"
+  },
+  {
+   "n": "ClickClack",
+   "d": "clickclack.io",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Ordinary Labs",
+   "d": "ordinarylabs.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Prime Keyboards",
+   "d": "www.primekb.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Keycult",
+   "d": "keycult.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "pkkeyboards",
+   "d": "pkkeyboards.com",
+   "error": "HTTP 403"
   },
   {
    "n": "Thockpop",
@@ -71,9 +356,39 @@
    "error": "HTTP 502"
   },
   {
+   "n": "KeebsForAll",
+   "d": "keebsforall.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Stupid Bullets Tech",
+   "d": "stupidbulletstech.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Asceny Gear",
+   "d": "asceny.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "The Key Machine",
+   "d": "thekeymachine.com",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Teal Technik",
    "d": "tealtechnik.com",
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+  },
+  {
+   "n": "Little Keyboards",
+   "d": "www.littlekeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Ringerkeys",
+   "d": "ringerkeys.com",
+   "error": "HTTP 403"
   },
   {
    "n": "Clawsome Boards",
@@ -91,9 +406,129 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Hippokeys",
+   "d": "hippokeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Invokeys Co.",
+   "d": "invokeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Upgrade Keyboards",
+   "d": "upgradekeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Poverty Keys",
+   "d": "povertykeys.com",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Keebhut",
    "d": "keebhut.com",
    "error": "HTTP 404"
+  },
+  {
+   "n": "Apos Audio",
+   "d": "apos.audio",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Clackify",
+   "d": "clackify.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KBDcraft",
+   "d": "kbdcraft.store",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Signature Plastics",
+   "d": "spkeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Typface",
+   "d": "typface.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Carolina Mech",
+   "d": "carolinamech.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Keebhaus",
+   "d": "keebhaus.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Nonamekeys",
+   "d": "nonamekeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Thocc Exchange",
+   "d": "thoccexchange.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Sneakbox",
+   "d": "sneakbox.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Signatura & Co.",
+   "d": "signatura.limited",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Mechbox",
+   "d": "mechbox.co.uk",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "OZO Keyboards",
+   "d": "ozokeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "MechMods",
+   "d": "www.mechmods.co.uk",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Serpent Keys",
+   "d": "www.serpentkeys.co.uk",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "RGBKeys",
+   "d": "rgbkeys.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Antipode",
+   "d": "www.antipode.no",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Salvun",
+   "d": "salvun.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KeebMat",
+   "d": "keebmat.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Eloquent Clicks",
+   "d": "www.eloquentclicks.com",
+   "error": "HTTP 403"
   },
   {
    "n": "GMK Official Store",
@@ -101,9 +536,24 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Keycapsule",
+   "d": "keycapsule.shop",
+   "error": "HTTP 403"
+  },
+  {
    "n": "ThockFactory",
    "d": "thockfactory.com",
    "error": "HTTP 404"
+  },
+  {
+   "n": "Splitkb",
+   "d": "splitkb.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "MonacoKeys",
+   "d": "monacokeys.de",
+   "error": "HTTP 403"
   },
   {
    "n": "Keycapsss",
@@ -136,6 +586,21 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Geekboards",
+   "d": "geekboards.de",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Coffeekeys",
+   "d": "coffeekeys.eu",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KHOR",
+   "d": "khor.store",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Rationalkeys",
    "d": "www.rationalkeys.com.tr",
    "error": "HTTP 404"
@@ -146,9 +611,84 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Ktechs",
+   "d": "ktechs.store",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Qwertypop",
+   "d": "qwertyqop.com",
+   "error": "HTTP 403"
+  },
+  {
    "n": "Momoka",
    "d": "www.momoka.co",
    "error": "HTTP 404"
+  },
+  {
+   "n": "Basekeys",
+   "d": "basekeys.jp",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Talpkeyboard",
+   "d": "shop.talpkeyboard.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "LuminKey",
+   "d": "www.luminkey.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Chosfox",
+   "d": "chosfox.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Graystudio",
+   "d": "graystudio.club",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KPrepublic",
+   "d": "kprepublic.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Matrix Keyboards",
+   "d": "matrixkeyboards.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Jackylab",
+   "d": "jackylab.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Melgeek",
+   "d": "www.melgeek.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "ChillKey",
+   "d": "chilkey.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "FKcaps",
+   "d": "fkcaps.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "KeyPro",
+   "d": "keyprokb.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Kezewa",
+   "d": "kezewa.store",
+   "error": "HTTP 403"
   },
   {
    "n": "TTC Switches",
@@ -181,9 +721,44 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Keyboard Treehouse",
+   "d": "keyboardtreehouse.com",
+   "error": "HTTP 403"
+  },
+  {
    "n": "BerserKeys",
    "d": "berserkeys.com.au",
    "error": "HTTP 502"
+  },
+  {
+   "n": "Machina",
+   "d": "machina.mx",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Mechstock",
+   "d": "mechstock.com.au",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Custom KBD",
+   "d": "customkbd.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Thocc Supply",
+   "d": "thocc.supply",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Keebd",
+   "d": "keebd.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "CLS Tech",
+   "d": "clstech.com.au",
+   "error": "HTTP 403"
   },
   {
    "n": "All Caps",
@@ -206,981 +781,35 @@
    "error": "HTTP 404"
   },
   {
+   "n": "Neo Macro",
+   "d": "neomacro.in",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "CtrlShiftStore",
+   "d": "ctrlshiftstore.com",
+   "error": "HTTP 403"
+  },
+  {
+   "n": "Fancy Customs",
+   "d": "fancycustoms.com",
+   "error": "HTTP 403"
+  },
+  {
    "n": "LatamKeys",
    "d": "latamkeys.com",
    "error": "HTTP 404"
+  },
+  {
+   "n": "CtrlShiftEsc",
+   "d": "www.ctrlshiftesc.co.za",
+   "error": "HTTP 403"
   }
  ],
- "candidates": [
-  {
-   "name": "GMK CYL Pandemonium – ABS Double-Shot Keycap Set (Pre-Order)",
-   "new": true,
-   "published": "2026-12-31",
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/GMK_Pandemonium_Simple_Render_3_MiKeyDigit.png?v=1777109933&width=700",
-   "date_hints": [
-    "Estimated Shipping Date: December 23, 2026"
-   ],
-   "vendors": [
-    {
-     "vendor": "Delta Key Co",
-     "r": "EU",
-     "title": "GMK CYL Pandemonium – ABS Double-Shot Keycap Set (Pre-Order)",
-     "url": "https://deltakeyco.com/products/gmk-cyl-pandemonium",
-     "price_raw": "26.00",
-     "published": "2026-12-31",
-     "tags": [
-      "Pre-Order"
-     ],
-     "page_hints": [
-      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
-      "t Keycap Set (Pre-Order) Add to cart Arrived · Shipping orders Est. shipping: Orders ship December 23, 2026 Ordered Production Transit Shippi",
-      "n Alphas, Deskmat Compatible with MX-style switches Good to know Estimated Shipping Date: December 23, 2026 Deskmat specifications: 900x400x4"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] GMK CYL Darkskel",
-   "new": true,
-   "published": "2026-12-31",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Base_31bd402b-fc19-4dd5-927f-dae4ccc3d48b.png?v=1798693440&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] GMK CYL Darkskel",
-     "url": "https://geon.works/products/group-buy-gmk-cyl-darkskel",
-     "price_raw": "28.00",
-     "published": "2026-12-31",
-     "tags": [
-      "GB"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] KBDfans Tofu TKL x GMK Gurokawa Add-ons",
-   "new": true,
-   "published": "2026-12-31",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_ad370479-2a23-45ef-9e09-75a08188840e.png?v=1798682726&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] KBDfans Tofu TKL x GMK Gurokawa Add-ons",
-     "url": "https://geon.works/products/group-buy-kbdfans-tofu-tkl-x-gmk-gurokawa-add-ons",
-     "price_raw": "6.00",
-     "published": "2026-12-31",
-     "tags": [
-      "GB"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "GMK CYL Darskel",
-   "new": true,
-   "published": "2026-12-31",
-   "img": "https://cdn.shopify.com/s/files/1/0549/9142/1670/files/ktechs-Darkskel-Base.webp?v=1798719599&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Ktechs",
-     "r": "SG",
-     "title": "GMK CYL Darskel",
-     "url": "https://ktechs.store/products/gmk-cyl-darkskel",
-     "price_raw": "36.50",
-     "published": "2026-12-31",
-     "tags": [
-      "group buy",
-      "Keycaps"
-     ],
-     "page_hints": [
-      "blotzky CA: Keybay ROW: Typemachina Read more Read less Pre-order Details Pre-order: Ends 17 January 2027 Estimated Fulfilment: Q3 2027 Plea"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[GB] DCS Battleship Addon Down Payment",
-   "new": false,
-   "published": "2026-12-28",
-   "img": "https://cdn.shopify.com/s/files/1/0715/3949/1091/files/WOB.jpg?v=1798471287&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Keybay",
-     "r": "CA",
-     "title": "[GB] DCS Battleship Addon Down Payment",
-     "url": "https://keybay.tech/products/gb-dcs-battleship-addon-down-payment",
-     "price_raw": "29.00",
-     "published": "2026-12-28",
-     "tags": [
-      "ABS Keycaps",
-      "Group Buy keycaps"
-     ],
-     "page_hints": [
-      "ts: 7 Designer(s): Bowl Keyboards, Basil, BordDesign, NoNumbers GB DATE AND PRICING Date: December 28th - January 31st Delivery Estimate: Q3 20"
-     ]
-    },
-    {
-     "vendor": "Bowl Keyboards",
-     "r": "US",
-     "title": "[GB] DCS Battleship Addon Down Payment",
-     "url": "https://bowlkeyboards.com/products/gb-dcs-battleship-addon-down-payment",
-     "price_raw": "20.00",
-     "published": "2026-12-24",
-     "tags": [],
-     "page_hints": [
-      "ts: 7 Designer(s): Bowl Keyboards, Basil, BordDesign, NoNumbers GB DATE AND PRICING Date: December 28th - January 31st Delivery Estimate: Q3 20"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group-Buy] Bowl Keyboards Bowlttleship Parts",
-   "new": false,
-   "published": "2026-12-28",
-   "img": "https://cdn.shopify.com/s/files/1/0517/0482/3974/files/Bowlttleship-Addons.jpg?v=1798420088&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Swagkeys",
-     "r": "KR",
-     "title": "[Group-Buy] Bowl Keyboards Bowlttleship Parts",
-     "url": "https://swagkeys.com/products/group-buy-bowl-keyboards-bowlttleship-parts",
-     "price_raw": "40.00",
-     "published": "2026-12-28",
-     "tags": [
-      "mechanicalkeyboard",
-      "NEW",
-      "Shop Item"
-     ],
-     "page_hints": [
-      "e. Please add at least one PCB and one plate to complete your build. Timeline: GB Period: December 28th 2026 - January 31st 2027 (23:59 KST) ET"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group Buy] Tiga 2 Add-ons",
-   "new": false,
-   "published": "2026-12-28",
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_8e600311-12ce-43f2-a4ec-7247f95170f3.png?v=1796797225&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Geon Works",
-     "r": "KR",
-     "title": "[Group Buy] Tiga 2 Add-ons",
-     "url": "https://geon.works/products/group-buy-tiga-2-add-ons",
-     "price_raw": "3.00",
-     "published": "2026-12-28",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "HMX Rain Linear Switches (10 Stück)",
-   "new": false,
-   "published": "2026-12-28",
-   "img": "https://cdn.shopify.com/s/files/1/0755/7103/6493/files/hmx-rain-linear-switches-einzeln.jpg?v=1798488468&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "MonacoKeys",
-     "r": "EU",
-     "title": "HMX Rain Linear Switches (10 Stück)",
-     "url": "https://monacokeys.de/products/hmx-rain-linear-switches",
-     "price_raw": "4.10",
-     "published": "2026-12-28",
-     "tags": [
-      "Coming Soon",
-      "HMX",
-      "Linear",
-      "Switches"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Velora TKL",
-   "new": false,
-   "published": "2026-12-27",
-   "img": "https://cdn.shopify.com/s/files/1/0519/1965/0993/files/1_1004be16-1faa-4cb8-a0ed-d6e8a7e46c61.jpg?v=1758386762&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Kibou",
-     "r": "CN",
-     "title": "Velora TKL",
-     "url": "https://kibou.store/products/groupbuy-velora-tkl",
-     "price_raw": "3350.00",
-     "published": "2026-12-27",
-     "tags": [
-      "Keyboards"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Group-Buy] WLMOUSE × FEIRENZAI BEAST G Limited Edition Gaming Mouse",
-   "new": false,
-   "published": "2026-12-24",
-   "img": "https://cdn.shopify.com/s/files/1/0635/8479/6765/files/xypink.webp?v=1780982914&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "CtrlShiftStore",
-     "r": "IN",
-     "title": "[Group-Buy] WLMOUSE × FEIRENZAI BEAST G Limited Edition Gaming Mouse",
-     "url": "https://ctrlshiftstore.com/products/wlmouse-feirenzai-beast-g-limited-edition-gaming-mouse",
-     "price_raw": "8999.00",
-     "published": "2026-12-24",
-     "tags": [
-      "8K wireless gaming mouse",
-      "collector gaming mouse",
-      "CtrlShiftStore",
-      "esports mouse",
-      "FEIRENZAI BEAST G",
-      "Kailh optical switches",
-      "Nordic 54L15",
-      "PAW3950HS mouse",
-      "pre-order",
-      "ultralight gaming mouse",
-      "WLMouse BEAST G",
-      "WLMouse FEIRENZAI"
-     ],
-     "page_hints": [
-      "Limited Edition Gaming Mouse Mini / XY Pink Authorised WLMOUSE retailer. Group buy closes 15 January 2027. Estimated delivery in the last we"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Keygeek Y3X Linear Switch",
-   "new": false,
-   "published": "2026-12-23",
-   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103818941_image.png?v=1798104001&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Neo Macro",
-     "r": "IN",
-     "title": "Keygeek Y3X Linear Switch",
-     "url": "https://neomacro.in/products/keygeek-y3x-linear-switch-pre-order",
-     "price_raw": "250.00",
-     "published": "2026-12-23",
-     "tags": [
-      "linear",
-      "MX"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Keygeek Y3 Linear Switch",
-   "new": false,
-   "published": "2026-12-23",
-   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103800848_image.png?v=1798104130&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Neo Macro",
-     "r": "IN",
-     "title": "Keygeek Y3 Linear Switch",
-     "url": "https://neomacro.in/products/keygeek-y3-linear-switch-pre-order",
-     "price_raw": "240.00",
-     "published": "2026-12-23",
-     "tags": [
-      "linear",
-      "MX"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Keygeek Y2 Linear Switch",
-   "new": false,
-   "published": "2026-12-23",
-   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103404124_image.png?v=1798104131&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Neo Macro",
-     "r": "IN",
-     "title": "Keygeek Y2 Linear Switch",
-     "url": "https://neomacro.in/products/keygeek-y2-linear-switch-pre-order",
-     "price_raw": "340.00",
-     "published": "2026-12-23",
-     "tags": [
-      "linear",
-      "MX"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "TTC Bluish White Silent Tactile Switch",
-   "new": false,
-   "published": "2026-12-23",
-   "img": "https://cdn.shopify.com/s/files/1/0688/9878/3510/files/1798103378612_image.png?v=1798104131&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Neo Macro",
-     "r": "IN",
-     "title": "TTC Bluish White Silent Tactile Switch",
-     "url": "https://neomacro.in/products/ttc-bluish-white-silent-tactile-switch-pre-order",
-     "price_raw": "370.00",
-     "published": "2026-12-23",
-     "tags": [
-      "MX",
-      "silent",
-      "tactile"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "HMX Signal Yellow Linear Switches",
-   "new": false,
-   "published": "2026-12-22",
-   "img": "https://cdn.shopify.com/s/files/1/0275/3649/0561/files/hmx-signal-yellow-linear-switches-5647059.webp?v=1798002548&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Divinikey",
-     "r": "US",
-     "title": "HMX Signal Yellow Linear Switches",
-     "url": "https://divinikey.com/products/hmx-signal-yellow-linear-switches",
-     "price_raw": "7.20",
-     "published": "2026-12-22",
-     "tags": [
-      "Discountable",
-      "Global-e Preorder",
-      "HMX",
-      "In-Stock",
-      "Linear Switch",
-      "Live",
-      "MX Switch",
-      "New Arrival"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "NEX40 - Extra Parts (Pre-Order)",
-   "new": false,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0606/9233/2776/files/nex40-accessories-9617728.jpg?v=1797531639&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Delta Key Co",
-     "r": "EU",
-     "title": "NEX40 - Extra Parts (Pre-Order)",
-     "url": "https://deltakeyco.com/products/nex40-extra-parts",
-     "price_raw": "42.00",
-     "published": "2026-12-18",
-     "tags": [
-      "Pre-Order"
-     ],
-     "page_hints": [
-      "-Order) | Delta Key Co. Skip to content We're on holiday! All orders will ship on Monday, January 4th. Country/region France (EUR €) Afghanis",
-      "ncrease quantity for NEX40 - Extra Parts (Pre-Order) Add to cart Pre-order closes in Ends Jan 10, 2027 Pre-Order open Est. shipping: Q2",
-      "open Est. shipping: Q2 2027 Ordered Production Transit Shipping Delivered Latest update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Orde",
-      "update · Dec 17, 2026 Pre-Order open The NEX40 Pre-Order runs from December 15th, 2026 to January 10th, 2027. Estimated shipping: Q2 2027. Ful"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[Preorder] Derivative R1.1 by JJW",
-   "new": false,
-   "published": "2026-12-18",
-   "img": "https://cdn.shopify.com/s/files/1/0495/0104/4904/files/Mono_back.avif?v=1797509503&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Pantheon Keys",
-     "r": "SG",
-     "title": "[Preorder] Derivative R1.1 by JJW",
-     "url": "https://pantheonkeys.com/products/preorder-derivative-r1-2027-by-jjw",
-     "price_raw": "8.00",
-     "published": "2026-12-18",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "IC-LOC-Red Permanent Threadlocker",
-   "new": false,
-   "published": "2026-12-17",
-   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/fNyyP1xD2SskyNuK.jpg?v=1797535031&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Apos Audio",
-     "r": "US",
-     "title": "IC-LOC-Red Permanent Threadlocker",
-     "url": "https://apos.audio/products/ic-loc-red-permanent-threadlocker",
-     "price_raw": "6.99",
-     "published": "2026-12-17",
-     "tags": [
-      "#_Active_Product",
-      "Adhesive",
-      "iFixit",
-      "Shopify Collective"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "IC Extractor/Connector Puller",
-   "new": false,
-   "published": "2026-12-17",
-   "img": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/XXIuwJDhQNmTV1ji_cfacc306-c83c-4e68-aef7-9a763642d533.jpg?v=1797534849&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Apos Audio",
-     "r": "US",
-     "title": "IC Extractor/Connector Puller",
-     "url": "https://apos.audio/products/ic-extractor-connector-puller",
-     "price_raw": "4.99",
-     "published": "2026-12-17",
-     "tags": [
-      "#_Active_Product",
-      "Gripping Tools",
-      "iFixit",
-      "Shopify Collective"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Russ.Works Rin60 R2 Accessories – Group Buy",
-   "new": false,
-   "published": "2026-12-10",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/russ-works-rin60-plate-options.png?v=1796936870&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "Russ.Works Rin60 R2 Accessories – Group Buy",
-     "url": "https://unikeyboards.com/products/russ-work-rin60-r2-accessories",
-     "price_raw": "10.00",
-     "published": "2026-12-10",
-     "tags": [],
-     "page_hints": [
-      "omplete. Timelines are estimates and may change due to unexpected events. Group Buy dates December 12, 2026 to January 2, 2027 Pre-order ends"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "[GB] Abandoned Pets - Halloween",
-   "new": false,
-   "published": "2026-10-05",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/abandoned-pets-halloween-fraken-bell.jpg?v=1791231375&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "[GB] Abandoned Pets - Halloween",
-     "url": "https://unikeyboards.com/products/gb-abandoned-pets-halloween",
-     "price_raw": "59.95",
-     "published": "2026-10-05",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "[GB] Fesfood Artisan Keycap - Rubber",
-   "new": false,
-   "published": "2026-08-25",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/fesfood-artisans-rubber-1.jpg?v=1787699511&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "[GB] Fesfood Artisan Keycap - Rubber",
-     "url": "https://unikeyboards.com/products/gb-fesfood-artisans-rubber",
-     "price_raw": "54.00",
-     "published": "2026-08-25",
-     "tags": [
-      "Keycap"
-     ],
-     "page_hints": [
-      "melines are estimates and may change due to unexpected events. Group Buy dates Group Buy: August 24 – September 7, 2026 Pre-order ends once",
-      "e Cherry MX compatibility Designed and manufactured by Kraken Rebels Timeline: Group buy: August 24–September 7, 2026 Shipping to vendor: L"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "SWG Neowell ABS Double-Shot Keycap Set Pre-Order",
-   "new": false,
-   "published": "2026-06-23",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/zjxP09O.jpg?v=1782239228&width=700",
-   "date_hints": [
-    "Pre-order End Date: July 24th, 2026"
-   ],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "SWG Neowell ABS Double-Shot Keycap Set Pre-Order",
-     "url": "https://unikeyboards.com/products/swg-neowell-abs-double-shot-keycap-set",
-     "price_raw": "12.00",
-     "published": "2026-06-23",
-     "tags": [
-      "ABS Keycap",
-      "Keycap",
-      "SWG"
-     ],
-     "page_hints": [
-      "es are estimates and may change due to unexpected events. Group Buy dates Pre-order Date: July 7th, 2026 Pre-order End Date: July 24th, 20",
-      "rder / not in stock and have read the estimated timeline below. Timeline: Pre-order Date: July 7th, 2026 Pre-order End Date: July 24th, 20"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "GMK Blot ABS Double Shot Keycap Set R2 Group Buy",
-   "new": false,
-   "published": "2025-12-04",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/GMK_Blot_R2_Scene_2_Shot2_Renders_MiKeyDigit.jpg?v=1764886312&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "GMK Blot ABS Double Shot Keycap Set R2 Group Buy",
-     "url": "https://unikeyboards.com/products/gmk-blot-abs-double-shot-keycap-set-r2",
-     "price_raw": "19.00",
-     "published": "2025-12-04",
-     "tags": [
-      "ABS Keycap",
-      "GMK",
-      "Keycap"
-     ],
-     "page_hints": [
-      "Timelines are estimates and may change due to unexpected events. Group Buy dates GB Date: Dec 15th 2025 - Jan 18th 2026 Pre-order ends onc",
-      "a pre-order / not in stock and have read the estimated timeline below. Timeline: GB Date: Dec 15th 2025 - Jan 18th 2026 Estimated Shipping"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "TORO STUDIO Abandoned Pets Artisans Pre-Order",
-   "new": false,
-   "published": "2025-11-25",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/1211-2.jpg?v=1764102160&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "TORO STUDIO Abandoned Pets Artisans Pre-Order",
-     "url": "https://unikeyboards.com/products/toro-studio-abandoned-pets-artisans",
-     "price_raw": "50.00",
-     "published": "2025-11-25",
-     "tags": [
-      "Keycap"
-     ],
-     "page_hints": [
-      "imelines are estimates and may change due to unexpected events. Group Buy dates Groupbuy: Nov 25th - Dec 9th 2025 Pre-order ends once allo",
-      "MX compatibility UV effect Designed and Manufactured by Kraken Rebels Timeline: Groupbuy: Nov 25th - Dec 9th 2025 Delivery: Q1 2026 Vendor"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "XIYAN CHRISTMAS STAR WRIST REST Pre-Order",
-   "new": false,
-   "published": "2025-11-18",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/DSC02171.jpg?v=1763495673&width=700",
-   "date_hints": [],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "XIYAN CHRISTMAS STAR WRIST REST Pre-Order",
-     "url": "https://unikeyboards.com/products/xiyan-christmas-star-wrist-rest",
-     "price_raw": "215.00",
-     "published": "2025-11-18",
-     "tags": [
-      "Wristrest"
-     ],
-     "page_hints": [
-      "calculated at checkout. Hurry up! Only 4 left Design: Alpha TKL Alpha TKL Beta TKL Alpha 60/65 Beta 60/65 Quantity: 0 in cart - + Add"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "KEYBOARD SCIENCE Mio Soda Pop PBT Keycap Set Pre-Order",
-   "new": false,
-   "published": "2025-10-07",
-   "img": "https://cdn.shopify.com/s/files/1/0693/2899/4622/files/19_1d0072c8-a1db-4cc0-8519-dffc07988b1d.jpg?v=1759865082&width=700",
-   "date_hints": [
-    "Pre-order End Date: October 30th 2025",
-    "Estimated Shipping Date: November 30th, 2025"
-   ],
-   "vendors": [
-    {
-     "vendor": "Unikeys",
-     "r": "CA",
-     "title": "KEYBOARD SCIENCE Mio Soda Pop PBT Keycap Set Pre-Order",
-     "url": "https://unikeyboards.com/products/keyboard-science-mio-soda-pop",
-     "price_raw": "15.00",
-     "published": "2025-10-07",
-     "tags": [
-      "Keyboard Science",
-      "Keycap",
-      "PBT Double Shot",
-      "PBT Keycap"
-     ],
-     "page_hints": [
-      "es are estimates and may change due to unexpected events. Group Buy dates Pre-order Date: October 10th, 2025 Pre-order End Date: October 30th",
-      "5 Pre-order ends once allocated units sell out. Shipping update Estimated Shipping Date : November 30th, 2025 Cancellation, refund & return pol",
-      "rder / not in stock and have read the estimated timeline below. Timeline: Pre-order Date: October 10th, 2025 Pre-order End Date: October 30th",
-      "r Date: October 10th, 2025 Pre-order End Date: October 30th 2025 Estimated Shipping Date: November 30th, 2025 Back-in-stock alert KEYBOARD SCIE"
-     ]
-    }
-   ]
-  }
- ],
- "extra_vendors": [
-  {
-   "vendor": "CannonKeys",
-   "r": "US",
-   "title": "Chien Chaud",
-   "url": "https://cannonkeys.com/products/chien-chaud",
-   "published": "2026-11-17",
-   "new": false,
-   "tags": [
-    "featured",
-    "groupbuy",
-    "keyboard-gb",
-    "keyboard_gb",
-    "keyboards",
-    "Recommendations disabled"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0238/7342/1376/files/843.png?v=1797543036&width=700",
-   "item_id": "chien-chaud"
-  },
-  {
-   "vendor": "KBDfans",
-   "r": "CN",
-   "title": "Chien Chaud",
-   "url": "https://kbdfans.com/products/chien-chaud",
-   "published": "2026-09-24",
-   "new": false,
-   "tags": [
-    "DIY KIT",
-    "Group Buy",
-    "Keyboard",
-    "Live",
-    "New arrival"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/chien-chaud-gallery-champagne-lossless-dc5c758ba9ad.svg?v=1797403780&width=700",
-   "item_id": "chien-chaud"
-  },
-  {
-   "vendor": "KBDfans",
-   "r": "CN",
-   "title": "Tofu TKL x GMK Gurokawa",
-   "url": "https://kbdfans.com/products/tofu-tkl-x-gmk-gurokawa",
-   "published": "2026-04-13",
-   "new": false,
-   "tags": [
-    "80% DIY KIT",
-    "Group Buy",
-    "Keyboard",
-    "Live",
-    "New arrival",
-    "no free"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/1473/3902/files/Blue1.png?v=1776056518&width=700",
-   "item_id": "tofu-tkl-gmk-gurokawa"
-  },
-  {
-   "vendor": "Omnitype",
-   "r": "US",
-   "title": "Integrated 60/65% DynaPak",
-   "url": "https://omnitype.com/products/integrated-60-65-dynapak",
-   "published": "2026-03-03",
-   "new": false,
-   "tags": [
-    "conversion-kit",
-    "derivative",
-    "dynacap",
-    "dynapak",
-    "hidesoldout",
-    "kohaku",
-    "pgroup-integrated_plate",
-    "preorder"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0054/0878/4458/files/DynaPak_Label_6065_Integrated_d5eae480-2a29-4972-863e-cc9b12e7e197.jpg?v=1796177717&width=700",
-   "item_id": "dynapak-60-65"
-  },
-  {
-   "vendor": "Geon Works",
-   "r": "KR",
-   "title": "[Group Buy] KBDfans Tofu TKL x GMK Gurokawa Barebone Kit",
-   "url": "https://geon.works/products/group-buy-kbdfans-tofu-tkl-x-gmk-gurokawa-barebone-kit",
-   "published": "2026-12-31",
-   "new": true,
-   "tags": [
-    "GB"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/Main_3310bfab-f1b0-4127-8999-c364ef12c854.png?v=1798682458&width=700",
-   "item_id": "tofu-tkl-gmk-gurokawa"
-  },
-  {
-   "vendor": "KeebzNCables",
-   "r": "AU",
-   "title": "[Pre-Order] GMK CYL Burgundy Keycaps R6",
-   "url": "https://www.keebzncables.com/products/gmk-cyl-burgundy-keycaps",
-   "published": "2026-11-19",
-   "new": false,
-   "tags": [],
-   "img": "https://cdn.shopify.com/s/files/1/0602/3639/8777/files/Bauer65Raw.jpg?v=1777634469&width=700",
-   "item_id": "gmk-cyl-burgundy"
-  },
-  {
-   "vendor": "Wired In",
-   "r": "US",
-   "title": "Mode Sonnet Series (Green and Copper)",
-   "url": "https://wiredin.design/products/mode-sonnet-series-green-and-copper",
-   "published": "2023-08-22",
-   "new": false,
-   "tags": [
-    "cable",
-    "Cerakote",
-    "Cerakote FEMO",
-    "coiled cable",
-    "premade",
-    "premade no dot",
-    "preorder-restock",
-    "theme",
-    "themed cable"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0618/5310/6330/files/Mode_Sonnet_Straight_Render_MiKeyDigit.png?v=1769279358&width=700",
-   "item_id": "mode-sonnet"
-  },
-  {
-   "vendor": "Keycapsule",
-   "r": "EU",
-   "title": "Chien Chaud",
-   "url": "https://keycapsule.shop/products/chien-chaud",
-   "published": "2026-12-11",
-   "new": false,
-   "tags": [
-    "preorder",
-    "sortie-2026-12-22"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0562/3732/6394/files/Test-4696_2.jpg?v=1798041542&width=700",
-   "item_id": "chien-chaud"
-  },
-  {
-   "vendor": "Keycapsule",
-   "r": "EU",
-   "title": "Chien Chaud",
-   "url": "https://keycapsule.shop/products/deskmat-chien-chaud",
-   "published": "2026-12-11",
-   "new": false,
-   "tags": [
-    "globo-product-options",
-    "option-set-1896551-checkbox-2",
-    "preorder",
-    "sortie-2026-12-22"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0562/3732/6394/files/chien-chaud-deskmat-scene-b95be33ba432.webp?v=1797928466&width=700",
-   "item_id": "chien-chaud"
-  },
-  {
-   "vendor": "KHOR",
-   "r": "EU",
-   "title": "[FEMO] Purple. [PREORDER]",
-   "url": "https://khor.store/products/femo-purple",
-   "published": "2026-09-22",
-   "new": false,
-   "tags": [
-    "assembled-to-order",
-    "cable",
-    "eu",
-    "femo",
-    "femo-connector",
-    "handmade",
-    "italy",
-    "keyboard-accessory",
-    "keyboard-cable",
-    "khor",
-    "Lemo",
-    "made-in-italy"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0609/0024/5738/files/Purple_1.webp?v=1792582105&width=700",
-   "item_id": "gmk-cyl-purple"
-  },
-  {
-   "vendor": "Ktechs",
-   "r": "SG",
-   "title": "Pandora60",
-   "url": "https://ktechs.store/products/pandora60",
-   "published": "2026-12-20",
-   "new": false,
-   "tags": [
-    "60%",
-    "group buy"
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0549/9142/1670/files/pandora60-x10_fd8e2118-d9c8-4716-9e51-c9562aa74d8d.avif?v=1797743576&width=700",
-   "item_id": "pandora-60"
-  }
- ],
+ "candidates": [],
+ "extra_vendors": [],
  "img_fill": [],
- "recent_other": [
-  {
-   "vendor": "Deskhero",
-   "title": "Neo x HMX Amber Linear Switch",
-   "url": "https://deskhero.ca/products/neo-x-hmx-amber-linear-switch",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Deskhero",
-   "title": "Neo x HMX Azure Linear Switch",
-   "url": "https://deskhero.ca/products/neo-x-hmx-azure-linear-switch",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Pantheon Keys",
-   "title": "Mintcaps Maillard PBT Keycap Set",
-   "url": "https://pantheonkeys.com/products/mintcaps-maillard-pbt-keycap-set",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Pantheon Keys",
-   "title": "MMD Nova60 Aluminium Keyboard Case",
-   "url": "https://pantheonkeys.com/products/mmd-nova60-aluminium-keyboard-case",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Type Machina",
-   "title": "GMK CYL Darskel R2",
-   "url": "https://typemachina.com/products/gmk-cyl-darskel-r2",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "Moondrop Position Gaming IEM",
-   "url": "https://torontokeyboardman.ca/products/moondrop-position-gaming-iem",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Toronto Keyboard Man",
-   "title": "Moondrop GM-01 PRO Gaming Maestro Wireless Headset",
-   "url": "https://torontokeyboardman.ca/products/moondrop-gm-01-pro-gaming-maestro-wireless-headset",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "3dKeycap",
-   "title": "DES Keycap Set for Moonlander",
-   "url": "https://3dkeycap.com/products/des-keycap-set-for-moonlander",
-   "published": "2026-12-29"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Keychron B0 Max Grey Ultra-Low Profile Wireless Numpad Keyboard with Knob",
-   "url": "https://mechanicalkeyboards.com/products/keychron-b0-max-grey-ultra-low-profile-wireless-numpad-keyboard-with-knob",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Mechanical Keyboards",
-   "title": "Binepad BNK8 AI Ready Macro Pad Keyboard",
-   "url": "https://mechanicalkeyboards.com/products/binepad-bnk8-ai-ready-macro-pad-keyboard",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Dragonfly A9 Ergonomic Gaming Wireless Mouse",
-   "url": "https://ozokeyboards.com/products/atk-dragonfly-a9-ergonomic-gaming-wireless-mouse",
-   "published": "2026-12-31"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "G87 V3 8K Tri-Mode Mechanical Keyboard",
-   "url": "https://ozokeyboards.com/products/mchose-g87-v3-8k-tri-mode-mechanical-keyboard",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "NUT21 Aluminium Mechanical Keyboard Numpad",
-   "url": "https://ozokeyboards.com/products/weikav-nut21-all-aluminium-custom-numeric-keypad-wireless-mechanical-keyboard-gaming-esports-portable-bluetooth",
-   "published": "2026-12-29"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "F75 HE Hall Effect Tri-Mode Gaming Keyboard",
-   "url": "https://ozokeyboards.com/products/aula-f75-he-hall-effect-tri-mode-gaming-keyboard",
-   "published": "2026-12-29"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "VEGA108 Aluminium Mechanical Keyboard (Prebuilt / Barebone kit)",
-   "url": "https://ozokeyboards.com/products/vega108-aluminium-mechanical-keyboard-prebuilt-barebone-kit",
-   "published": "2026-12-29"
-  },
-  {
-   "vendor": "OZO Keyboards",
-   "title": "Blue Tear Silent Linear Switches",
-   "url": "https://ozokeyboards.com/products/ktt-x-off-studio-blue-tear-silent-linear-switches",
-   "published": "2026-12-29"
-  },
-  {
-   "vendor": "MonacoKeys",
-   "title": "Typface Kafka – Ersatzteile",
-   "url": "https://monacokeys.de/products/typface-kafka-mx-extra-plates",
-   "published": "2026-12-31"
-  },
-  {
-   "vendor": "Coffeekeys",
-   "title": "Keychron M7 - 8000 Hz polling rate",
-   "url": "https://coffeekeys.eu/products/keychron-m7-8000-hz-polling-rate",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Coffeekeys",
-   "title": "Keychron M3 - PixArt 3311",
-   "url": "https://coffeekeys.eu/products/keychron-m3-pixart-3311",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Chosfox",
-   "title": "Add-to-cart link",
-   "url": "https://chosfox.com/products/add-to-cart-link",
-   "published": "2026-12-30"
-  },
-  {
-   "vendor": "Chosfox",
-   "title": "Chosfox X Masro | Geonix Rev.2.5 Desert Titanium",
-   "url": "https://chosfox.com/products/chosfox-x-masro-40-layout-geonix-rev-2-5-desert-titanium",
-   "published": "2026-12-29"
-  },
-  {
-   "vendor": "Neo Macro",
-   "title": "4-Switch Keychain",
-   "url": "https://neomacro.in/products/4-switch-keychain",
-   "published": "2026-12-30"
-  }
- ],
+ "recent_other": [],
  "gone": [],
  "no_end_dates": [
   {
