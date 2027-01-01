@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "channel": "UCxOdCYPuEPY996im9u_tFBQ",
  "links": {
   "pandora-60": [
@@ -263,6 +263,22 @@
     "u": "https://www.youtube.com/watch?v=42144a4ecMg",
     "title": "🔴 Building a NEX40 - STOKED.",
     "date": "2026-12-23",
+    "auto": true
+   }
+  ],
+  "ko-onibi-60": [
+   {
+    "t": "review",
+    "u": "https://www.youtube.com/watch?v=Qky2fk93V1U",
+    "title": "Ko-Onibi — It's Sweet.",
+    "date": "2026-12-23",
+    "auto": true
+   },
+   {
+    "t": "stream",
+    "u": "https://www.youtube.com/watch?v=GOCUt6FzTow",
+    "title": "🔴 Ko-Onibi 60% Time :D",
+    "date": "",
     "auto": true
    }
   ]
