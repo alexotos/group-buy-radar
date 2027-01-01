@@ -98,10 +98,10 @@ GENERIC = {'gmk','cyl','keycaps','keycap','keyboard','keyboards','kit','kits','e
 def norm(s): return re.sub(r'[^a-z0-9]+', ' ', s.lower().replace('&', ' and ')).strip()
 def toks(s): return norm(s).split()
 # a maker's name in front of the product ("KBDfans Ko-Onibi 60%") is often left out of video titles
-BRANDS = {'kbdfans'}
+BRANDS = {'kbdfans', 'keybay'}
 def key_tokens(name):
     t = [w for w in toks(name) if w not in GENERIC and len(w) >= 2]
-    if len(t) >= 3 and t[0] in BRANDS: t = t[1:]
+    if len(t) >= 2 and t[0] in BRANDS: t = t[1:]
     return t or [w for w in toks(name) if len(w) >= 2]
 
 def kind(title, desc=''):
@@ -150,7 +150,9 @@ def matches(item, v):
     # every distinctive word of the product name must appear as a whole word in the title
     if kt and all(has(w, title) for w in kt):
         # a lone short/numeric token is too weak on its own
-        if not (len(kt) == 1 and (len(kt[0]) < 4 or kt[0].isdigit())): return True
+        # (model codes like "w80" mix letters and digits and are fine)
+        lone = len(kt) == 1 and (len(kt[0]) < 4 or kt[0].isdigit()) and not re.fullmatch(r'[a-z]+\d+', kt[0])
+        if not lone: return True
     # short names like "CAT 60": the whole name must appear as a phrase
     full = norm(item['name'])
     if len(full) >= 5 and has(full, title): return True
