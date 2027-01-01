@@ -281,6 +281,22 @@
     "date": "",
     "auto": true
    }
+  ],
+  "w80-kit": [
+   {
+    "t": "review",
+    "u": "https://www.youtube.com/watch?v=A3Iuo4yicYE",
+    "title": "The Initial D AE86 Keyboard Is Back — W80",
+    "date": "2026-12-28",
+    "auto": true
+   },
+   {
+    "t": "stream",
+    "u": "https://www.youtube.com/watch?v=CHyKhvq7JZ4",
+    "title": "🔴 Building a W80 - The Initial D inspired board.",
+    "date": "2026-12-24",
+    "auto": true
+   }
   ]
  }
 }
