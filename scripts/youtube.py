@@ -97,8 +97,11 @@ GENERIC = {'gmk','cyl','keycaps','keycap','keyboard','keyboards','kit','kits','e
            'set','base','pbtfans','pbt','sa','mt3','dcs','kat','r1','r2','r3','r4','v1','v2','v3','extras','deskmat','deskpad','tkl','65','60','75','80'}
 def norm(s): return re.sub(r'[^a-z0-9]+', ' ', s.lower().replace('&', ' and ')).strip()
 def toks(s): return norm(s).split()
+# a maker's name in front of the product ("KBDfans Ko-Onibi 60%") is often left out of video titles
+BRANDS = {'kbdfans'}
 def key_tokens(name):
     t = [w for w in toks(name) if w not in GENERIC and len(w) >= 2]
+    if len(t) >= 3 and t[0] in BRANDS: t = t[1:]
     return t or [w for w in toks(name) if len(w) >= 2]
 
 def kind(title, desc=''):
